@@ -1,0 +1,58 @@
+{
+  "youtube": "https://www.youtube.com/@YRwatches",
+  "banner_enabled": true,
+  "banner": "New watch reviews are on the way. Subscribe on YouTube so you do not miss them.",
+  "banner_cta": "Subscribe",
+  "eyebrow": "Watch Reviews & News",
+  "title": "Your Reference",
+  "tagline": "Time, Refined",
+  "watches_heading": "Coming to the channel",
+  "watches": [
+    {
+      "brand": "Cartier",
+      "name": "Santos, Blue Dial",
+      "text": "Design, wear and value of a modern icon."
+    },
+    {
+      "brand": "Omega",
+      "name": "Seamaster 007",
+      "text": "The Bond edition, up close."
+    },
+    {
+      "brand": "Omega",
+      "name": "Speedmaster Snoopy",
+      "text": "The story behind the cult favourite."
+    }
+  ],
+  "quote": "Every great watch deserves a proper reference.",
+  "quote_sub": "Reviews · News · Details",
+  "about_heading": "About",
+  "about": "Your Reference is a watch channel for people who want a clear, honest reference before they buy. Reviews, news and the details that matter, filmed and written by YR Watches.",
+  "banner_ar": "مراجعات ساعات جديدة قريباً. اشترك في قناتنا على يوتيوب حتى لا يفوتك شيء.",
+  "banner_cta_ar": "اشترك",
+  "eyebrow_ar": "مراجعات وأخبار الساعات",
+  "title_ar": "يور ريفرنس",
+  "tagline_ar": "الوقت، بأناقة",
+  "watches_heading_ar": "قريباً على القناة",
+  "watches_ar": [
+    {
+      "brand": "كارتييه",
+      "name": "سانتوس، الميناء الأزرق",
+      "text": "التصميم والارتداء والقيمة لأيقونة عصرية."
+    },
+    {
+      "brand": "أوميغا",
+      "name": "سي ماستر 007",
+      "text": "إصدار جيمس بوند عن قرب."
+    },
+    {
+      "brand": "أوميغا",
+      "name": "سبيدماستر سنوبي",
+      "text": "قصة الساعة المحبوبة بين الهواة."
+    }
+  ],
+  "quote_ar": "كل ساعة عظيمة تستحق مرجعاً موثوقاً.",
+  "quote_sub_ar": "مراجعات · أخبار · تفاصيل",
+  "about_heading_ar": "عنّا",
+  "about_ar": "يور ريفرنس قناة عن الساعات لمن يريد مرجعاً واضحاً وصادقاً قبل الشراء. مراجعات وأخبار وتفاصيل تهمّك، تصوير وكتابة YR Watches."
+}
