@@ -1,0 +1,51 @@
+backend:
+  name: github
+  repo: younesabdulkadr/yrwatches
+  branch: main
+media_folder: assets
+public_folder: /assets
+site_url: https://yrwatches.com
+collections:
+  - name: pages
+    label: Site content
+    files:
+      - name: site
+        label: Home page
+        file: content/site.json
+        fields:
+          - {name: banner_enabled, label: Show top banner, widget: boolean}
+          - {name: banner, label: Banner text (English), widget: string}
+          - {name: banner_cta, label: Banner button (English), widget: string}
+          - {name: eyebrow, label: Small text above logo (English), widget: string}
+          - {name: title, label: Title (English), widget: string}
+          - {name: tagline, label: Tagline (English), widget: string}
+          - {name: watches_heading, label: Watches section title (English), widget: string}
+          - name: watches
+            label: Watches (English)
+            widget: list
+            fields:
+              - {name: brand, label: Brand, widget: string}
+              - {name: name, label: Watch, widget: string}
+              - {name: text, label: Short text, widget: text}
+          - {name: quote, label: Quote (English), widget: string}
+          - {name: quote_sub, label: Quote subtitle (English), widget: string}
+          - {name: about_heading, label: About title (English), widget: string}
+          - {name: about, label: About text (English), widget: text}
+          - {name: banner_ar, label: Banner text (Arabic), widget: string}
+          - {name: banner_cta_ar, label: Banner button (Arabic), widget: string}
+          - {name: eyebrow_ar, label: Small text above logo (Arabic), widget: string}
+          - {name: title_ar, label: Title (Arabic), widget: string}
+          - {name: tagline_ar, label: Tagline (Arabic), widget: string}
+          - {name: watches_heading_ar, label: Watches section title (Arabic), widget: string}
+          - name: watches_ar
+            label: Watches (Arabic)
+            widget: list
+            fields:
+              - {name: brand, label: Brand, widget: string}
+              - {name: name, label: Watch, widget: string}
+              - {name: text, label: Short text, widget: text}
+          - {name: quote_ar, label: Quote (Arabic), widget: string}
+          - {name: quote_sub_ar, label: Quote subtitle (Arabic), widget: string}
+          - {name: about_heading_ar, label: About title (Arabic), widget: string}
+          - {name: about_ar, label: About text (Arabic), widget: text}
+          - {name: youtube, label: YouTube link, widget: string}
