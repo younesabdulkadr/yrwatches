@@ -1,5 +1,65 @@
 [
  {
+  "slug": "vacheron-constantin-grand-complication-acanthus-leaves",
+  "date": "2026-12-03",
+  "brand": {
+   "en": "Vacheron Constantin",
+   "ar": "فاشيرون قسطنطين"
+  },
+  "cat": {
+   "en": "One-of-a-kind",
+   "ar": "قطعة وحيدة"
+  },
+  "title": {
+   "en": "Vacheron Constantin Les Cabinotiers Grand Complication Acanthus Leaves: a double-sided watch with 15 complications",
+   "ar": "فاشيرون قسطنطين Les Cabinotiers Grand Complication Acanthus Leaves: ساعة بوجهين و15 تعقيداً"
+  },
+  "dek": {
+   "en": "A single-piece, 47 mm white gold watch with a perpetual calendar, minute repeater and tourbillon on one side and a celestial map on the other.",
+   "ar": "قطعة وحيدة بقطر 47 ملم من الذهب الأبيض، على وجهها تقويم دائم وجرس دقائق وتوربيون، وعلى ظهرها خريطة سماوية."
+  }
+ },
+ {
+  "slug": "furlan-marri-community-design-lab-watch",
+  "date": "2026-12-03",
+  "brand": {
+   "en": "Furlan Marri",
+   "ar": "فورلان ماري"
+  },
+  "cat": {
+   "en": "New release",
+   "ar": "إصدار جديد"
+  },
+  "title": {
+   "en": "Furlan Marri Community Design Lab watch: a 38 mm steel watch designed by 15,000 voters",
+   "ar": "ساعة Community Design Lab من فورلان ماري: ستيل 38 ملم صممها 15 ألف مصوّت"
+  },
+  "dek": {
+   "en": "The brand let enthusiasts vote on every choice. The result is a sporty steel watch with a sky-blue dial and a La Joux-Perret automatic.",
+   "ar": "تركت العلامة للهواة التصويت على كل خيار. والنتيجة ساعة ستيل رياضية بميناء أزرق سماوي وحركة أوتوماتيكية من La Joux-Perret."
+  }
+ },
+ {
+  "slug": "citizen-campanola-small-second-mechanical",
+  "date": "2026-12-03",
+  "brand": {
+   "en": "Citizen Campanola",
+   "ar": "سيتيزن كامبانولا"
+  },
+  "cat": {
+   "en": "New release",
+   "ar": "إصدار جديد"
+  },
+  "title": {
+   "en": "Citizen Campanola launches two Small Second Mechanical limited editions, its first new mechanical caliber in 12 years",
+   "ar": "سيتيزن كامبانولا تطلق إصدارين محدودين Small Second Mechanical، وأول عيار ميكانيكي جديد منذ 12 سنة"
+  },
+  "dek": {
+   "en": "Two Japan-only 40 mm steel watches with lacquer or mother-of-pearl dials and the new Y520 automatic, based on a La Joux-Perret movement.",
+   "ar": "ساعتان لليابان فقط بقطر 40 ملم من الستيل، بموانئ من اللاكر أو عرق اللؤلؤ وحركة Y520 الأوتوماتيكية المبنية على حركة La Joux-Perret."
+  }
+ },
+ {
   "slug": "swiss-watch-exports-october-2026",
   "date": "2026-12-03",
   "brand": {
