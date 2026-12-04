@@ -1,25 +1,5 @@
 [
  {
-  "slug": "tudor-monarch-100th-anniversary",
-  "date": "2026-12-04",
-  "brand": {
-   "en": "Tudor",
-   "ar": "تودور"
-  },
-  "cat": {
-   "en": "New release",
-   "ar": "إصدار جديد"
-  },
-  "title": {
-   "en": "Tudor Monarch: a 39 mm vintage-style watch for the brand's 100th anniversary",
-   "ar": "تودور Monarch: ساعة 39 ملم بطابع كلاسيكي في مئوية العلامة"
-  },
-  "dek": {
-   "en": "The new Monarch borrows from a century of Tudor design, with a papyrus dial, snowflake hands and a mix of Roman and Arabic numerals.",
-   "ar": "تستلهم Monarch الجديدة قرناً من تصاميم تودور، بميناء بلون البردي وعقارب ندفة الثلج وخليط من الأرقام الرومانية والعربية."
-  }
- },
- {
   "slug": "longines-conquest-chrono-ski-edition-2027",
   "date": "2026-12-04",
   "brand": {
