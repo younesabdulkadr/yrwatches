@@ -35,15 +35,15 @@ html[dir=rtl] .nitem small{letter-spacing:0}html[dir=rtl] .nitem h3{font-family:
 .ncard .c{margin-top:12px;color:var(--mut);font-size:12px;letter-spacing:.3em;text-transform:uppercase}
 html[dir=rtl] .ncard .b,html[dir=rtl] .ncard .c{font-family:Cairo,serif;letter-spacing:0;text-transform:none}
 .facts{width:100%;border-collapse:collapse;margin:8px 0 22px;font-size:14px}.facts td{border-bottom:1px solid #1d1a14;padding:9px 6px;color:#c9c2b2;vertical-align:top}.facts td:first-child{color:var(--gold2);white-space:nowrap;width:34%}
-.disc{color:var(--mut);font-size:12px;margin-top:30px;padding-top:18px;border-top:1px solid #1d1a14}
+.vid{text-align:center;margin:18px 0 26px}.disc{color:var(--mut);font-size:12px;margin-top:30px;padding-top:18px;border-top:1px solid #1d1a14}
 </style>"""
 L = {
- "en": dict(lang="en", dir="ltr", dc="Latest news", eyebrow="News · Watches", sec_facts="Key facts", sec_src="Sources",
+ "en": dict(lang="en", dir="ltr", dc="Latest news", eyebrow="News · Watches", sec_facts="Key facts", watch="Watch the YR video on YouTube", sec_src="Sources",
    back="&larr; All news", hub="News", idx_title="Watch News | Your Reference | YR Watches", idx_desc="Daily watch news in English and Arabic: new releases, industry figures and what they mean. Sources cited on every story.",
    idx_h="Watch News", idx_p="New releases, industry numbers and the stories behind them. Short, sourced summaries in our own words.",
    disc="Our own summary of the cited sources, written in our own words. Informational only, not investment advice. No manufacturer or publisher photos are used. Check the linked sources for full details and images.",
    home="/", hubp="/news/", other="ar", site="Your Reference | YR Watches", nav_other="العربية"),
- "ar": dict(lang="ar", dir="rtl", dc="آخر الأخبار", eyebrow="أخبار · ساعات", sec_facts="أهم المعلومات", sec_src="المصادر",
+ "ar": dict(lang="ar", dir="rtl", dc="آخر الأخبار", eyebrow="أخبار · ساعات", sec_facts="أهم المعلومات", watch="شاهد فيديو YR على يوتيوب", sec_src="المصادر",
    back="&rarr; كل الأخبار", hub="الأخبار", idx_title="أخبار الساعات | يور ريفرنس", idx_desc="أخبار يومية عن الساعات بالعربية والإنجليزية: إصدارات جديدة، أرقام السوق ومعناها. المصادر مذكورة في كل خبر.",
    idx_h="أخبار الساعات", idx_p="إصدارات جديدة وأرقام الصناعة والقصة وراءها. ملخصات قصيرة بالمصادر وبصياغتنا.",
    disc="هذا ملخص بصياغتنا لما ورد في المصادر المذكورة. محتوى معلوماتي وليس نصيحة استثمار. لا نستخدم صور الشركات أو المواقع. راجع المصادر للتفاصيل الكاملة والصور.",
@@ -101,12 +101,14 @@ for s in stories:
         facts = f'<h2 class="sec">{l["sec_facts"]}</h2><table class="facts">{facts}</table>' if facts else ""
         paras = "".join(f"<p>{E(x)}</p>" if not x.startswith("##") else f'<h2 class="sec">{E(x[2:].strip())}</h2>' for x in t["body"])
         src = "".join(f'<li><a href="{E(u)}" rel="noopener" target="_blank">{E(n)}</a></li>' for n, u in s["sources"])
+        vid = (f'<p class="vid"><a class="btn" href="{E(s["video"])}" rel="noopener" target="_blank">{l["watch"]}</a></p>' if s.get("video") else "")
         body = f'''<article class="article">
 <div class="eyebrow">{l["eyebrow"]}</div>
 <h1>{E(t["title"])}</h1>
 <div class="meta"><bdi>YR Watches</bdi> &middot; <bdi>{dates(s["date"], lang)}</bdi></div>
 <div class="ncard"><div class="b">{E(s["brand"][lang])}</div><div class="c">{E(s["cat"][lang])}</div></div>
 <p class="lede">{E(t["dek"])}</p>
+{vid}
 {paras}
 {facts}
 <h2 class="sec">{l["sec_src"]}</h2><ul class="src">{src}</ul>
@@ -135,3 +137,4 @@ sm = "".join(f'<url><loc>{url("en", s["slug"])}</loc><xhtml:link rel="alternate"
 sm = f'<url><loc>{url("en")}</loc><xhtml:link rel="alternate" hreflang="en" href="{url("en")}"/><xhtml:link rel="alternate" hreflang="ar" href="{url("ar")}"/></url>\n<url><loc>{url("ar")}</loc><xhtml:link rel="alternate" hreflang="en" href="{url("en")}"/><xhtml:link rel="alternate" hreflang="ar" href="{url("ar")}"/></url>\n' + sm
 open(f"{out}/sitemap_news.txt", "w", encoding="utf-8").write(sm)
 print("built", len(stories))
+
