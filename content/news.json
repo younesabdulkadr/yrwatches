@@ -1,5 +1,45 @@
 [
  {
+  "slug": "tudor-monarch-100th-anniversary",
+  "date": "2026-12-04",
+  "brand": {
+   "en": "Tudor",
+   "ar": "تودور"
+  },
+  "cat": {
+   "en": "New release",
+   "ar": "إصدار جديد"
+  },
+  "title": {
+   "en": "Tudor Monarch: a 39 mm vintage-style watch for the brand's 100th anniversary",
+   "ar": "تودور Monarch: ساعة 39 ملم بطابع كلاسيكي في مئوية العلامة"
+  },
+  "dek": {
+   "en": "The new Monarch borrows from a century of Tudor design, with a papyrus dial, snowflake hands and a mix of Roman and Arabic numerals.",
+   "ar": "تستلهم Monarch الجديدة قرناً من تصاميم تودور، بميناء بلون البردي وعقارب ندفة الثلج وخليط من الأرقام الرومانية والعربية."
+  }
+ },
+ {
+  "slug": "longines-conquest-chrono-ski-edition-2027",
+  "date": "2026-12-04",
+  "brand": {
+   "en": "Longines",
+   "ar": "لونجين"
+  },
+  "cat": {
+   "en": "Limited edition",
+   "ar": "إصدار محدود"
+  },
+  "title": {
+   "en": "Longines Conquest Chrono Ski Edition 2027: titanium, carbon fibre and a snowflake dial, 2,027 pieces",
+   "ar": "لونجين Conquest Chrono Ski Edition 2027: تيتانيوم وألياف كربون وميناء ندفة ثلج، 2,027 قطعة"
+  },
+  "dek": {
+   "en": "A 41 mm sandblasted titanium chronograph weighing 104 grams, priced at USD 4,650.",
+   "ar": "كرونوغراف بقطر 41 ملم من التيتانيوم المرمّل بوزن 104 غرامات، وسعره 4,650 دولاراً."
+  }
+ },
+ {
   "slug": "vacheron-constantin-grand-complication-acanthus-leaves",
   "date": "2026-12-03",
   "brand": {
