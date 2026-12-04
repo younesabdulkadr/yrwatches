@@ -20,6 +20,26 @@
   }
  },
  {
+  "slug": "vostok-amphibia-soviet-dive-watch",
+  "date": "2026-12-04",
+  "brand": {
+   "en": "Vostok",
+   "ar": "فوستوك"
+  },
+  "cat": {
+   "en": "Icon",
+   "ar": "أيقونة"
+  },
+  "title": {
+   "en": "Vostok Amphibia: the Soviet dive watch that seals tighter the deeper it goes",
+   "ar": "فوستوك أمفيبيا: ساعة الغوص السوفييتية التي يشتد إحكامها كلما نزلت أعمق"
+  },
+  "dek": {
+   "en": "A 1967 design for the Soviet military that is still made today, rated to 200 m and sold for roughly 70 to 90 US dollars.",
+   "ar": "تصميم من عام 1967 للجيش السوفييتي ما زال يُصنع حتى اليوم، بمقاومة للماء حتى 200 متر وسعر يقارب 70 إلى 90 دولاراً."
+  }
+ },
+ {
   "slug": "vacheron-constantin-grand-complication-acanthus-leaves",
   "date": "2026-12-03",
   "brand": {
