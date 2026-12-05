@@ -1,5 +1,65 @@
 [
  {
+  "slug": "rado-captain-cook-discover",
+  "date": "2026-12-05",
+  "brand": {
+   "en": "Rado",
+   "ar": "رادو"
+  },
+  "cat": {
+   "en": "New release",
+   "ar": "إصدار جديد"
+  },
+  "title": {
+   "en": "Rado drops the dive bezel: the new Captain Cook Discover, in full ceramic",
+   "ar": "رادو تتخلى عن إطار الغوص الدوّار: كابتن كوك ديسكوفر الجديدة بسيراميك كامل"
+  },
+  "dek": {
+   "en": "Five versions in black or white high-tech ceramic, an 80-hour automatic movement and 150 metres of water resistance, priced at 4,250 US dollars and available now.",
+   "ar": "خمس نسخ بالسيراميك عالي التقنية الأسود أو الأبيض، حركة أوتوماتيكية باحتياطي 80 ساعة ومقاومة للماء حتى 150 متراً، بسعر 4,250 دولاراً ومتاحة الآن."
+  }
+ },
+ {
+  "slug": "orient-star-m45-f8-moon-phase-75-years",
+  "date": "2026-12-05",
+  "brand": {
+   "en": "Orient Star",
+   "ar": "أورينت ستار"
+  },
+  "cat": {
+   "en": "New release",
+   "ar": "إصدار جديد"
+  },
+  "title": {
+   "en": "Orient Star marks 75 years with a moon phase limited to 140 pieces",
+   "ar": "أورينت ستار تحتفل بـ75 عاماً بساعة أطوار قمر محدودة بـ140 قطعة"
+  },
+  "dek": {
+   "en": "The M45 F8 Mechanical Moon Phase Hand Winding gets a night-sky dial made with Epson printing technology, an in-house 70-hour hand-wound movement, and a price of 3,400 US dollars.",
+   "ar": "ساعة M45 F8 ميكانيكال مون فايز بميناء سماء ليلية مصنوع بتقنية طباعة إبسون، حركة يدوية التعبئة داخلية باحتياطي 70 ساعة، وسعر 3,400 دولار."
+  }
+ },
+ {
+  "slug": "holthinrichs-sartory-billard-new-deco",
+  "date": "2026-12-05",
+  "brand": {
+   "en": "Holthinrichs x Sartory-Billard",
+   "ar": "هولثينريكس × سارتوري-بيار"
+  },
+  "cat": {
+   "en": "New release",
+   "ar": "إصدار جديد"
+  },
+  "title": {
+   "en": "A Dutch and a French indie build one watch: the New Deco",
+   "ar": "صانع مستقل هولندي وآخر فرنسي يبنيان ساعة واحدة: نيو ديكو"
+  },
+  "dek": {
+   "en": "Holthinrichs and Sartory-Billard merge Art Nouveau and Art Deco in a titanium limited edition of 40 pieces per colour, sold exclusively by Exquisite Timepieces for 8,900 US dollars.",
+   "ar": "هولثينريكس وسارتوري-بيار يدمجان فن الآرت نوفو مع الآرت ديكو في إصدار تيتانيوم محدود بـ40 قطعة لكل لون، حصرياً لدى Exquisite Timepieces بسعر 8,900 دولار."
+  }
+ },
+ {
   "slug": "longines-conquest-chrono-ski-edition-2027",
   "date": "2026-12-04",
   "brand": {
