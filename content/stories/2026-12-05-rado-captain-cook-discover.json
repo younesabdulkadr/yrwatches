@@ -2,11 +2,27 @@
  "slug": "rado-captain-cook-discover",
  "date": "2026-12-05",
  "order": 3,
- "brand": {"en": "Rado", "ar": "رادو"},
- "cat": {"en": "New release", "ar": "إصدار جديد"},
+ "brand": {
+  "en": "Rado",
+  "ar": "رادو"
+ },
+ "cat": {
+  "en": "New release",
+  "ar": "إصدار جديد"
+ },
  "sources": [
-  ["Monochrome Watches: First Look, the new Captain Cook Discover collection", "https://monochrome-watches.com/rado-captain-cook-discover-collection-high-tech-ceramic-automatic-review-price/"],
-  ["Gear Patrol: Rado transforms its flagship diver into an everyday watch", "https://www.gearpatrol.com/watches/rado-captain-cook-discovery/"]
+  [
+   "Monochrome Watches: First Look, the new Captain Cook Discover collection",
+   "https://monochrome-watches.com/rado-captain-cook-discover-collection-high-tech-ceramic-automatic-review-price/"
+  ],
+  [
+   "Gear Patrol: Rado transforms its flagship diver into an everyday watch",
+   "https://www.gearpatrol.com/watches/rado-captain-cook-discovery/"
+  ],
+  [
+   "YR video: Rado Captain Cook Discover (YouTube Short)",
+   "https://youtube.com/shorts/60fSFUvXx6I"
+  ]
  ],
  "en": {
   "title": "Rado drops the dive bezel: the new Captain Cook Discover, in full ceramic",
@@ -21,11 +37,26 @@
    "Inside is the automatic Rado calibre R763, the brand's version of the Swatch Group Powermatic 80: 21,600 vibrations per hour, an 80-hour power reserve and a Nivachron hairspring for magnetic resistance, visible through a sapphire window in the titanium caseback. All five references belong to the permanent collection and cost the same: 4,100 euros, 4,250 US dollars or 3,550 Swiss francs."
   ],
   "facts": [
-   ["Announced", "December 4, 2026, available immediately"],
-   ["Case", "40.7 mm high-tech ceramic, black or white, 150 m water resistance"],
-   ["Versions", "5 references: wave-pattern dials in black or white ceramic, plus green, blue and red gradient dials"],
-   ["Movement", "Rado R763 automatic (Powermatic 80 base), 80-hour power reserve, Nivachron hairspring"],
-   ["Price", "EUR 4,100 / USD 4,250 / CHF 3,550, permanent collection"]
+   [
+    "Announced",
+    "December 4, 2026, available immediately"
+   ],
+   [
+    "Case",
+    "40.7 mm high-tech ceramic, black or white, 150 m water resistance"
+   ],
+   [
+    "Versions",
+    "5 references: wave-pattern dials in black or white ceramic, plus green, blue and red gradient dials"
+   ],
+   [
+    "Movement",
+    "Rado R763 automatic (Powermatic 80 base), 80-hour power reserve, Nivachron hairspring"
+   ],
+   [
+    "Price",
+    "EUR 4,100 / USD 4,250 / CHF 3,550, permanent collection"
+   ]
   ]
  },
  "ar": {
@@ -41,11 +72,27 @@
    "في الداخل حركة رادو الأوتوماتيكية R763، وهي نسخة العلامة من حركة باورماتيك 80 التابعة لمجموعة سواتش: تردد 21,600 اهتزازة في الساعة، واحتياطي طاقة 80 ساعة، ونابض شعري Nivachron مقاوم للمغناطيسية، ويمكن رؤيتها عبر نافذة ياقوتية في الغطاء الخلفي التيتانيوم. النسخ الخمس كلها ضمن المجموعة الدائمة وبنفس السعر: 4,100 يورو أو 4,250 دولاراً أو 3,550 فرنكاً سويسرياً."
   ],
   "facts": [
-   ["الإعلان", "4 ديسمبر 2026، ومتاحة فوراً"],
-   ["العلبة", "سيراميك عالي التقنية بقطر 40.7 ملم، أسود أو أبيض، مقاومة للماء 150 متراً"],
-   ["النسخ", "5 مراجع: موانٍ بنمط موجي بعلبة سوداء أو بيضاء، وموانٍ متدرجة خضراء وزرقاء وحمراء"],
-   ["الحركة", "رادو R763 أوتوماتيكية (أساس باورماتيك 80)، احتياطي 80 ساعة، نابض Nivachron"],
-   ["السعر", "4,100 يورو / 4,250 دولار / 3,550 فرنك سويسري، ضمن المجموعة الدائمة"]
+   [
+    "الإعلان",
+    "4 ديسمبر 2026، ومتاحة فوراً"
+   ],
+   [
+    "العلبة",
+    "سيراميك عالي التقنية بقطر 40.7 ملم، أسود أو أبيض، مقاومة للماء 150 متراً"
+   ],
+   [
+    "النسخ",
+    "5 مراجع: موانٍ بنمط موجي بعلبة سوداء أو بيضاء، وموانٍ متدرجة خضراء وزرقاء وحمراء"
+   ],
+   [
+    "الحركة",
+    "رادو R763 أوتوماتيكية (أساس باورماتيك 80)، احتياطي 80 ساعة، نابض Nivachron"
+   ],
+   [
+    "السعر",
+    "4,100 يورو / 4,250 دولار / 3,550 فرنك سويسري، ضمن المجموعة الدائمة"
+   ]
   ]
- }
+ },
+ "video": "https://youtube.com/shorts/60fSFUvXx6I"
 }
