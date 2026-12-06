@@ -1,5 +1,25 @@
 [
  {
+  "slug": "five-watches-that-look-pricier-than-they-cost",
+  "date": "2026-12-06",
+  "brand": {
+   "en": "Five picks",
+   "ar": "خمس ساعات"
+  },
+  "cat": {
+   "en": "Video",
+   "ar": "فيديو"
+  },
+  "title": {
+   "en": "5 watches that look far more expensive than they are",
+   "ar": "5 ساعات تبدو أغلى من سعرها بكثير"
+  },
+  "dek": {
+   "en": "Tissot PRX Quartz, Citizen Tsuyosa, Seiko Presage SSA463J1, Orient Bambino and Bulova Super Seville: real steel, sapphire or automatic movements, roughly 200 to 700 US dollars.",
+   "ar": "تيسو PRX كوارتز، سيتيزن تسويوسا، سيكو بريساج SSA463J1، أورينت بامبينو وبولوفا سوبر سيفيل: فولاذ حقيقي وزجاج ياقوتي أو حركات أوتوماتيكية، بنحو 200 إلى 700 دولار."
+  }
+ },
+ {
   "slug": "rado-captain-cook-discover",
   "date": "2026-12-05",
   "brand": {
