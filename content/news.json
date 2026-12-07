@@ -1,5 +1,45 @@
 [
  {
+  "slug": "unimatic-modello-cinque-superslim",
+  "date": "2026-12-07",
+  "brand": {
+   "en": "Unimatic",
+   "ar": "يونيماتيك"
+  },
+  "cat": {
+   "en": "New release",
+   "ar": "إصدار جديد"
+  },
+  "title": {
+   "en": "Unimatic slims down the Modello Cinque: 8.25 mm, 36 mm, 300 m, in fango and baby pink",
+   "ar": "يونيماتيك تُنحّف موديلو تشينكوي: 8.25 ملم و36 ملم و300 متر، بلوني فانغو ووردي"
+  },
+  "dek": {
+   "en": "The Milan brand cuts the case height from 11.05 mm to 8.25 mm, keeps 300 metres of water resistance and limits each colour to 150 pieces at 1,000 US dollars.",
+   "ar": "العلامة الميلانية تخفض ارتفاع العلبة من 11.05 ملم إلى 8.25 ملم مع الحفاظ على مقاومة 300 متر، وتحدد كل لون بـ150 قطعة بسعر 1,000 دولار."
+  }
+ },
+ {
+  "slug": "g-shock-gravitymaster-gwr-b3000sc-kevlar",
+  "date": "2026-12-07",
+  "brand": {
+   "en": "G-Shock",
+   "ar": "جي-شوك"
+  },
+  "cat": {
+   "en": "Now in Europe",
+   "ar": "وصلت إلى أوروبا"
+  },
+  "title": {
+   "en": "G-Shock GravityMaster GWR-B3000SC-1A: the aviation-style fabric strap version reaches Europe at 999 euros",
+   "ar": "جي-شوك جرافيتي ماستر GWR-B3000SC-1A: نسخة الحزام القماشي بطابع الطيران تصل إلى أوروبا بـ999 يورو"
+  },
+  "dek": {
+   "en": "A carbon-and-steel case, sapphire crystal, solar power and a Kevlar strap with a yellow pull tab. Casio's Dutch, French and Spanish stores now sell it.",
+   "ar": "علبة من الكربون والفولاذ وزجاج ياقوتي وطاقة شمسية وحزام كيفلار بلسان أصفر. وتبيعها الآن متاجر كاسيو في هولندا وفرنسا وإسبانيا."
+  }
+ },
+ {
   "slug": "casio-mts-120d-sapphire-us-launch",
   "date": "2026-12-06",
   "brand": {
