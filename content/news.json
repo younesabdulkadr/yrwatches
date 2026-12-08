@@ -1,5 +1,25 @@
 [
  {
+  "slug": "citizen-kei-automatic-us-launch",
+  "date": "2026-12-08",
+  "brand": {
+   "en": "Citizen",
+   "ar": "سيتيزن"
+  },
+  "cat": {
+   "en": "US launch",
+   "ar": "إطلاق أمريكي"
+  },
+  "title": {
+   "en": "Citizen's Japan-born Kei automatic reaches the US: 38 mm, 60-hour reserve, from 575 dollars",
+   "ar": "ساعة سيتيزن كي الأوتوماتيكية اليابانية تصل إلى أمريكا: 38 ملم واحتياطي 60 ساعة بسعر يبدأ من 575 دولاراً"
+  },
+  "dek": {
+   "en": "Citizen's US store sells three of the six Kei models as plain 'Automatic'. The same watch costs about 329 euros in Spain and 68,200 yen in Japan.",
+   "ar": "متجر سيتيزن الأمريكي يبيع ثلاثة من ستة موديلات كي باسم 'Automatic' فقط. وتُباع الساعة نفسها بنحو 329 يورو في إسبانيا و68,200 ين في اليابان."
+  }
+ },
+ {
   "slug": "zelos-artemis-tantalum",
   "date": "2026-12-08",
   "brand": {
