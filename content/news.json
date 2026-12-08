@@ -1,5 +1,25 @@
 [
  {
+  "slug": "zelos-artemis-tantalum",
+  "date": "2026-12-08",
+  "brand": {
+   "en": "Zelos",
+   "ar": "زيلوس"
+  },
+  "cat": {
+   "en": "On sale today",
+   "ar": "يُطرح اليوم"
+  },
+  "title": {
+   "en": "Zelos Artemis Tantalum: a hand-wound tantalum watch for 2,199 dollars, on sale December 8",
+   "ar": "زيلوس أرتميس تانتاليوم: ساعة يدوية التعبئة من التانتالوم بـ2,199 دولار، تُباع من 8 ديسمبر"
+  },
+  "dek": {
+   "en": "The microbrand pairs a tantalum case with a titanium dial and a Swiss La Joux-Perret D100 movement, next to three cheaper titanium versions.",
+   "ar": "تجمع العلامة المستقلة بين علبة من التانتالوم وميناء تيتانيوم وحركة La Joux-Perret D100 السويسرية، إلى جانب ثلاث نسخ تيتانيوم أرخص."
+  }
+ },
+ {
   "slug": "unimatic-modello-cinque-superslim",
   "date": "2026-12-07",
   "brand": {
