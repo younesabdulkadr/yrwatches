@@ -1,0 +1,50 @@
+{
+ "slug": "lange-odysseus-platinum",
+ "date": "2026-12-09",
+ "order": 1,
+ "brand": {"en": "A. Lange & Söhne", "ar": "أيه. لانغه أند زونه"},
+ "cat": {"en": "New release", "ar": "إصدار جديد"},
+ "sources": [
+  ["A. Lange & Söhne press: Odysseus in platinum (December 7, 2026)", "https://press.alange-soehne.com/odysseus-in-platinum/"],
+  ["Monochrome: First Look - A. Lange & Söhne Odysseus now in Platinum (December 7, 2026)", "https://monochrome-watches.com/2026-a-lange-sohne-odysseus-platinum-limited-edition-new-micro-adjustment-clasp-review-price/"],
+  ["Hodinkee: Introducing the A. Lange & Söhne Odysseus Platinum (December 7, 2026)", "https://www.hodinkee.com/articles/a-lange-and-sohne-odysseus-platinum"]
+ ],
+ "en": {
+  "title": "A. Lange & Söhne Odysseus in platinum for the first time, limited to 250 pieces",
+  "dek": "The sporty-elegant Odysseus gets a 950 platinum case, a rhodie-coloured dial and a new rubber strap with a platinum micro-adjust buckle.",
+  "body": [
+   "A. Lange & Söhne announced the platinum Odysseus on December 7, 2026. It is the fifth version of the sporty-elegant model introduced in 2019, after stainless steel, white gold, titanium and Honey Gold, and the first in 950 platinum. The edition is limited to 250 pieces, with the individual number engraved on the case, and the price is available on request.",
+   "## Case and dial",
+   "The case keeps the Odysseus proportions at 40.5 mm in diameter and 11.1 mm high, brushed with polished chamfers, and water resistant to 120 m thanks to a screw-down crown and screwed caseback. The large day-of-week and outsize date displays, corrected by pushers above and below the crown, stand out in black on white against the new rhodie-coloured dial. The hour ring and small-seconds scale carry a new embossed surface structure, and a red 60 marks the minute track. Hands and baton appliques are black-rhodiumed with luminous coating.",
+   "## Movement",
+   "Inside is the manufacture calibre L155.1 Datomatic, designed for the Odysseus in 2019. The self-winding movement is built from 312 parts, runs at 4 hertz and holds a 50-hour power reserve. Its balance is regulated by four countersunk poising screws with a freely oscillating in-house balance spring, and the black-rhodiumed central rotor carries a 950 platinum centrifugal mass.",
+   "## A first for the strap",
+   "The watch introduces a newly developed integrated rubber strap, available for the first time in different lengths to match the wrist. Its platinum deployant buckle, a first combined with a rubber strap, has a push-button mechanism that fine-adjusts the length by a few millimetres without opening the clasp."
+  ],
+  "facts": [
+   ["Announced", "December 7, 2026"],
+   ["Case", "40.5 mm 950 platinum, 11.1 mm high, 120 m"],
+   ["Movement", "L155.1 Datomatic, self-winding, 312 parts, 50 h"],
+   ["Edition", "Limited to 250 pieces, price on request"]
+  ]
+ },
+ "ar": {
+  "title": "أيه. لانغه أند زونه أوديسيوس بالبلاتين لأول مرة، بإصدار محدود من 250 قطعة",
+  "dek": "تحصل أوديسيوس الرياضية الأنيقة على علبة من البلاتين 950 وميناء بلون الرودييه وحزام مطاطي جديد بإبزيم بلاتيني قابل للضبط الدقيق.",
+  "body": [
+   "أعلنت أيه. لانغه أند زونه عن أوديسيوس البلاتينية في 7 ديسمبر 2026. وهي النسخة الخامسة من الطراز الرياضي الأنيق الذي قُدّم عام 2019، بعد الفولاذ والذهب الأبيض والتيتانيوم والذهب العسلي، والأولى من البلاتين 950. الإصدار محدود بـ250 قطعة مع رقم القطعة محفوراً على العلبة، والسعر عند الطلب.",
+   "## العلبة والميناء",
+   "تحافظ العلبة على أبعاد أوديسيوس بقطر 40.5 ملم وارتفاع 11.1 ملم، بتشطيب مصقول بالفرشاة مع حواف مُشطوفة لامعة، ومقاومة للماء حتى 120 متراً بفضل التاج والغطاء الخلفي الملولبين. يبرز عرضا يوم الأسبوع والتاريخ الكبيران، اللذان يُصحَّحان بزرّين فوق التاج وتحته، بالأسود على الأبيض أمام الميناء الجديد بلون الرودييه. يحمل حلقة الساعات وتدرج الثواني الصغيرة نقشاً سطحياً جديداً بارزاً، مع رقم 60 أحمر على مسار الدقائق. العقارب والمؤشرات المثبتة مغطاة بالروديوم الأسود مع مادة مضيئة.",
+   "## الحركة",
+   "في الداخل عيار L155.1 Datomatic المصنعي، الذي صُمم لأوديسيوس عام 2019. الحركة أوتوماتيكية من 312 قطعة، تعمل بتردد 4 هرتز وباحتياطي طاقة 50 ساعة. يُنظَّم الميزان بأربعة براغي موزونة غائرة مع نابض شعري مصنوع داخلياً، ويحمل الدوار المركزي المطلي بالروديوم الأسود كتلة طرد من البلاتين 950.",
+   "## سابقة في الحزام",
+   "تقدم الساعة حزاماً مطاطياً مدمجاً جديداً، يتوفر لأول مرة بأطوال مختلفة تناسب محيط المعصم. وإبزيمه البلاتيني القابل للطي، وهو الأول من نوعه مع حزام مطاطي، مزود بزر يتيح ضبط الطول بضعة مليمترات دون فتح الإبزيم."
+  ],
+  "facts": [
+   ["تاريخ الإعلان", "7 ديسمبر 2026"],
+   ["العلبة", "40.5 ملم بلاتين 950، ارتفاع 11.1 ملم، 120 متراً"],
+   ["الحركة", "L155.1 Datomatic أوتوماتيكية، 312 قطعة، 50 ساعة"],
+   ["الإصدار", "محدود بـ250 قطعة، السعر عند الطلب"]
+  ]
+ }
+}

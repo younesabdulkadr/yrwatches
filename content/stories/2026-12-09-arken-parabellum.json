@@ -1,0 +1,49 @@
+{
+ "slug": "arken-parabellum",
+ "date": "2026-12-09",
+ "order": 2,
+ "brand": {"en": "Arken", "ar": "أركن"},
+ "cat": {"en": "New release", "ar": "إصدار جديد"},
+ "sources": [
+  ["Fratello: Introducing the Arken Parabellum - a titanium GMT built to be prepared (December 7, 2026)", "https://www.fratellowatches.com/introducing-the-arken-parabellum-a-titanium-gmt-built-to-be-prepared/"],
+  ["aBlogtoWatch: Arken Parabellum, grade 4 titanium tool watch with a unique GMT complication (December 8, 2026)", "https://www.ablogtowatch.com/new-release-arken-parabellum-is-a-grade-4-titanium-tool-watch-with-a-unique-gmt-complication/"]
+ ],
+ "en": {
+  "title": "Arken Parabellum: a grade 4 titanium GMT with a hidden second time zone for 700 pounds",
+  "dek": "The British brand's third model hides its GMT display in the chapter ring and protects its movement with a reinforced three-part housing. Sales open December 12.",
+  "body": [
+   "British microbrand Arken presented the Parabellum on December 7, 2026, its third watch after the Alterum. It looks like a rugged three-hand tool watch, but a discreet GMT display and a reinforced movement housing set it apart. The watch goes on sale on the brand's website on December 12, 2026, at 700 pounds (about 900 US dollars), with delivery scheduled for January.",
+   "## Grade 4 titanium, an industry outlier",
+   "The 40 mm case, 13 mm thick and 46 mm lug to lug, is made entirely of grade 4 titanium, a material rarely used in watchmaking. This commercially pure variant is roughly twice as strong as the common grade 2 while keeping its hypoallergenic properties, and is mainly known from medical implants. The case mixes brushed and sandblasted surfaces, the lugs use screwed bars removable with a hex key, and water resistance reaches 200 m. A bidirectional bezel carries a gunmetal ceramic insert with a countdown scale, and all markings glow in BGW9 Super-LumiNova. The watch comes on an 18 mm nylon strap with titanium hardware.",
+   "## The hidden GMT",
+   "Arken calls its second-time-zone solution 'Two Is One': instead of a fourth hand or a 24-hour sub-dial, small apertures along the edge of the graphite-grey dial reveal a 24-hour scale engraved on the chapter ring. The Miyota 9075 inside is a 'flier' GMT movement running at 4 hertz with 42 hours of power reserve, so the local hour hand jumps in one-hour steps without stopping the watch. A circular window at 6 o'clock shows the date.",
+   "## Built to be prepared",
+   "The movement sits in a reinforced three-part housing: a solid brass anchor for stability, a thermoplastic polyurethane ring that dampens vibration, and a soft-iron cage against magnetic fields. Arken says the Parabellum has passed the ISO 1413 shock and ISO 764 anti-magnetic tests. Members of the Arken owners group get early access to an exclusive 'Arken Armoury' edition before the general launch."
+  ],
+  "facts": [
+   ["On sale", "December 12, 2026, delivery from January"],
+   ["Case", "40 mm grade 4 titanium, 13 mm thick, 46 mm lug to lug, 200 m"],
+   ["Movement", "Miyota 9075, GMT with jumping local hour, 42 h"],
+   ["Price", "700 GBP (about 900 USD)"]
+  ]
+ },
+ "ar": {
+  "title": "أركن بارابيلوم: ساعة GMT من تيتانيوم الدرجة الرابعة بتوقيت ثانٍ مخفي مقابل 700 جنيه",
+  "dek": "يخفي الطراز الثالث من العلامة البريطانية عرض GMT في حلقة الفصل، ويحمي حركته بهيكل داخلي معزز من ثلاثة أجزاء. يبدأ البيع في 12 ديسمبر.",
+  "body": [
+   "قدّمت العلامة البريطانية المستقلة أركن ساعة بارابيلوم في 7 ديسمبر 2026، وهي ثالث ساعاتها بعد ألتيروم. تبدو للوهلة الأولى ساعة أدوات متينة بثلاثة عقارب، لكن عرض GMT المخفي وهيكل الحركة المعزز يميزانها. تُطرح للبيع على موقع العلامة في 12 ديسمبر 2026 بسعر 700 جنيه إسترليني (نحو 900 دولار)، مع تسليم مجدول في يناير.",
+   "## تيتانيوم الدرجة الرابعة، خيار نادر",
+   "العلبة بقطر 40 ملم وسماكة 13 ملم و46 ملم بين القرنين مصنوعة بالكامل من تيتانيوم الدرجة الرابعة، وهو معدن نادر الاستخدام في صناعة الساعات. هذه النسخة النقية تجارياً أقوى بنحو الضعف من الدرجة الثانية الشائعة مع الحفاظ على خصائصها المضادة للحساسية، وتُعرف أساساً من مجال الغرسات الطبية. تجمع العلبة بين أسطح مصقولة بالفرشاة ومعالجة بالرمل، وتستخدم القرون قضباناً ملولبة تُفك بمفتاح سداسي، ومقاومة الماء 200 متر. الإطار ثنائي الاتجاه بإدراج خزفي بلون رمادي معدني وبتدرج عد تنازلي، وكل العلامات مضيئة بمادة BGW9 Super-LumiNova. تأتي الساعة بحزام نايلون بعرض 18 ملم مع قطع تيتانيوم.",
+   "## التوقيت الثاني المخفي",
+   "تسمي أركن حلها للتوقيت الثاني 'Two Is One': فبدلاً من عقرب رابع أو عداد فرعي بصيغة 24 ساعة، تكشف فتحات صغيرة على حافة الميناء الرمادي الجرافيتي تدرج 24 ساعة محفوراً على حلقة الفصل. حركة Miyota 9075 في الداخل من نوع GMT 'الطائر'، تعمل بتردد 4 هرتز واحتياطي طاقة 42 ساعة، فيقفز عقرب الساعات المحلي بخطوات ساعة كاملة دون إيقاف الساعة. نافذة دائرية عند الساعة 6 تعرض التاريخ.",
+   "## مصممة للجاهزية",
+   "تستقر الحركة في هيكل معزز من ثلاثة أجزاء: مرساة نحاسية صلبة للثبات، وحلقة من بولي يوريثان حراري تمتص الاهتزاز، وقفص من الحديد الطري ضد المجالات المغناطيسية. تقول أركن إن بارابيلوم اجتازت اختباري ISO 1413 للصدمات وISO 764 لمقاومة المغناطيسية. ويحصل أعضاء مجموعة مالكي أركن على وصول مبكر لنسخة حصرية باسم 'Arken Armoury' قبل الإطلاق العام."
+  ],
+  "facts": [
+   ["بدء البيع", "12 ديسمبر 2026، التسليم من يناير"],
+   ["العلبة", "40 ملم تيتانيوم درجة رابعة، سماكة 13 ملم، 46 ملم بين القرنين، 200 متر"],
+   ["الحركة", "Miyota 9075 بتوقيت GMT وقفزة ساعة محلية، 42 ساعة"],
+   ["السعر", "700 جنيه إسترليني (نحو 900 دولار)"]
+  ]
+ }
+}

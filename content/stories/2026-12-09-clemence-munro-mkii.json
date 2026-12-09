@@ -1,0 +1,45 @@
+{
+ "slug": "clemence-munro-mkii",
+ "date": "2026-12-09",
+ "order": 3,
+ "brand": {"en": "Clemence", "ar": "كليمنس"},
+ "cat": {"en": "New release", "ar": "إصدار جديد"},
+ "sources": [
+  ["Hodinkee: Introducing Clemence Munro MKII (December 8, 2026)", "https://www.hodinkee.com/articles/clemence-munro-mkii"],
+  ["Buying Time: Clemence Munro MKII, refined everyday watch with a new bracelet and four dials (December 9, 2026)", "https://www.buyingtime.news/clemence-munro-mkii-refined-everyday-watch-with-a-new-bracelet-and-four-colorful-dials/"]
+ ],
+ "en": {
+  "title": "Clemence Munro MKII: the Scottish everyday watch gets a better bracelet and four reworked dials",
+  "dek": "The update keeps the compact 37.5 mm case and adds a fully articulating bracelet with on-the-fly microadjust, from 549 pounds.",
+  "body": [
+   "Scottish microbrand Clemence launched the Munro MKII on December 8, 2026, an update of its time-only everyday sports watch. The original proportions are untouched: 37.5 mm in diameter, 45 mm lug to lug and 10 mm thick including the sapphire crystal, with 150 m of water resistance. It is available now and part of the permanent collection, priced at 549 pounds on an FKM rubber strap and 599 pounds on the steel bracelet (about 715 and 775 US dollars).",
+   "## What changed",
+   "The main upgrade is the bracelet, borrowed from the Photic MKII diver: fully articulated links that taper from 20 mm to 16 mm, on-the-fly microadjustment in the clasp and an included two-thirds link for fine fit. Inside, the automatic Miyota 9039 runs in an antimagnetic holder and is regulated to plus or minus 12 seconds per day.",
+   "## Four dials",
+   "The dial layout with alternating Arabic numerals and rectangular indices stays, but the four colourways were reworked. Pitch Black keeps its deep brushed black, Highland Amber gets a new media-blasted warm yellow, Spindrift carries a full-lume treatment with red cardinal markers, and Ridgeline keeps its tri-colour inclinometer scale with a new blasted matte finish meant to hold its colour in bright sunlight."
+  ],
+  "facts": [
+   ["Launched", "December 8, 2026, permanent collection"],
+   ["Case", "37.5 mm steel, 10 mm thick, 45 mm lug to lug, 150 m"],
+   ["Movement", "Miyota 9039, automatic, antimagnetic holder"],
+   ["Price", "549 GBP on rubber, 599 GBP on bracelet"]
+  ]
+ },
+ "ar": {
+  "title": "كليمنس مونرو MKII: الساعة الأسكتلندية اليومية بسوار محسّن وأربعة موانٍ مُجددة",
+  "dek": "يحافظ التحديث على العلبة المدمجة بقطر 37.5 ملم ويضيف سواراً مفصلياً كاملاً مع ضبط دقيق فوري، ابتداءً من 549 جنيهاً.",
+  "body": [
+   "أطلقت العلامة الأسكتلندية المستقلة كليمنس ساعة مونرو MKII في 8 ديسمبر 2026، تحديثاً لساعتها الرياضية اليومية بعرض الوقت فقط. الأبعاد الأصلية بقيت كما هي: قطر 37.5 ملم، 45 ملم بين القرنين وسماكة 10 ملم مع الزجاج الياقوتي، ومقاومة للماء حتى 150 متراً. الساعة متاحة الآن ضمن المجموعة الدائمة بسعر 549 جنيهاً إسترلينياً مع حزام مطاطي FKM و599 جنيهاً مع السوار الفولاذي (نحو 715 و775 دولاراً).",
+   "## ما الذي تغيّر",
+   "أبرز الترقيات السوار المستعار من ساعة الغوص Photic MKII: وصلات مفصلية كاملة تتدرج من 20 إلى 16 ملم، مع ضبط دقيق فوري في المشبك ووصلة بثلثي الحجم لملاءمة أدق. في الداخل تعمل حركة Miyota 9039 الأوتوماتيكية ضمن حاضن مضاد للمغناطيسية، وهي مضبوطة بدقة ±12 ثانية يومياً.",
+   "## أربعة موانٍ",
+   "يحتفظ الميناء بتصميمه المتناوب بين الأرقام العربية والمؤشرات المستطيلة، لكن الألوان الأربعة أُعيدت صياغتها: Pitch Black يحافظ على أسوده العميق المصقول، وHighland Amber يحصل على أصفر دافئ معالج بالتفجير الحبيبي، وSpindrift بطلاء مضيء كامل مع علامات حمراء عند المواضع الرئيسية، وRidgeline يحتفظ بتدرجه الميلي ثلاثي الألوان بتشطيب مطفي جديد يحافظ على حيوية اللون تحت ضوء الشمس."
+  ],
+  "facts": [
+   ["تاريخ الإطلاق", "8 ديسمبر 2026، ضمن المجموعة الدائمة"],
+   ["العلبة", "37.5 ملم فولاذ، سماكة 10 ملم، 45 ملم بين القرنين، 150 متراً"],
+   ["الحركة", "Miyota 9039 أوتوماتيكية في حاضن مضاد للمغناطيسية"],
+   ["السعر", "549 جنيهاً مع المطاط، 599 جنيهاً مع السوار"]
+  ]
+ }
+}
