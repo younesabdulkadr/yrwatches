@@ -1,5 +1,65 @@
 [
  {
+  "slug": "singer-caballero-sayyid-uae",
+  "date": "2026-12-10",
+  "brand": {
+   "en": "Singer Reimagined",
+   "ar": "سينغر ريإماجند"
+  },
+  "cat": {
+   "en": "New release",
+   "ar": "إصدار جديد"
+  },
+  "title": {
+   "en": "Singer Reimagined Caballero Sayyid: a white-dial UAE edition limited to 15 pieces",
+   "ar": "سينغر ريإماجند كاباييرو سيّد: نسخة إماراتية بميناء أبيض محدودة بـ15 قطعة"
+  },
+  "dek": {
+   "en": "Made for Ahmed Seddiqi, the titanium Caballero puts its four movement barrels in the spotlight, exclusively in Seddiqi's UAE boutiques.",
+   "ar": "صُنعت لأحمد صديقي، وتُبرز كاباييرو التيتانيوم براميل حركتها الأربعة، حصراً في متاجر صديقي بالإمارات."
+  }
+ },
+ {
+  "slug": "greubel-forsey-nano-foudroyante-titanium",
+  "date": "2026-12-10",
+  "brand": {
+   "en": "Greubel Forsey",
+   "ar": "غروبل فورسي"
+  },
+  "cat": {
+   "en": "New release",
+   "ar": "إصدار جديد"
+  },
+  "title": {
+   "en": "Greubel Forsey Nano Foudroyante now in titanium, at 490,000 Swiss francs",
+   "ar": "غروبل فورسي نانو فودرويانت الآن بالتيتانيوم، بسعر 490,000 فرنك سويسري"
+  },
+  "dek": {
+   "en": "The GPHG Mechanical Exception winner returns in a 37.9 mm titanium case, with production forecast at just ten to twelve pieces a year.",
+   "ar": "تعود الساعة الفائزة بجائزة الاستثناء الميكانيكي في GPHG بعلبة تيتانيوم بقطر 37.9 ملم، وبإنتاج متوقع لا يتجاوز عشر إلى اثنتي عشرة قطعة سنوياً."
+  }
+ },
+ {
+  "slug": "seiko-presage-japanese-garden",
+  "date": "2026-12-10",
+  "brand": {
+   "en": "Seiko",
+   "ar": "سيكو"
+  },
+  "cat": {
+   "en": "New release",
+   "ar": "إصدار جديد"
+  },
+  "title": {
+   "en": "Seiko Presage Japanese Garden: two new Zen-garden dial dress watches for 570 euros",
+   "ar": "سيكو بريساج جابانيز غاردن: ساعتا أناقة جديدتان بميناء الحديقة اليابانية مقابل 570 يورو"
+  },
+  "dek": {
+   "en": "The HCB012J1 in ivory and the HCB013J1 in black bring the raked-gravel dial texture back, now with a sapphire crystal and a steel bracelet.",
+   "ar": "تعيد HCB012J1 بالعاجي وHCB013J1 بالأسود نقش الحصى المُسرّح على الميناء، مع زجاج ياقوتي وسوار فولاذي هذه المرة."
+  }
+ },
+ {
   "slug": "clemence-munro-mkii",
   "date": "2026-12-09",
   "brand": {
