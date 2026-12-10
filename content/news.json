@@ -1,5 +1,25 @@
 [
  {
+  "slug": "casio-cmk-100-titanium-automatic",
+  "date": "2026-12-10",
+  "brand": {
+   "en": "Casio",
+   "ar": "كاسيو"
+  },
+  "cat": {
+   "en": "Video companion",
+   "ar": "من القناة"
+  },
+  "title": {
+   "en": "Casio CMK-100: what you get for $440 in a titanium automatic",
+   "ar": "كاسيو CMK-100: ماذا تحصل عليه مقابل 440 دولاراً في ساعة أوتوماتيكية من التيتانيوم؟"
+  },
+  "dek": {
+   "en": "The $440 price is for the titanium bracelet. The versions on cloth or leather use the same 38 mm titanium case and Japanese automatic movement.",
+   "ar": "سعر 440 دولاراً يخص نسخة سوار التيتانيوم. أما نسخ القماش والجلد فتأتي بالعلبة نفسها بقطر 38 ملم والحركة الأوتوماتيكية اليابانية نفسها."
+  }
+ },
+ {
   "slug": "singer-caballero-sayyid-uae",
   "date": "2026-12-10",
   "brand": {
