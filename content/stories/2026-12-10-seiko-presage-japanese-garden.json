@@ -1,0 +1,45 @@
+{
+ "slug": "seiko-presage-japanese-garden",
+ "date": "2026-12-10",
+ "order": 1,
+ "brand": {"en": "Seiko", "ar": "سيكو"},
+ "cat": {"en": "New release", "ar": "إصدار جديد"},
+ "sources": [
+  ["Monochrome: Seiko expands the Presage Japanese Garden series with the HCB012J1 and HCB013J1 (December 9, 2026)", "https://monochrome-watches.com/first-look-review-seiko-presage-japanese-garden-hcb012j1-hcb013j1-calibre-4r35-zen-garden-ivory-black-specs-price/"],
+  ["The Daily Repeater: Seiko expands the Presage Japanese Garden series with two new dress watches (December 9, 2026)", "https://dailyrepeater.com/story/12884"]
+ ],
+ "en": {
+  "title": "Seiko Presage Japanese Garden: two new Zen-garden dial dress watches for 570 euros",
+  "dek": "The HCB012J1 in ivory and the HCB013J1 in black bring the raked-gravel dial texture back, now with a sapphire crystal and a steel bracelet.",
+  "body": [
+   "Seiko presented two new Presage Japanese Garden references on December 9, 2026: the HCB012J1 with an ivory dial and the HCB013J1 in black. The line's pressed dial texture imitates the raked gravel of Karesansui dry gardens, where the furrows evoke rippling water. Both watches arrive on February 1, 2027, at 570 euros.",
+   "## Case and dial",
+   "The stainless steel case measures 41.7 mm in diameter and 11.7 mm thick. Unlike the Hardlex-covered Cocktail Time models, this pair gets a dual-curved sapphire crystal, and a see-through screw-down caseback shows the movement. Water resistance is 30 m, in line with the dress-watch character. Roman numerals sit at the cardinal positions next to baton indices, with slim tapered hands, a central seconds and a date window at 6 o'clock.",
+   "## Movement and price",
+   "Inside is Seiko's in-house calibre 4R35, the automatic that underpins the brand's entry-level mechanical range: 21,600 vibrations per hour, 23 jewels and about 41 hours of power reserve, with hacking seconds. Both references come on a five-row steel bracelet with a folding clasp. At 570 euros they sit slightly above the Cocktail Time models, which the sapphire crystal and bracelet help justify."
+  ],
+  "facts": [
+   ["Announced", "December 9, 2026, in stores February 1, 2027"],
+   ["Case", "41.7 mm steel, 11.7 mm thick, sapphire crystal, 30 m"],
+   ["Movement", "Seiko 4R35, automatic, about 41 h"],
+   ["Price", "570 EUR"]
+  ]
+ },
+ "ar": {
+  "title": "سيكو بريساج جابانيز غاردن: ساعتا أناقة جديدتان بميناء الحديقة اليابانية مقابل 570 يورو",
+  "dek": "تعيد HCB012J1 بالعاجي وHCB013J1 بالأسود نقش الحصى المُسرّح على الميناء، مع زجاج ياقوتي وسوار فولاذي هذه المرة.",
+  "body": [
+   "قدّمت سيكو مرجعين جديدين من بريساج جابانيز غاردن في 9 ديسمبر 2026: HCB012J1 بميناء عاجي وHCB013J1 بميناء أسود. يحاكي نقش الميناء المضغوط الحصى المُسرّح في حدائق كاريسانسوي الجافة، حيث توحي الأخاديد بتموجات الماء. تصل الساعتان إلى المتاجر في 1 فبراير 2027 بسعر 570 يورو.",
+   "## العلبة والميناء",
+   "العلبة من الفولاذ بقطر 41.7 ملم وسماكة 11.7 ملم. وعلى عكس طرازات كوكتيل تايم بزجاج هاردلكس، تحصل الساعتان على زجاج ياقوتي مزدوج التقوّس، مع غطاء خلفي شفاف ملولب يُظهر الحركة. مقاومة الماء 30 متراً بما يناسب طابع ساعة الأناقة. أرقام رومانية عند المواضع الرئيسية مع مؤشرات عصوية، وعقارب مدببة رفيعة وعقرب ثوانٍ مركزي ونافذة تاريخ عند الساعة 6.",
+   "## الحركة والسعر",
+   "في الداخل عيار سيكو 4R35 المصنوع داخلياً، الحركة الأوتوماتيكية التي ترتكز عليها تشكيلة العلامة الميكانيكية الاقتصادية: 21,600 اهتزازة في الساعة، 23 جوهرة واحتياطي طاقة نحو 41 ساعة مع إيقاف للثواني. تأتي الساعتان بسوار فولاذي من خمس وصلات مع مشبك قابل للطي. وبسعر 570 يورو تقعان أعلى قليلاً من طرازات كوكتيل تايم، وهو فارق يبرره الزجاج الياقوتي والسوار."
+  ],
+  "facts": [
+   ["تاريخ الإعلان", "9 ديسمبر 2026، في المتاجر 1 فبراير 2027"],
+   ["العلبة", "41.7 ملم فولاذ، سماكة 11.7 ملم، زجاج ياقوتي، 30 متراً"],
+   ["الحركة", "سيكو 4R35 أوتوماتيكية، نحو 41 ساعة"],
+   ["السعر", "570 يورو"]
+  ]
+ }
+}

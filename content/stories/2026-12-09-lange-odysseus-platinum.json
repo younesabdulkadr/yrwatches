@@ -2,12 +2,27 @@
  "slug": "lange-odysseus-platinum",
  "date": "2026-12-09",
  "order": 1,
- "brand": {"en": "A. Lange & Söhne", "ar": "أيه. لانغه أند زونه"},
- "cat": {"en": "New release", "ar": "إصدار جديد"},
+ "brand": {
+  "en": "A. Lange & Söhne",
+  "ar": "أيه. لانغه أند زونه"
+ },
+ "cat": {
+  "en": "New release",
+  "ar": "إصدار جديد"
+ },
  "sources": [
-  ["A. Lange & Söhne press: Odysseus in platinum (December 7, 2026)", "https://press.alange-soehne.com/odysseus-in-platinum/"],
-  ["Monochrome: First Look - A. Lange & Söhne Odysseus now in Platinum (December 7, 2026)", "https://monochrome-watches.com/2026-a-lange-sohne-odysseus-platinum-limited-edition-new-micro-adjustment-clasp-review-price/"],
-  ["Hodinkee: Introducing the A. Lange & Söhne Odysseus Platinum (December 7, 2026)", "https://www.hodinkee.com/articles/a-lange-and-sohne-odysseus-platinum"]
+  [
+   "A. Lange & Söhne press: Odysseus in platinum (December 7, 2026)",
+   "https://press.alange-soehne.com/odysseus-in-platinum/"
+  ],
+  [
+   "Monochrome: First Look - A. Lange & Söhne Odysseus now in Platinum (December 7, 2026)",
+   "https://monochrome-watches.com/2026-a-lange-sohne-odysseus-platinum-limited-edition-new-micro-adjustment-clasp-review-price/"
+  ],
+  [
+   "Hodinkee: Introducing the A. Lange & Söhne Odysseus Platinum (December 7, 2026)",
+   "https://www.hodinkee.com/articles/a-lange-and-sohne-odysseus-platinum"
+  ]
  ],
  "en": {
   "title": "A. Lange & Söhne Odysseus in platinum for the first time, limited to 250 pieces",
@@ -22,10 +37,22 @@
    "The watch introduces a newly developed integrated rubber strap, available for the first time in different lengths to match the wrist. Its platinum deployant buckle, a first combined with a rubber strap, has a push-button mechanism that fine-adjusts the length by a few millimetres without opening the clasp."
   ],
   "facts": [
-   ["Announced", "December 7, 2026"],
-   ["Case", "40.5 mm 950 platinum, 11.1 mm high, 120 m"],
-   ["Movement", "L155.1 Datomatic, self-winding, 312 parts, 50 h"],
-   ["Edition", "Limited to 250 pieces, price on request"]
+   [
+    "Announced",
+    "December 7, 2026"
+   ],
+   [
+    "Case",
+    "40.5 mm 950 platinum, 11.1 mm high, 120 m"
+   ],
+   [
+    "Movement",
+    "L155.1 Datomatic, self-winding, 312 parts, 50 h"
+   ],
+   [
+    "Edition",
+    "Limited to 250 pieces, price on request"
+   ]
   ]
  },
  "ar": {
@@ -41,10 +68,23 @@
    "تقدم الساعة حزاماً مطاطياً مدمجاً جديداً، يتوفر لأول مرة بأطوال مختلفة تناسب محيط المعصم. وإبزيمه البلاتيني القابل للطي، وهو الأول من نوعه مع حزام مطاطي، مزود بزر يتيح ضبط الطول بضعة مليمترات دون فتح الإبزيم."
   ],
   "facts": [
-   ["تاريخ الإعلان", "7 ديسمبر 2026"],
-   ["العلبة", "40.5 ملم بلاتين 950، ارتفاع 11.1 ملم، 120 متراً"],
-   ["الحركة", "L155.1 Datomatic أوتوماتيكية، 312 قطعة، 50 ساعة"],
-   ["الإصدار", "محدود بـ250 قطعة، السعر عند الطلب"]
+   [
+    "تاريخ الإعلان",
+    "7 ديسمبر 2026"
+   ],
+   [
+    "العلبة",
+    "40.5 ملم بلاتين 950، ارتفاع 11.1 ملم، 120 متراً"
+   ],
+   [
+    "الحركة",
+    "L155.1 Datomatic أوتوماتيكية، 312 قطعة، 50 ساعة"
+   ],
+   [
+    "الإصدار",
+    "محدود بـ250 قطعة، السعر عند الطلب"
+   ]
   ]
- }
+ },
+ "video": "https://youtube.com/shorts/WrHYtBHIhXg"
 }

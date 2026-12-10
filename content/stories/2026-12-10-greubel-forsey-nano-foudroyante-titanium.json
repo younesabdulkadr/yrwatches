@@ -1,0 +1,45 @@
+{
+ "slug": "greubel-forsey-nano-foudroyante-titanium",
+ "date": "2026-12-10",
+ "order": 2,
+ "brand": {"en": "Greubel Forsey", "ar": "غروبل فورسي"},
+ "cat": {"en": "New release", "ar": "إصدار جديد"},
+ "sources": [
+  ["Hodinkee: Introducing Greubel Forsey's Nano Foudroyante, now in titanium (December 9, 2026)", "https://www.hodinkee.com/articles/greubel-forseys-innovative-nano-foudroyante-now-in-titanium"],
+  ["Monochrome: First Look - the Nano Foudroyante, Greubel Forsey's compact chronograph, now in titanium (December 8, 2026)", "https://monochrome-watches.com/greubel-forseys-nano-foudroyante-titanium-chronograph-flying-tourbillon-review-price/"]
+ ],
+ "en": {
+  "title": "Greubel Forsey Nano Foudroyante now in titanium, at 490,000 Swiss francs",
+  "dek": "The GPHG Mechanical Exception winner returns in a 37.9 mm titanium case, with production forecast at just ten to twelve pieces a year.",
+  "body": [
+   "Greubel Forsey presented the Nano Foudroyante in titanium on December 8, 2026. The watch debuted last year as an Experimental Watch Technology piece in white gold and tantalum, pairing the brand's first chronograph with a foudroyante-equipped tourbillon, before a white gold edition won the Mechanical Exception Watch Prize at the Grand Prix d'Horlogerie de Geneve. The titanium version is not a limited edition, but the atelier expects to deliver only around ten to twelve pieces a year, at 490,000 Swiss francs excluding taxes.",
+   "## A monochromatic titanium case",
+   "The 37.9 mm case, 14.34 mm thick, is now in titanium with a mostly monochromatic palette: a taupe dial and strap, and red accents on the foudroyante hand and the seconds indicator on the tourbillon cage. The dial's levels are separated by their finishing, from brushing and frosting to hand-hammering and polishing.",
+   "## The tenth Fundamental Invention",
+   "Greubel Forsey counts the Nano Foudroyante as its tenth Fundamental Invention. Its foudroyante mechanism occupies about a tenth of the space of a traditional execution and draws 1,800 times less power, thanks to a LIGA-made gear train that meshes with a wheel coaxial to the escape wheel instead of gearing directly to it. The whole system sits inside the flying tourbillon cage and doubles as a differential that keeps the small-seconds display upright."
+  ],
+  "facts": [
+   ["Announced", "December 8, 2026"],
+   ["Case", "37.9 mm titanium, 14.34 mm thick"],
+   ["Production", "Not limited, about 10 to 12 pieces a year"],
+   ["Price", "490,000 CHF excluding taxes"]
+  ]
+ },
+ "ar": {
+  "title": "غروبل فورسي نانو فودرويانت الآن بالتيتانيوم، بسعر 490,000 فرنك سويسري",
+  "dek": "تعود الساعة الفائزة بجائزة الاستثناء الميكانيكي في GPHG بعلبة تيتانيوم بقطر 37.9 ملم، وبإنتاج متوقع لا يتجاوز عشر إلى اثنتي عشرة قطعة سنوياً.",
+  "body": [
+   "قدّمت غروبل فورسي نانو فودرويانت بالتيتانيوم في 8 ديسمبر 2026. ظهرت الساعة أول مرة العام الماضي كقطعة تكنولوجيا تجريبية من الذهب الأبيض والتانتالوم، جمعت أول كرونوغراف للعلامة مع توربيون مزود بفودرويانت، قبل أن تفوز نسخة الذهب الأبيض بجائزة الاستثناء الميكانيكي في الجائزة الكبرى لصناعة الساعات في جنيف. النسخة التيتانيوم ليست إصداراً محدوداً، لكن المشغل يتوقع تسليم نحو عشر إلى اثنتي عشرة قطعة فقط سنوياً، بسعر 490,000 فرنك سويسري دون الضرائب.",
+   "## علبة تيتانيوم أحادية اللون",
+   "العلبة بقطر 37.9 ملم وسماكة 14.34 ملم أصبحت من التيتانيوم بلوحة شبه أحادية اللون: ميناء وحزام بلون الطوبي، مع لمسات حمراء على عقرب الفودرويانت ومؤشر الثواني على قفص التوربيون. تتمايز مستويات الميناء بتشطيباتها، من الصقل بالفرشاة والتثليج إلى الطرق اليدوي والتلميع.",
+   "## الابتكار الأساسي العاشر",
+   "تعد غروبل فورسي نانو فودرويانت ابتكارها الأساسي العاشر. تحتل آلية الفودرويانت نحو عُشر حجم التنفيذ التقليدي وتستهلك طاقة أقل بـ1,800 مرة، بفضل قطار تروس مصنوع بتقنية LIGA يتعشق مع عجلة محورية مع عجلة الهروب بدلاً من التعشيق المباشر معها. يستقر النظام كاملاً داخل قفص التوربيون الطائر ويعمل أيضاً كنظام تفاضلي يُبقي عداد الثواني الصغير في وضع قائم."
+  ],
+  "facts": [
+   ["تاريخ الإعلان", "8 ديسمبر 2026"],
+   ["العلبة", "37.9 ملم تيتانيوم، سماكة 14.34 ملم"],
+   ["الإنتاج", "غير محدود، نحو 10 إلى 12 قطعة سنوياً"],
+   ["السعر", "490,000 فرنك سويسري دون الضرائب"]
+  ]
+ }
+}
