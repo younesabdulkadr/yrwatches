@@ -1,5 +1,45 @@
 [
  {
+  "slug": "timex-maharishi-air-gmt",
+  "date": "2026-12-11",
+  "brand": {
+   "en": "Timex × Maharishi",
+   "ar": "تايمكس × ماهاريشي"
+  },
+  "cat": {
+   "en": "New release",
+   "ar": "إصدار جديد"
+  },
+  "title": {
+   "en": "Timex and Maharishi put a 24-hour dial on a $319 quartz GMT",
+   "ar": "تايمكس وماهاريشي تقدّمان ساعة كوارتز GMT بميناء 24 ساعة مقابل 319 دولاراً"
+  },
+  "dek": {
+   "en": "The Air GMT pairs a 1967 pilot-watch design with a Swiss quartz movement and includes two ways to wear it.",
+   "ar": "تصميم مستوحى من ساعة طيارين تعود إلى عام 1967، مع حركة كوارتز سويسرية وخيارين للارتداء في العلبة."
+  }
+ },
+ {
+  "slug": "brew-metric-automatic-10th-anniversary",
+  "date": "2026-12-11",
+  "brand": {
+   "en": "Brew Watch Co.",
+   "ar": "برو"
+  },
+  "cat": {
+   "en": "New release",
+   "ar": "إصدار جديد"
+  },
+  "title": {
+   "en": "Brew marks ten years with a teal Metric Automatic",
+   "ar": "برو تحتفل بعشر سنوات بساعة ميتريك أوتوماتيكية بميناء فيروزي"
+  },
+  "dek": {
+   "en": "A 36 mm steel case, a Miyota automatic movement and 500 numbered pieces at $525 each.",
+   "ar": "علبة فولاذية بعرض 36 ملم وحركة ميوتا أوتوماتيكية، في إصدار من 500 قطعة مرقّمة بسعر 525 دولاراً."
+  }
+ },
+ {
   "slug": "casio-cmk-100-titanium-automatic",
   "date": "2026-12-10",
   "brand": {
