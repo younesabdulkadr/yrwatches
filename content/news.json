@@ -1,5 +1,45 @@
 [
  {
+  "slug": "beaucroft-contour-gmt-redeye-arctic-ice",
+  "date": "2026-12-12",
+  "brand": {
+   "en": "Beaucroft",
+   "ar": "بوكروفت"
+  },
+  "cat": {
+   "en": "New dial options",
+   "ar": "ألوان جديدة للميناء"
+  },
+  "title": {
+   "en": "Beaucroft Contour GMT gets two new dials: Redeye and Arctic Ice",
+   "ar": "بوكروفت تضيف ميناءين إلى كونتور GMT: ريد آي وآركتيك آيس"
+  },
+  "dek": {
+   "en": "Beaucroft adds black and red or ice blue to its 39.5 mm travel watch. Pre-orders opened December 11 at £795 each.",
+   "ar": "خيار بالأسود والأحمر وآخر بالأزرق الجليدي لساعة السفر بقطر 39.5 ملم. بدأ الطلب المسبق في 11 ديسمبر بسعر 795 جنيهاً إسترلينياً لكل نسخة."
+  }
+ },
+ {
+  "slug": "autodromo-barchetta",
+  "date": "2026-12-12",
+  "brand": {
+   "en": "Autodromo",
+   "ar": "أوتودرومو"
+  },
+  "cat": {
+   "en": "New release",
+   "ar": "إصدار جديد"
+  },
+  "title": {
+   "en": "Autodromo Barchetta brings 1950s race-car curves to a dress watch",
+   "ar": "أوتودرومو باركيتا تستوحي انحناءاتها من سيارات سباق الخمسينيات"
+  },
+  "dek": {
+   "en": "Autodromo's first Swiss Made watch pairs a 39 mm steel case with a Sellita automatic. Launch prices start at $1,900.",
+   "ar": "أول ساعة من أوتودرومو تحمل علامة «صنع في سويسرا»، بعلبة فولاذية قطرها 39 ملم وحركة سيليتا أوتوماتيكية، ابتداءً من 1,900 دولار."
+  }
+ },
+ {
   "slug": "moma-casio-g-shock-calculator-design",
   "date": "2026-12-12",
   "brand": {
