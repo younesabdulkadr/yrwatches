@@ -1,5 +1,25 @@
 [
  {
+  "slug": "moma-casio-g-shock-calculator-design",
+  "date": "2026-12-12",
+  "brand": {
+   "en": "MoMA × G-Shock",
+   "ar": "موما × جي شوك"
+  },
+  "cat": {
+   "en": "Design history",
+   "ar": "تاريخ التصميم"
+  },
+  "title": {
+   "en": "How a Casio pocket calculator inspired MoMA's G-Shock",
+   "ar": "كيف ألهمت آلة حاسبة من كاسيو ساعة جي شوك لمتحف موما؟"
+  },
+  "dek": {
+   "en": "The red, cyan and yellow accents on this DW-5600 go back to Casio's Film Card Solar Calculator in MoMA's collection.",
+   "ar": "تعود اللمسات الحمراء والسماوية والصفراء على ساعة DW-5600 إلى آلة كاسيو الحاسبة الشمسية في مجموعة موما."
+  }
+ },
+ {
   "slug": "timex-maharishi-air-gmt",
   "date": "2026-12-11",
   "brand": {
