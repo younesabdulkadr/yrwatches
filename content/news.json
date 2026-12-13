@@ -1,5 +1,25 @@
 [
  {
+  "slug": "casio-f-91w-enduring-design",
+  "date": "2026-12-13",
+  "brand": {
+   "en": "Casio",
+   "ar": "كاسيو"
+  },
+  "cat": {
+   "en": "Design history",
+   "ar": "قصة تصميم"
+  },
+  "title": {
+   "en": "Why the Casio F-91W still looks like it did in 1989",
+   "ar": "لماذا ما زالت كاسيو F-91W تحتفظ بشكلها منذ 1989؟"
+  },
+  "dek": {
+   "en": "The familiar shape, a screen you can read at a glance and a battery rated for about seven years explain why this simple Casio still makes sense.",
+   "ar": "شكل مألوف، وشاشة تُقرأ بلمحة، وبطارية تقدر كاسيو عمرها بنحو سبع سنوات. هذه التفاصيل تفسّر جاذبية الساعة حتى اليوم."
+  }
+ },
+ {
   "slug": "formex-essence-41-space-rock",
   "date": "2026-12-13",
   "brand": {
