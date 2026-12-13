@@ -1,5 +1,45 @@
 [
  {
+  "slug": "formex-essence-41-space-rock",
+  "date": "2026-12-13",
+  "brand": {
+   "en": "Formex",
+   "ar": "فورمكس"
+  },
+  "cat": {
+   "en": "New editions",
+   "ar": "إصدارات جديدة"
+  },
+  "title": {
+   "en": "Formex brings back the Space Rock dial in steel and carbon",
+   "ar": "فورمكس تعيد ميناء سبيس روك في نسختين من الفولاذ والكربون"
+  },
+  "dek": {
+   "en": "The silver meteorite dial returns in two 41 mm watches, now with a date window cut into the stone and 65 hours of power reserve.",
+   "ar": "يعود الميناء النيزكي الفضي في ساعتين بقطر 41 ملم، مع نافذة تاريخ محفورة في الحجر واحتياطي طاقة يصل إلى 65 ساعة."
+  }
+ },
+ {
+  "slug": "nivada-grenchen-f77-midnight-blue",
+  "date": "2026-12-13",
+  "brand": {
+   "en": "Nivada Grenchen",
+   "ar": "نيفادا غرينشن"
+  },
+  "cat": {
+   "en": "Limited edition",
+   "ar": "إصدار محدود"
+  },
+  "title": {
+   "en": "Nivada Grenchen says goodbye to the first F77 with Midnight Blue",
+   "ar": "نيفادا غرينشن تودّع الجيل الأول من F77 بإصدار ميدنايت بلو"
+  },
+  "dek": {
+   "en": "The Ace Jewelers edition keeps the 37 mm steel case but swaps the woven dial for a blue-to-black gradient. There are 50 pieces.",
+   "ar": "إصدار آيس جولرز يحتفظ بالعلبة الفولاذية بقطر 37 ملم، ويستبدل الميناء المنسوج بتدرّج من الأزرق إلى الأسود. الإنتاج محدود بـ50 قطعة."
+  }
+ },
+ {
   "slug": "beaucroft-contour-gmt-redeye-arctic-ice",
   "date": "2026-12-12",
   "brand": {
