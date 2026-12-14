@@ -1,7 +1,84 @@
 {
-  "slug":"richard-mille-rm-63-01-dizzy-hands","date":"2026-12-14","order":2,
-  "brand":{"en":"Richard Mille","ar":"ريتشارد ميل"},"cat":{"en":"New editions","ar":"إصدارات جديدة"},
-  "sources":[["Hodinkee: December 10 announcement and how the complication behaves","https://hodinkee.com.au/articles/introducing-richard-mille-rm-63-01-automatic-dizzy-hands"],["WatchPro: The two 50-piece editions and the patented mechanism","https://www.watchpro.com/richard-mille-turns-time-on-its-head-with-new-rm-63-01-automatic-dizzy-hands/"],["Time and Watches: Carbon TPT B.4 bezel and starting price","https://www.timeandwatches.com/2026/12/richard-mille-rm-63-01-automatic-dizzy-hands.html"]],
-  "en":{"title":"Richard Mille revives Dizzy Hands in two 50-piece editions","dek":"Twelve years after its debut, the RM 63-01 returns with a pusher that sends the hour display spinning while the watch quietly keeps the real time.","body":["Richard Mille has brought back the RM 63-01 Automatic Dizzy Hands, first introduced in 2014, in two limited editions of 50 pieces each. One pairs a titanium caseband with a Carbon TPT B.4 bezel, the other red gold. According to Time and Watches, prices start at CHF 155,000.","The round case is itself unusual for a brand built on tonneau shapes. Pressing the pusher inside the crown releases a 0.40 mm sapphire disc that carries the hour numerals: it rotates counterclockwise once every 15 minutes, while the hour hand accelerates in the opposite direction and circles the dial every 27.3 minutes. The longer the display runs, the further apart disc and hand drift. The minute hand is unaffected and keeps showing the correct time throughout.","## The time is never actually lost","Two coaxial wheels beneath the dial keep a mechanical reference to the real time while the display wanders, so a second press of the pusher snaps the disc and hour hand back to where they belong. The watch is powered by Richard Mille's in-house CRMA3 automatic calibre."],"facts":[["Editions","50 pieces in titanium, 50 in red gold; Carbon TPT B.4 bezel"],["Complication","Dizzy Hands: hour disc and hand desynchronise on demand"],["Movement","In-house CRMA3 automatic"],["Price","From CHF 155,000"]]},
-  "ar":{"title":"ريتشارد ميل تعيد تعقيدة ديزي هاندز في إصدارين من 50 قطعة","dek":"بعد اثني عشر عاماً على ظهورها الأول، تعود RM 63-01 بزرّ يجعل عرض الساعات يدور بينما تحتفظ الساعة بالوقت الحقيقي في الخفاء.","body":["أعادت ريتشارد ميل إحياء ساعة RM 63-01 أوتوماتيك ديزي هاندز، التي قُدّمت للمرة الأولى عام 2014، في إصدارين محدودين من 50 قطعة لكل منهما. يجمع الأول بين جسم علبة من التيتانيوم وإطار من كربون TPT B.4، بينما يعتمد الثاني الذهب الأحمر. وبحسب Time and Watches، تبدأ الأسعار من 155,000 فرنك سويسري.","العلبة المستديرة بحد ذاتها غير معتادة لدى علامة اشتهرت بعلبها البرميلية الشكل. بالضغط على الزر المدمج في التاج، ينفصل قرص من الياقوت بسماكة 0.40 ملم يحمل أرقام الساعات، فيدور عكس عقارب الساعة مرة كل 15 دقيقة، بينما يتسارع عقرب الساعات في الاتجاه المعاكس أكمل دورة كل 27.3 دقيقة. وكلما طال تشغيل العرض، ازداد تباعد القرص والعقرب. أما عقرب الدقائق فلا يتأثر ويستمر في إظهار الوقت الصحيح طوال الوقت.","## الوقت لا يضيع فعلاً","تحت الميناء، تحتفظ عجلتان متحدتا المحور بمرجع ميكانيكي للوقت الحقيقي بينما يشرد العرض، لذا يكفي ضغطة ثانية على الزر ليعود القرص وعقرب الساعات إلى موضعهما الصحيح. تعمل الساعة بحركة ريتشارد ميل الأوتوماتيكية الداخلية CRMA3."],"facts":[["الإصداران","50 قطعة من التيتانيوم و50 من الذهب الأحمر؛ إطار من كربون TPT B.4"],["التعقيدة","ديزي هاندز: قرص الساعات والعقرب يفقدان تزامنهما عند الطلب"],["الحركة","CRMA3 أوتوماتيكية من تصنيع الدار"],["السعر","يبدأ من 155,000 فرنك سويسري"]]}
+ "slug": "richard-mille-rm-63-01-dizzy-hands",
+ "date": "2026-12-14",
+ "order": 2,
+ "brand": {
+  "en": "Richard Mille",
+  "ar": "ريتشارد ميل"
+ },
+ "cat": {
+  "en": "New editions",
+  "ar": "إصدارات جديدة"
+ },
+ "sources": [
+  [
+   "Hodinkee: December 10 announcement and how the complication behaves",
+   "https://hodinkee.com.au/articles/introducing-richard-mille-rm-63-01-automatic-dizzy-hands"
+  ],
+  [
+   "WatchPro: The two 50-piece editions and the patented mechanism",
+   "https://www.watchpro.com/richard-mille-turns-time-on-its-head-with-new-rm-63-01-automatic-dizzy-hands/"
+  ],
+  [
+   "Time and Watches: Carbon TPT B.4 bezel and starting price",
+   "https://www.timeandwatches.com/2026/12/richard-mille-rm-63-01-automatic-dizzy-hands.html"
+  ]
+ ],
+ "en": {
+  "title": "Richard Mille revives Dizzy Hands in two 50-piece editions",
+  "dek": "Twelve years after its debut, the RM 63-01 returns with a pusher that sends the hour display spinning while the watch quietly keeps the real time.",
+  "body": [
+   "Richard Mille has brought back the RM 63-01 Automatic Dizzy Hands, first introduced in 2014, in two limited editions of 50 pieces each. One pairs a titanium caseband with a Carbon TPT B.4 bezel, the other red gold. According to Time and Watches, prices start at CHF 155,000.",
+   "The round case is itself unusual for a brand built on tonneau shapes. Pressing the pusher inside the crown releases a 0.40 mm sapphire disc that carries the hour numerals: it rotates counterclockwise once every 15 minutes, while the hour hand accelerates in the opposite direction and circles the dial every 27.3 minutes. The longer the display runs, the further apart disc and hand drift. The minute hand is unaffected and keeps showing the correct time throughout.",
+   "## The time is never actually lost",
+   "Two coaxial wheels beneath the dial keep a mechanical reference to the real time while the display wanders, so a second press of the pusher snaps the disc and hour hand back to where they belong. The watch is powered by Richard Mille's in-house CRMA3 automatic calibre."
+  ],
+  "facts": [
+   [
+    "Editions",
+    "50 pieces in titanium, 50 in red gold; Carbon TPT B.4 bezel"
+   ],
+   [
+    "Complication",
+    "Dizzy Hands: hour disc and hand desynchronise on demand"
+   ],
+   [
+    "Movement",
+    "In-house CRMA3 automatic"
+   ],
+   [
+    "Price",
+    "From CHF 155,000"
+   ]
+  ]
+ },
+ "ar": {
+  "title": "ريتشارد ميل تعيد تعقيدة ديزي هاندز في إصدارين من 50 قطعة",
+  "dek": "بعد اثني عشر عاماً على ظهورها الأول، تعود RM 63-01 بزرّ يجعل عرض الساعات يدور بينما تحتفظ الساعة بالوقت الحقيقي في الخفاء.",
+  "body": [
+   "أعادت ريتشارد ميل إحياء ساعة RM 63-01 أوتوماتيك ديزي هاندز، التي قُدّمت للمرة الأولى عام 2014، في إصدارين محدودين من 50 قطعة لكل منهما. يجمع الأول بين جسم علبة من التيتانيوم وإطار من كربون TPT B.4، بينما يعتمد الثاني الذهب الأحمر. وبحسب Time and Watches، تبدأ الأسعار من 155,000 فرنك سويسري.",
+   "العلبة المستديرة بحد ذاتها غير معتادة لدى علامة اشتهرت بعلبها البرميلية الشكل. بالضغط على الزر المدمج في التاج، ينفصل قرص من الياقوت بسماكة 0.40 ملم يحمل أرقام الساعات، فيدور عكس عقارب الساعة مرة كل 15 دقيقة، بينما يتسارع عقرب الساعات في الاتجاه المعاكس أكمل دورة كل 27.3 دقيقة. وكلما طال تشغيل العرض، ازداد تباعد القرص والعقرب. أما عقرب الدقائق فلا يتأثر ويستمر في إظهار الوقت الصحيح طوال الوقت.",
+   "## الوقت لا يضيع فعلاً",
+   "تحت الميناء، تحتفظ عجلتان متحدتا المحور بمرجع ميكانيكي للوقت الحقيقي بينما يشرد العرض، لذا يكفي ضغطة ثانية على الزر ليعود القرص وعقرب الساعات إلى موضعهما الصحيح. تعمل الساعة بحركة ريتشارد ميل الأوتوماتيكية الداخلية CRMA3."
+  ],
+  "facts": [
+   [
+    "الإصداران",
+    "50 قطعة من التيتانيوم و50 من الذهب الأحمر؛ إطار من كربون TPT B.4"
+   ],
+   [
+    "التعقيدة",
+    "ديزي هاندز: قرص الساعات والعقرب يفقدان تزامنهما عند الطلب"
+   ],
+   [
+    "الحركة",
+    "CRMA3 أوتوماتيكية من تصنيع الدار"
+   ],
+   [
+    "السعر",
+    "يبدأ من 155,000 فرنك سويسري"
+   ]
+  ]
+ },
+ "video": "https://www.youtube.com/shorts/lxw7S9WUTlI"
 }
