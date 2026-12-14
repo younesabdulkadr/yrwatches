@@ -1,5 +1,45 @@
 [
  {
+  "slug": "richard-mille-rm-63-01-dizzy-hands",
+  "date": "2026-12-14",
+  "brand": {
+   "en": "Richard Mille",
+   "ar": "ريتشارد ميل"
+  },
+  "cat": {
+   "en": "New editions",
+   "ar": "إصدارات جديدة"
+  },
+  "title": {
+   "en": "Richard Mille revives Dizzy Hands in two 50-piece editions",
+   "ar": "ريتشارد ميل تعيد تعقيدة ديزي هاندز في إصدارين من 50 قطعة"
+  },
+  "dek": {
+   "en": "Twelve years after its debut, the RM 63-01 returns with a pusher that sends the hour display spinning while the watch quietly keeps the real time.",
+   "ar": "بعد اثني عشر عاماً على ظهورها الأول، تعود RM 63-01 بزرّ يجعل عرض الساعات يدور بينما تحتفظ الساعة بالوقت الحقيقي في الخفاء."
+  }
+ },
+ {
+  "slug": "circula-kontur-oblique",
+  "date": "2026-12-14",
+  "brand": {
+   "en": "Circula",
+   "ar": "سيركولا"
+  },
+  "cat": {
+   "en": "New models",
+   "ar": "موديلات جديدة"
+  },
+  "title": {
+   "en": "Circula's first rectangular watch is titanium, and costs €1,790",
+   "ar": "أول ساعة مستطيلة من سيركولا مصنوعة من التيتانيوم وبسعر 1,790 يورو"
+  },
+  "dek": {
+   "en": "After decades of round cases, the Pforzheim brand cuts diagonal grooves across the dial of its 27 mm Kontur Oblique.",
+   "ar": "بعد عقود من العلب المستديرة، تحفر العلامة القادمة من بفورتسهايم خطوطاً مائلة على ميناء ساعة كونتور أوبليك بعرض 27 ملم."
+  }
+ },
+ {
   "slug": "casio-f-91w-enduring-design",
   "date": "2026-12-13",
   "brand": {
