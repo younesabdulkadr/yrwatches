@@ -1,5 +1,45 @@
 [
  {
+  "slug": "tissot-prx-chronograph-blue-gradient",
+  "date": "2026-12-15",
+  "brand": {
+   "en": "Tissot",
+   "ar": "تيسو"
+  },
+  "cat": {
+   "en": "New editions",
+   "ar": "إصدارات جديدة"
+  },
+  "title": {
+   "en": "Tissot gives the PRX Automatic Chronograph a blue gradient dial",
+   "ar": "تيسو تضيف ميناءً أزرق متدرجاً إلى كرونوغراف PRX الأوتوماتيكي"
+  },
+  "dek": {
+   "en": "The 42 mm chronograph gets a dial that fades from bright blue to almost black. It's a different watch from the US-only blue Powermatic 80.",
+   "ar": "في النسخة الجديدة بقطر 42 ملم، يتدرج الميناء من الأزرق الفاتح إلى لون يكاد يكون أسود. وهي غير نسخة باورماتيك 80 الزرقاء الخاصة بالسوق الأميركية."
+  }
+ },
+ {
+  "slug": "casio-edifice-efr-539g-us-launch",
+  "date": "2026-12-15",
+  "brand": {
+   "en": "Casio",
+   "ar": "كاسيو"
+  },
+  "cat": {
+   "en": "US launches",
+   "ar": "إطلاقات أميركية"
+  },
+  "title": {
+   "en": "Casio's two-tone Edifice EFR-539G chronographs reach the US",
+   "ar": "كرونوغراف كاسيو إديفيس EFR-539G ثنائي اللون يصل إلى الولايات المتحدة"
+  },
+  "dek": {
+   "en": "Two large quartz chronographs arrive at a reported $200 each, with a choice of navy and rose-gold tones or green and yellow-gold tones.",
+   "ar": "نسختان كبيرتان بحركة كوارتز وسعر معلن يبلغ 200 دولار لكل منهما: أزرق داكن بلمسات ذهبية وردية، أو أخضر بلمسات ذهبية صفراء."
+  }
+ },
+ {
   "slug": "richard-mille-rm-63-01-dizzy-hands",
   "date": "2026-12-14",
   "brand": {
