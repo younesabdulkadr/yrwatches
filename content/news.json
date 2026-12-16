@@ -1,5 +1,45 @@
 [
  {
+  "slug": "seiko-star-time-the-moment",
+  "date": "2026-12-16",
+  "brand": {
+   "en": "Seiko",
+   "ar": "سيكو"
+  },
+  "cat": {
+   "en": "New models",
+   "ar": "طرازات جديدة"
+  },
+  "title": {
+   "en": "Seiko Star Time ‘The Moment’ tells time with three rotating discs",
+   "ar": "سيكو ستار تايم «ذا مومنت» تعرض الوقت بثلاثة أقراص دوّارة"
+  },
+  "dek": {
+   "en": "Inspired by a one-off for baseball player Shohei Ohtani, the mechanical HHM001J is limited to 705 pieces for Japan.",
+   "ar": "ساعة HHM001J الميكانيكية مستوحاة من قطعة فريدة صنعتها سيكو للاعب البيسبول شوهي أوتاني، ويقتصر الإصدار على 705 قطع للسوق اليابانية."
+  }
+ },
+ {
+  "slug": "citizen-attesa-hazy-us-launch",
+  "date": "2026-12-16",
+  "brand": {
+   "en": "Citizen",
+   "ar": "سيتيزن"
+  },
+  "cat": {
+   "en": "US launches",
+   "ar": "إطلاقات أميركية"
+  },
+  "title": {
+   "en": "Citizen’s Hazy White and Hazy Black Attesa chronographs reach the US",
+   "ar": "كرونوغرافا سيتيزن أتيسا «هيزي وايت» و«هيزي بلاك» يصلان إلى الولايات المتحدة"
+  },
+  "dek": {
+   "en": "The two light-powered titanium watches use a ring of mother-of-pearl under the sapphire bezel. Citizen US lists them from $1,795.",
+   "ar": "ساعتان من التيتانيوم تعملان بالضوء، وفي كل منهما حلقة من عرق اللؤلؤ تحت الإطار المصنوع من الياقوت الصناعي. يبدأ السعر الأميركي من 1,795 دولاراً."
+  }
+ },
+ {
   "slug": "tissot-prx-chronograph-blue-gradient",
   "date": "2026-12-15",
   "brand": {
