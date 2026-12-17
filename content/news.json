@@ -1,5 +1,45 @@
 [
  {
+  "slug": "casio-mtp-s130-solar-us-listing",
+  "date": "2026-12-17",
+  "brand": {
+   "en": "Casio",
+   "ar": "كاسيو"
+  },
+  "cat": {
+   "en": "US listings",
+   "ar": "إدراجات أميركية"
+  },
+  "title": {
+   "en": "Casio lists four solar MTP-S130 watches in the US from $160",
+   "ar": "كاسيو تدرج أربع ساعات شمسية من سلسلة MTP-S130 في أميركا بأسعار تبدأ من 160 دولاراً"
+  },
+  "dek": {
+   "en": "The analog range borrows the look of a dive watch and adds a day-date display. The first US listings offered stock alerts rather than orders.",
+   "ar": "ساعات بعقارب وتصميم مستوحى من ساعات الغوص، مع نافذة لليوم والتاريخ. عند إدراجها أول مرة في أميركا، كان المتاح طلب إشعار بالتوفّر لا طلب الشراء."
+  }
+ },
+ {
+  "slug": "hublot-big-bang-winter-ceramic-sapphire",
+  "date": "2026-12-17",
+  "brand": {
+   "en": "Hublot",
+   "ar": "هوبلو"
+  },
+  "cat": {
+   "en": "Limited editions",
+   "ar": "إصدارات محدودة"
+  },
+  "title": {
+   "en": "Hublot puts a snowflake rotor in two white ceramic Big Bangs",
+   "ar": "هوبلو تضع دوّاراً على شكل ندفة ثلج في نسختين من بيغ بانغ"
+  },
+  "dek": {
+   "en": "The Winter Ceramic Sapphire editions come as a 43 mm flyback chronograph and a 33 mm automatic with blue topaz. Each is limited to 100 pieces.",
+   "ar": "إصداران شتويان من السيراميك الأبيض: كرونوغراف فلايباك بقطر 43 ملم، وساعة أوتوماتيكية بقطر 33 ملم مع توباز أزرق. كل نسخة محدودة بـ100 قطعة."
+  }
+ },
+ {
   "slug": "seiko-star-time-the-moment",
   "date": "2026-12-16",
   "brand": {
