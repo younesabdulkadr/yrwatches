@@ -1,5 +1,45 @@
 [
  {
+  "slug": "rudis-sylva-rs27",
+  "date": "2026-12-18",
+  "brand": {
+   "en": "Rudis Sylva",
+   "ar": "روديس سيلفا"
+  },
+  "cat": {
+   "en": "New models",
+   "ar": "طرازات جديدة"
+  },
+  "title": {
+   "en": "Rudis Sylva fits its twin balances into a 39.4 mm watch",
+   "ar": "روديس سيلفا تضع عجلتي توازن في ساعة بقطر 39.4 ملم"
+  },
+  "dek": {
+   "en": "The titanium RS27 shrinks the case without shrinking the two interlocking balance wheels. The first edition is limited to eight pieces.",
+   "ar": "علبة RS27 أصغر ومن التيتانيوم، لكن عجلتي التوازن المتعشّقتين بقيتا بالحجم نفسه. الإصدار الأول محدود بثماني قطع."
+  }
+ },
+ {
+  "slug": "march-lab-dandy-mansart-small-second",
+  "date": "2026-12-18",
+  "brand": {
+   "en": "March LA.B",
+   "ar": "مارش إل إيه بي"
+  },
+  "cat": {
+   "en": "New models",
+   "ar": "طرازات جديدة"
+  },
+  "title": {
+   "en": "March LA.B makes a 30 mm hand-wound Mansart",
+   "ar": "مارش إل إيه بي تصغّر مانسار إلى 30 ملم بحركة يدوية التعبئة"
+  },
+  "dek": {
+   "en": "Four versions keep the octagonal shape and crown at four o’clock. The case is only 7.65 mm thick.",
+   "ar": "أربع نسخ تحافظ على العلبة ثمانية الأضلاع والتاج عند موضع الساعة الرابعة. السماكة 7.65 ملم فقط."
+  }
+ },
+ {
   "slug": "casio-mtp-s130-solar-us-listing",
   "date": "2026-12-17",
   "brand": {
