@@ -1,5 +1,25 @@
 [
  {
+  "slug": "berneron-mirage-38-miroir",
+  "date": "2026-12-18",
+  "brand": {
+   "en": "Berneron",
+   "ar": "بيرنيرون"
+  },
+  "cat": {
+   "en": "Video companion",
+   "ar": "مع الفيديو"
+  },
+  "title": {
+   "en": "Berneron Mirage 38 Miroir: the movement shows the hours",
+   "ar": "بيرنيرون ميراج 38 ميروار: كيف ترسم الحركة تقسيمات الساعات؟"
+  },
+  "dek": {
+   "en": "Berneron took the original Mirage as a starting point, then redesigned the movement so its curves guide you around the dial. The case is just 7 mm thick.",
+   "ar": "انطلقت بيرنيرون من تصميم ميراج الأصلية وأعادت بناء الحركة لتصبح خطوطها دليلاً لقراءة الوقت. سماكة العلبة 7 ملم فقط."
+  }
+ },
+ {
   "slug": "rudis-sylva-rs27",
   "date": "2026-12-18",
   "brand": {
