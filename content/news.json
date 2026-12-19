@@ -1,5 +1,45 @@
 [
  {
+  "slug": "farer-aqua-compressor-series-iv",
+  "date": "2026-12-19",
+  "brand": {
+   "en": "Farer",
+   "ar": "فارر"
+  },
+  "cat": {
+   "en": "New editions",
+   "ar": "إصدارات جديدة"
+  },
+  "title": {
+   "en": "Farer keeps two crowns and adds wave dials to its Aqua Compressor",
+   "ar": "فارر تحافظ على التاجين وتضيف نقشة أمواج إلى أكوا كومبريسور"
+  },
+  "dek": {
+   "en": "Four Series IV versions share the familiar 41 mm titanium case, a rotating inner bezel and 300 metres of water resistance.",
+   "ar": "أربع نسخ من الجيل الرابع تشترك في علبة تيتانيوم بعرض 41 ملم وإطار داخلي دوّار ومقاومة للماء حتى 300 متر."
+  }
+ },
+ {
+  "slug": "casio-edifice-honda-type-r-black",
+  "date": "2026-12-19",
+  "brand": {
+   "en": "Casio Edifice",
+   "ar": "كاسيو إديفيس"
+  },
+  "cat": {
+   "en": "New editions",
+   "ar": "إصدارات جديدة"
+  },
+  "title": {
+   "en": "Casio puts twelve Honda Type R codes on a black Edifice",
+   "ar": "كاسيو تنقش رموز 12 طرازاً من هوندا تايب آر على إديفيس سوداء"
+  },
+  "dek": {
+   "en": "The second Type R collaboration adds Honda’s red badge and real Championship White paint. The US listing points to January 2027.",
+   "ar": "التعاون الثاني مع تايب آر يضع شعار هوندا الأحمر وطلاء تشامبيونشيب وايت على الميناء. والإدراج الأميركي يشير إلى يناير 2027."
+  }
+ },
+ {
   "slug": "berneron-mirage-38-miroir",
   "date": "2026-12-18",
   "brand": {
