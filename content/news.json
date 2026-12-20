@@ -1,5 +1,25 @@
 [
  {
+  "slug": "arsene-lippens-artigiano-japan",
+  "date": "2026-12-20",
+  "brand": {
+   "en": "Arsène Lippens",
+   "ar": "أرسين ليبنس"
+  },
+  "cat": {
+   "en": "Japan rollout",
+   "ar": "طرح في اليابان"
+  },
+  "title": {
+   "en": "Arsène Lippens brings two woven-dial Artigiano watches to Japan",
+   "ar": "أرسين ليبنس تطرح نسختين من أرتيجيانو بميناء منسوج في اليابان"
+  },
+  "dek": {
+   "en": "Tokyo’s Omotesando store got the Stelvio and Bellagio first on December 19. This is a Japanese rollout of two versions unveiled worldwide in November.",
+   "ar": "بدأ بيع ستيلفيو وبيلاجيو في متجر بأوموتيساندو في طوكيو يوم 19 ديسمبر. وكانت الدار قد كشفت عن النسختين عالمياً في نوفمبر."
+  }
+ },
+ {
   "slug": "farer-aqua-compressor-series-iv",
   "date": "2026-12-19",
   "brand": {
