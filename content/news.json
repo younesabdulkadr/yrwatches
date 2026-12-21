@@ -1,5 +1,45 @@
 [
  {
+  "slug": "seiko-one-piece-heroines",
+  "date": "2026-12-21",
+  "brand": {
+   "en": "Seiko",
+   "ar": "سيكو"
+  },
+  "cat": {
+   "en": "New editions",
+   "ar": "إصدارات جديدة"
+  },
+  "title": {
+   "en": "Seiko’s One Piece Heroines watch opens for preorder in Japan",
+   "ar": "فتح الطلب المسبق لساعة سيكو «ون بيس هيروينز» في اليابان"
+  },
+  "dek": {
+   "en": "The compact steel watch references Nami on the dial. It costs ¥46,200 including tax, with release planned for July 2027.",
+   "ar": "ساعة فولاذية صغيرة تستوحي تفصيلاً من شخصية نامي في الميناء. سعرها 46,200 ين شاملاً الضريبة، والطرح مقرّر في يوليو 2027."
+  }
+ },
+ {
+  "slug": "casio-mtp-b190g-green-europe",
+  "date": "2026-12-21",
+  "brand": {
+   "en": "Casio",
+   "ar": "كاسيو"
+  },
+  "cat": {
+   "en": "Europe listings",
+   "ar": "إدراجات أوروبية"
+  },
+  "title": {
+   "en": "Casio lists a green rectangular MTP-B190 for Europe at €109",
+   "ar": "كاسيو تدرج ساعة MTP-B190 مستطيلة بميناء أخضر في أوروبا بسعر 109 يورو"
+  },
+  "dek": {
+   "en": "The MTP-B190G-3BV puts Roman numerals on a dark green dial in a gold-tone case. The European listings precede sales.",
+   "ar": "أرقام رومانية على ميناء أخضر داكن وعلبة بلون ذهبي. ظهر طراز MTP-B190G-3BV على المواقع الأوروبية قبل بدء البيع."
+  }
+ },
+ {
   "slug": "arsene-lippens-artigiano-japan",
   "date": "2026-12-20",
   "brand": {
