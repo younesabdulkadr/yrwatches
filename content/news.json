@@ -1,5 +1,25 @@
 [
  {
+  "slug": "laurent-ferrier-square-auto-jubile",
+  "date": "2026-12-22",
+  "brand": {
+   "en": "Laurent Ferrier",
+   "ar": "لوران فيرييه"
+  },
+  "cat": {
+   "en": "New editions",
+   "ar": "إصدارات جديدة"
+  },
+  "title": {
+   "en": "Laurent Ferrier adds the first date display to its Square collection",
+   "ar": "لوران فيرييه تضيف أول نافذة تاريخ إلى مجموعة سكوير"
+  },
+  "dek": {
+   "en": "The Square Auto Jubilé marks its co-founder’s 80th birthday with a red gold case and a bronze-green dial. It is not a numbered limited edition.",
+   "ar": "تحتفل سكوير أوتو جوبيليه بعيد ميلاد الشريك المؤسس الثمانين، بعلبة من الذهب الأحمر وميناء أخضر مائل إلى البرونزي. وهي ليست إصداراً محدوداً مرقّماً."
+  }
+ },
+ {
   "slug": "seiko-one-piece-heroines",
   "date": "2026-12-21",
   "brand": {
