@@ -21,23 +21,23 @@
   "image": "/https://i.ytimg.com/vi/FlIEs1FMZac/maxresdefault.jpg"
  },
  {
-  "slug": "paulin-ot-the-podcast-scratch-modul",
+  "slug": "airain-type-20-70-ans-horizon-blue",
   "date": "2026-12-23",
   "brand": {
-   "en": "Paulin",
-   "ar": "بولين"
+   "en": "Airain",
+   "ar": "إيرين (Airain)"
   },
   "cat": {
-   "en": "Video companion",
-   "ar": "مقال مرافق للفيديو"
+   "en": "Pre-orders",
+   "ar": "طلبات مسبقة"
   },
   "title": {
-   "en": "Paulin × OT: The Podcast Scratch Modul: no two dials are alike",
-   "ar": "بولين وسكرتش مودول: لا ميناءين متطابقين"
+   "en": "Airain opens pre-orders for the Type 20 70 ANS in Horizon Blue",
+   "ar": "إيرين تفتح الطلب المسبق على Type 20 70 ANS بالأزرق الأفقي"
   },
   "dek": {
-   "en": "A hand-scratched dial and a decorated quartz movement give this 35 mm watch two sides worth looking at.",
-   "ar": "ساعة بقطر 35 ملم، بميناء مخدوش يدوياً وحركة كوارتز مزخرفة تظهر من الخلف."
+   "en": "The anniversary flyback chronograph has a grained blue dial and a column-wheel movement. Delivery is expected in mid-2027.",
+   "ar": "كرونوغراف فلاي باك احتفالي بميناء أزرق محبّب وحركة بعجلة عمودية. التسليم المتوقع في منتصف 2027."
   }
  },
  {
@@ -61,23 +61,23 @@
   }
  },
  {
-  "slug": "airain-type-20-70-ans-horizon-blue",
+  "slug": "paulin-ot-the-podcast-scratch-modul",
   "date": "2026-12-23",
   "brand": {
-   "en": "Airain",
-   "ar": "إيرين (Airain)"
+   "en": "Paulin",
+   "ar": "بولين"
   },
   "cat": {
-   "en": "Pre-orders",
-   "ar": "طلبات مسبقة"
+   "en": "Video companion",
+   "ar": "مقال مرافق للفيديو"
   },
   "title": {
-   "en": "Airain opens pre-orders for the Type 20 70 ANS in Horizon Blue",
-   "ar": "إيرين تفتح الطلب المسبق على Type 20 70 ANS بالأزرق الأفقي"
+   "en": "Paulin × OT: The Podcast Scratch Modul: no two dials are alike",
+   "ar": "بولين وسكرتش مودول: لا ميناءين متطابقين"
   },
   "dek": {
-   "en": "The anniversary flyback chronograph has a grained blue dial and a column-wheel movement. Delivery is expected in mid-2027.",
-   "ar": "كرونوغراف فلاي باك احتفالي بميناء أزرق محبّب وحركة بعجلة عمودية. التسليم المتوقع في منتصف 2027."
+   "en": "A hand-scratched dial and a decorated quartz movement give this 35 mm watch two sides worth looking at.",
+   "ar": "ساعة بقطر 35 ملم، بميناء مخدوش يدوياً وحركة كوارتز مزخرفة تظهر من الخلف."
   }
  },
  {
@@ -101,26 +101,6 @@
   }
  },
  {
-  "slug": "seiko-one-piece-heroines",
-  "date": "2026-12-21",
-  "brand": {
-   "en": "Seiko",
-   "ar": "سيكو"
-  },
-  "cat": {
-   "en": "New editions",
-   "ar": "إصدارات جديدة"
-  },
-  "title": {
-   "en": "Seiko’s One Piece Heroines watch opens for preorder in Japan",
-   "ar": "فتح الطلب المسبق لساعة سيكو «ون بيس هيروينز» في اليابان"
-  },
-  "dek": {
-   "en": "The compact steel watch references Nami on the dial. It costs ¥46,200 including tax, with release planned for July 2027.",
-   "ar": "ساعة فولاذية صغيرة تستوحي تفصيلاً من شخصية نامي في الميناء. سعرها 46,200 ين شاملاً الضريبة، والطرح مقرّر في يوليو 2027."
-  }
- },
- {
   "slug": "casio-mtp-b190g-green-europe",
   "date": "2026-12-21",
   "brand": {
@@ -138,6 +118,26 @@
   "dek": {
    "en": "The MTP-B190G-3BV puts Roman numerals on a dark green dial in a gold-tone case. The European listings precede sales.",
    "ar": "أرقام رومانية على ميناء أخضر داكن وعلبة بلون ذهبي. ظهر طراز MTP-B190G-3BV على المواقع الأوروبية قبل بدء البيع."
+  }
+ },
+ {
+  "slug": "seiko-one-piece-heroines",
+  "date": "2026-12-21",
+  "brand": {
+   "en": "Seiko",
+   "ar": "سيكو"
+  },
+  "cat": {
+   "en": "New editions",
+   "ar": "إصدارات جديدة"
+  },
+  "title": {
+   "en": "Seiko’s One Piece Heroines watch opens for preorder in Japan",
+   "ar": "فتح الطلب المسبق لساعة سيكو «ون بيس هيروينز» في اليابان"
+  },
+  "dek": {
+   "en": "The compact steel watch references Nami on the dial. It costs ¥46,200 including tax, with release planned for July 2027.",
+   "ar": "ساعة فولاذية صغيرة تستوحي تفصيلاً من شخصية نامي في الميناء. سعرها 46,200 ين شاملاً الضريبة، والطرح مقرّر في يوليو 2027."
   }
  },
  {
@@ -161,26 +161,6 @@
   }
  },
  {
-  "slug": "farer-aqua-compressor-series-iv",
-  "date": "2026-12-19",
-  "brand": {
-   "en": "Farer",
-   "ar": "فارر"
-  },
-  "cat": {
-   "en": "New editions",
-   "ar": "إصدارات جديدة"
-  },
-  "title": {
-   "en": "Farer keeps two crowns and adds wave dials to its Aqua Compressor",
-   "ar": "فارر تحافظ على التاجين وتضيف نقشة أمواج إلى أكوا كومبريسور"
-  },
-  "dek": {
-   "en": "Four Series IV versions share the familiar 41 mm titanium case, a rotating inner bezel and 300 metres of water resistance.",
-   "ar": "أربع نسخ من الجيل الرابع تشترك في علبة تيتانيوم بعرض 41 ملم وإطار داخلي دوّار ومقاومة للماء حتى 300 متر."
-  }
- },
- {
   "slug": "casio-edifice-honda-type-r-black",
   "date": "2026-12-19",
   "brand": {
@@ -201,43 +181,23 @@
   }
  },
  {
-  "slug": "berneron-mirage-38-miroir",
-  "date": "2026-12-18",
+  "slug": "farer-aqua-compressor-series-iv",
+  "date": "2026-12-19",
   "brand": {
-   "en": "Berneron",
-   "ar": "بيرنيرون"
+   "en": "Farer",
+   "ar": "فارر"
   },
   "cat": {
-   "en": "Video companion",
-   "ar": "مع الفيديو"
+   "en": "New editions",
+   "ar": "إصدارات جديدة"
   },
   "title": {
-   "en": "Berneron Mirage 38 Miroir: the movement shows the hours",
-   "ar": "بيرنيرون ميراج 38 ميروار: كيف ترسم الحركة تقسيمات الساعات؟"
+   "en": "Farer keeps two crowns and adds wave dials to its Aqua Compressor",
+   "ar": "فارر تحافظ على التاجين وتضيف نقشة أمواج إلى أكوا كومبريسور"
   },
   "dek": {
-   "en": "Berneron took the original Mirage as a starting point, then redesigned the movement so its curves guide you around the dial. The case is just 7 mm thick.",
-   "ar": "انطلقت بيرنيرون من تصميم ميراج الأصلية وأعادت بناء الحركة لتصبح خطوطها دليلاً لقراءة الوقت. سماكة العلبة 7 ملم فقط."
-  }
- },
- {
-  "slug": "rudis-sylva-rs27",
-  "date": "2026-12-18",
-  "brand": {
-   "en": "Rudis Sylva",
-   "ar": "روديس سيلفا"
-  },
-  "cat": {
-   "en": "New models",
-   "ar": "طرازات جديدة"
-  },
-  "title": {
-   "en": "Rudis Sylva fits its twin balances into a 39.4 mm watch",
-   "ar": "روديس سيلفا تضع عجلتي توازن في ساعة بقطر 39.4 ملم"
-  },
-  "dek": {
-   "en": "The titanium RS27 shrinks the case without shrinking the two interlocking balance wheels. The first edition is limited to eight pieces.",
-   "ar": "علبة RS27 أصغر ومن التيتانيوم، لكن عجلتي التوازن المتعشّقتين بقيتا بالحجم نفسه. الإصدار الأول محدود بثماني قطع."
+   "en": "Four Series IV versions share the familiar 41 mm titanium case, a rotating inner bezel and 300 metres of water resistance.",
+   "ar": "أربع نسخ من الجيل الرابع تشترك في علبة تيتانيوم بعرض 41 ملم وإطار داخلي دوّار ومقاومة للماء حتى 300 متر."
   }
  },
  {
@@ -261,23 +221,43 @@
   }
  },
  {
-  "slug": "casio-mtp-s130-solar-us-listing",
-  "date": "2026-12-17",
+  "slug": "rudis-sylva-rs27",
+  "date": "2026-12-18",
   "brand": {
-   "en": "Casio",
-   "ar": "كاسيو"
+   "en": "Rudis Sylva",
+   "ar": "روديس سيلفا"
   },
   "cat": {
-   "en": "US listings",
-   "ar": "إدراجات أميركية"
+   "en": "New models",
+   "ar": "طرازات جديدة"
   },
   "title": {
-   "en": "Casio lists four solar MTP-S130 watches in the US from $160",
-   "ar": "كاسيو تدرج أربع ساعات شمسية من سلسلة MTP-S130 في أميركا بأسعار تبدأ من 160 دولاراً"
+   "en": "Rudis Sylva fits its twin balances into a 39.4 mm watch",
+   "ar": "روديس سيلفا تضع عجلتي توازن في ساعة بقطر 39.4 ملم"
   },
   "dek": {
-   "en": "The analog range borrows the look of a dive watch and adds a day-date display. The first US listings offered stock alerts rather than orders.",
-   "ar": "ساعات بعقارب وتصميم مستوحى من ساعات الغوص، مع نافذة لليوم والتاريخ. عند إدراجها أول مرة في أميركا، كان المتاح طلب إشعار بالتوفّر لا طلب الشراء."
+   "en": "The titanium RS27 shrinks the case without shrinking the two interlocking balance wheels. The first edition is limited to eight pieces.",
+   "ar": "علبة RS27 أصغر ومن التيتانيوم، لكن عجلتي التوازن المتعشّقتين بقيتا بالحجم نفسه. الإصدار الأول محدود بثماني قطع."
+  }
+ },
+ {
+  "slug": "berneron-mirage-38-miroir",
+  "date": "2026-12-18",
+  "brand": {
+   "en": "Berneron",
+   "ar": "بيرنيرون"
+  },
+  "cat": {
+   "en": "Video companion",
+   "ar": "مع الفيديو"
+  },
+  "title": {
+   "en": "Berneron Mirage 38 Miroir: the movement shows the hours",
+   "ar": "بيرنيرون ميراج 38 ميروار: كيف ترسم الحركة تقسيمات الساعات؟"
+  },
+  "dek": {
+   "en": "Berneron took the original Mirage as a starting point, then redesigned the movement so its curves guide you around the dial. The case is just 7 mm thick.",
+   "ar": "انطلقت بيرنيرون من تصميم ميراج الأصلية وأعادت بناء الحركة لتصبح خطوطها دليلاً لقراءة الوقت. سماكة العلبة 7 ملم فقط."
   }
  },
  {
@@ -301,23 +281,23 @@
   }
  },
  {
-  "slug": "seiko-star-time-the-moment",
-  "date": "2026-12-16",
+  "slug": "casio-mtp-s130-solar-us-listing",
+  "date": "2026-12-17",
   "brand": {
-   "en": "Seiko",
-   "ar": "سيكو"
+   "en": "Casio",
+   "ar": "كاسيو"
   },
   "cat": {
-   "en": "New models",
-   "ar": "طرازات جديدة"
+   "en": "US listings",
+   "ar": "إدراجات أميركية"
   },
   "title": {
-   "en": "Seiko Star Time ‘The Moment’ tells time with three rotating discs",
-   "ar": "سيكو ستار تايم «ذا مومنت» تعرض الوقت بثلاثة أقراص دوّارة"
+   "en": "Casio lists four solar MTP-S130 watches in the US from $160",
+   "ar": "كاسيو تدرج أربع ساعات شمسية من سلسلة MTP-S130 في أميركا بأسعار تبدأ من 160 دولاراً"
   },
   "dek": {
-   "en": "Inspired by a one-off for baseball player Shohei Ohtani, the mechanical HHM001J is limited to 705 pieces for Japan.",
-   "ar": "ساعة HHM001J الميكانيكية مستوحاة من قطعة فريدة صنعتها سيكو للاعب البيسبول شوهي أوتاني، ويقتصر الإصدار على 705 قطع للسوق اليابانية."
+   "en": "The analog range borrows the look of a dive watch and adds a day-date display. The first US listings offered stock alerts rather than orders.",
+   "ar": "ساعات بعقارب وتصميم مستوحى من ساعات الغوص، مع نافذة لليوم والتاريخ. عند إدراجها أول مرة في أميركا، كان المتاح طلب إشعار بالتوفّر لا طلب الشراء."
   }
  },
  {
@@ -338,6 +318,26 @@
   "dek": {
    "en": "The two light-powered titanium watches use a ring of mother-of-pearl under the sapphire bezel. Citizen US lists them from $1,795.",
    "ar": "ساعتان من التيتانيوم تعملان بالضوء، وفي كل منهما حلقة من عرق اللؤلؤ تحت الإطار المصنوع من الياقوت الصناعي. يبدأ السعر الأميركي من 1,795 دولاراً."
+  }
+ },
+ {
+  "slug": "seiko-star-time-the-moment",
+  "date": "2026-12-16",
+  "brand": {
+   "en": "Seiko",
+   "ar": "سيكو"
+  },
+  "cat": {
+   "en": "New models",
+   "ar": "طرازات جديدة"
+  },
+  "title": {
+   "en": "Seiko Star Time ‘The Moment’ tells time with three rotating discs",
+   "ar": "سيكو ستار تايم «ذا مومنت» تعرض الوقت بثلاثة أقراص دوّارة"
+  },
+  "dek": {
+   "en": "Inspired by a one-off for baseball player Shohei Ohtani, the mechanical HHM001J is limited to 705 pieces for Japan.",
+   "ar": "ساعة HHM001J الميكانيكية مستوحاة من قطعة فريدة صنعتها سيكو للاعب البيسبول شوهي أوتاني، ويقتصر الإصدار على 705 قطع للسوق اليابانية."
   }
  },
  {
@@ -718,86 +718,6 @@
   "dek": {
    "en": "The sporty-elegant Odysseus gets a 950 platinum case, a rhodie-coloured dial and a new rubber strap with a platinum micro-adjust buckle.",
    "ar": "تحصل أوديسيوس الرياضية الأنيقة على علبة من البلاتين 950 وميناء بلون الرودييه وحزام مطاطي جديد بإبزيم بلاتيني قابل للضبط الدقيق."
-  }
- },
- {
-  "slug": "citizen-kei-automatic-us-launch",
-  "date": "2026-12-08",
-  "brand": {
-   "en": "Citizen",
-   "ar": "سيتيزن"
-  },
-  "cat": {
-   "en": "US launch",
-   "ar": "إطلاق أمريكي"
-  },
-  "title": {
-   "en": "Citizen's Japan-born Kei automatic reaches the US: 38 mm, 60-hour reserve, from 575 dollars",
-   "ar": "ساعة سيتيزن كي الأوتوماتيكية اليابانية تصل إلى أمريكا: 38 ملم واحتياطي 60 ساعة بسعر يبدأ من 575 دولاراً"
-  },
-  "dek": {
-   "en": "Citizen's US store sells three of the six Kei models as plain 'Automatic'. The same watch costs about 329 euros in Spain and 68,200 yen in Japan.",
-   "ar": "متجر سيتيزن الأمريكي يبيع ثلاثة من ستة موديلات كي باسم 'Automatic' فقط. وتُباع الساعة نفسها بنحو 329 يورو في إسبانيا و68,200 ين في اليابان."
-  }
- },
- {
-  "slug": "zelos-artemis-tantalum",
-  "date": "2026-12-08",
-  "brand": {
-   "en": "Zelos",
-   "ar": "زيلوس"
-  },
-  "cat": {
-   "en": "On sale today",
-   "ar": "يُطرح اليوم"
-  },
-  "title": {
-   "en": "Zelos Artemis Tantalum: a hand-wound tantalum watch for 2,199 dollars, on sale December 8",
-   "ar": "زيلوس أرتميس تانتاليوم: ساعة يدوية التعبئة من التانتالوم بـ2,199 دولار، تُباع من 8 ديسمبر"
-  },
-  "dek": {
-   "en": "The microbrand pairs a tantalum case with a titanium dial and a Swiss La Joux-Perret D100 movement, next to three cheaper titanium versions.",
-   "ar": "تجمع العلامة المستقلة بين علبة من التانتالوم وميناء تيتانيوم وحركة La Joux-Perret D100 السويسرية، إلى جانب ثلاث نسخ تيتانيوم أرخص."
-  }
- },
- {
-  "slug": "unimatic-modello-cinque-superslim",
-  "date": "2026-12-07",
-  "brand": {
-   "en": "Unimatic",
-   "ar": "يونيماتيك"
-  },
-  "cat": {
-   "en": "New release",
-   "ar": "إصدار جديد"
-  },
-  "title": {
-   "en": "Unimatic slims down the Modello Cinque: 8.25 mm, 36 mm, 300 m, in fango and baby pink",
-   "ar": "يونيماتيك تُنحّف موديلو تشينكوي: 8.25 ملم و36 ملم و300 متر، بلوني فانغو ووردي"
-  },
-  "dek": {
-   "en": "The Milan brand cuts the case height from 11.05 mm to 8.25 mm, keeps 300 metres of water resistance and limits each colour to 150 pieces at 1,000 US dollars.",
-   "ar": "العلامة الميلانية تخفض ارتفاع العلبة من 11.05 ملم إلى 8.25 ملم مع الحفاظ على مقاومة 300 متر، وتحدد كل لون بـ150 قطعة بسعر 1,000 دولار."
-  }
- },
- {
-  "slug": "g-shock-gravitymaster-gwr-b3000sc-kevlar",
-  "date": "2026-12-07",
-  "brand": {
-   "en": "G-Shock",
-   "ar": "جي-شوك"
-  },
-  "cat": {
-   "en": "Now in Europe",
-   "ar": "وصلت إلى أوروبا"
-  },
-  "title": {
-   "en": "G-Shock GravityMaster GWR-B3000SC-1A: the aviation-style fabric strap version reaches Europe at 999 euros",
-   "ar": "جي-شوك جرافيتي ماستر GWR-B3000SC-1A: نسخة الحزام القماشي بطابع الطيران تصل إلى أوروبا بـ999 يورو"
-  },
-  "dek": {
-   "en": "A carbon-and-steel case, sapphire crystal, solar power and a Kevlar strap with a yellow pull tab. Casio's Dutch, French and Spanish stores now sell it.",
-   "ar": "علبة من الكربون والفولاذ وزجاج ياقوتي وطاقة شمسية وحزام كيفلار بلسان أصفر. وتبيعها الآن متاجر كاسيو في هولندا وفرنسا وإسبانيا."
   }
  },
  {

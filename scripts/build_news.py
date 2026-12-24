@@ -12,11 +12,11 @@ def dates(d, lang):
     return f"{dd} {AR_M[m-1]} {y}" if lang == "ar" else f"{EN_M[m-1]} {dd}, {y}"
 def parts(path):
     s = open(path, encoding="utf-8").read()
-    styles = "\n".join(re.findall(r"<style>.*?</style>", s, re.S))
+    styles = "\n".join(x for x in re.findall(r"<style>.*?</style>", s, re.S) if ".article h2.sec" not in x)
     banner = re.search(r'<div class="banner".*?</div>', s, re.S).group(0)
     header = re.search(r"<header>.*?</header>", s, re.S).group(0)
     footer = re.search(r"<footer>.*?</footer>", s, re.S).group(0)
-    tail = s[s.index("</footer>") + 9:]
+    tail = s[s.index("</footer>") + 9:].replace("querySelectorAll('#yt,a[href*=\"youtube.com\"]')", "querySelectorAll('#yt,nav a[href=\"https://www.youtube.com/@YRwatches\"]')")
     fonts = re.search(r'<link rel="preconnect".*?rel="stylesheet">', s, re.S).group(0)
     consent = re.search(r"<script>window\.dataLayer.*?</script>\s*<script async.*?</script>\s*<script>gtag\('js'.*?</script>", s, re.S).group(0)
     return dict(styles=styles, banner=banner, header=header, footer=footer, tail=tail, fonts=fonts, consent=consent)
@@ -38,18 +38,23 @@ html[dir=rtl] .ncard .b,html[dir=rtl] .ncard .c{font-family:Cairo,serif;letter-s
 .vid{text-align:center;margin:18px 0 26px}.disc{color:var(--mut);font-size:12px;margin-top:30px;padding-top:18px;border-top:1px solid #1d1a14}
 .ytfacade{display:block;position:relative;margin:18px 0 14px;border:1px solid #2a2418}.ytfacade img{width:100%;height:auto;display:block}.ytfacade .play{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:76px;height:54px;border-radius:14px;background:rgba(196,48,43,.94);color:#fff;font-size:26px;line-height:54px;text-align:center}.btn.sub{background:#c4302b;border-color:#c4302b;color:#fff}.shorts-links{display:flex;gap:12px;flex-wrap:wrap;justify-content:center;margin:0 0 26px}.shorts-links a{border:1px solid #2a2418;padding:10px 16px;font-size:14px;text-decoration:none}.shorts-links a:hover{border-color:var(--gold);color:var(--gold2)}
 .card img{width:calc(100% + 56px);max-width:none;margin:-34px -28px 20px;aspect-ratio:16/9;object-fit:cover;display:block}
+.filterbar{margin:0 0 30px;text-align:center}.filterbar input,.filterbar select{background:#0f0e0b;border:1px solid #2a2418;color:var(--ink);padding:12px 16px;font-size:15px;font-family:inherit;margin:0 4px 12px;max-width:100%}.filterbar input{width:min(420px,90%)}.filterbar input:focus,.filterbar select:focus{border-color:var(--gold);outline:none}
+.chips{display:flex;gap:8px;flex-wrap:wrap;justify-content:center;margin-bottom:14px}.chip{background:none;border:1px solid #2a2418;color:#c9c2b2;padding:8px 16px;font-size:13px;cursor:pointer;font-family:inherit}.chip:hover{border-color:var(--gold);color:var(--gold2)}.chip.on{background:var(--gold);border-color:var(--gold);color:#0a0a0a;font-weight:700}
+.nitem.hide{display:none}.nores{color:var(--mut);text-align:center;padding:30px 0}.fcount{color:var(--mut);font-size:13px}
+.share{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;margin:34px 0 8px}.share a,.share button{border:1px solid #2a2418;background:none;color:#c9c2b2;padding:10px 18px;font-size:14px;cursor:pointer;font-family:inherit;text-decoration:none}.share a:hover,.share button:hover{border-color:var(--gold);color:var(--gold2)}
+.related{margin-top:44px}.relgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px}.relgrid .nitem{margin:0}
 </style>"""
 L = {
  "en": dict(lang="en", dir="ltr", dc="Latest news", eyebrow="News · Watches", sec_facts="Key facts", watch="Watch the YR video on YouTube", sec_src="Sources",
    back="&larr; All news", hub="News", idx_title="Watch News | Your Reference | YR Watches", idx_desc="Daily watch news in English and Arabic: new releases, industry figures and what they mean. Sources cited on every story.",
    idx_h="Watch News", idx_p="New releases, industry numbers and the stories behind them. Short, sourced summaries in our own words.",
    disc="Our own summary of the cited sources, written in our own words. Informational only, not investment advice. No manufacturer or publisher photos are used. Check the linked sources for full details and images.",
-   home="/", hubp="/news/", other="ar", site="Your Reference | YR Watches", nav_other="العربية"),
+   home="/", hubp="/news/", revp="/reviews/", rev="Reviews", related="Related articles", share="Share", copy="Copy link", copied="Copied!", sub="Subscribe on YouTube", search_ph="Search by title or brand…", all="All", nores="No articles match your search.", other="ar", site="Your Reference | YR Watches", nav_other="العربية"),
  "ar": dict(lang="ar", dir="rtl", dc="آخر الأخبار", eyebrow="أخبار · ساعات", sec_facts="أهم المعلومات", watch="شاهد فيديو YR على يوتيوب", sec_src="المصادر",
    back="&rarr; كل الأخبار", hub="الأخبار", idx_title="أخبار الساعات | يور ريفرنس", idx_desc="أخبار يومية عن الساعات بالعربية والإنجليزية: إصدارات جديدة، أرقام السوق ومعناها. المصادر مذكورة في كل خبر.",
    idx_h="أخبار الساعات", idx_p="إصدارات جديدة وأرقام الصناعة والقصة وراءها. ملخصات قصيرة بالمصادر وبصياغتنا.",
    disc="هذا ملخص بصياغتنا لما ورد في المصادر المذكورة. محتوى معلوماتي وليس نصيحة استثمار. لا نستخدم صور الشركات أو المواقع. راجع المصادر للتفاصيل الكاملة والصور.",
-   home="/ar/", hubp="/ar/news/", other="en", site="يور ريفرنس | YR Watches", nav_other="English"),
+   home="/ar/", hubp="/ar/news/", revp="/ar/reviews/", rev="مراجعات", related="مقالات ذات صلة", share="شارك", copy="نسخ الرابط", copied="تم النسخ!", sub="اشترك على يوتيوب", search_ph="ابحث بالعنوان أو الماركة…", all="الكل", nores="لا توجد مقالات مطابقة لبحثك.", other="en", site="يور ريفرنس | YR Watches", nav_other="English"),
 }
 def url(lang, slug=None):
     base = "https://yrwatches.com" + ("/ar" if lang == "ar" else "") + "/news/"
@@ -59,6 +64,8 @@ def page(lang, title, desc, canon, alt_en, alt_ar, body, ld=None):
     hdr = p["header"]
     hdr = re.sub(r'<a class="h" href="[^"]*#watches">[^<]*</a>', f'<a class="h" href="{l["hubp"]}">{l["hub"]}</a>', hdr)
     hdr = re.sub(r'<a class="h" href="[^"]*#about">', f'<a class="h" href="{l["home"]}#about">', hdr)
+    if l["revp"] not in hdr:
+        hdr = re.sub(r'(<a class="h" href="' + re.escape(l["hubp"]) + r'">[^<]*</a>)', r'\1' + f'<a class="h" href="{l["revp"]}">{l["rev"]}</a>', hdr, count=1)
     oth = L[l["other"]]
     hdr = re.sub(r'<a class="lang"[^>]*>[^<]*</a>', f'<a class="lang" href="{alt_ar if lang=="en" else alt_en}" hreflang="{l["other"]}">{l["nav_other"]}</a>', hdr)
     hdr = hdr.replace('<a class="mark markimg" href="/ar/"', '<a class="mark markimg" href="'+l['home']+'"').replace('<a class="mark markimg" href="/"', '<a class="mark markimg" href="'+l['home']+'"')
@@ -91,6 +98,22 @@ def page(lang, title, desc, canon, alt_en, alt_ar, body, ld=None):
 {hdr}
 <main>{body}</main>
 {p["footer"]}{p["tail"]}'''
+def related_html(s, lang):
+    l = L[lang]
+    pool = [x for x in stories if x["slug"] != s["slug"]]
+    same = [x for x in pool if x["brand"]["en"] == s["brand"]["en"] or x["cat"]["en"] == s["cat"]["en"]]
+    rel = (same + [x for x in pool if x not in same])[:3]
+    cards = "".join(f'<a class="nitem" href="{("/ar" if lang=="ar" else "")}/news/{x["slug"]}.html"><small>{E(x["brand"][lang])} &middot; {E(x["cat"][lang])}</small><h3>{E(x[lang]["title"])}</h3><span class="d">{dates(x["date"], lang)}</span></a>' for x in rel)
+    u = url(lang, s["slug"]); t = s[lang]["title"]
+    from urllib.parse import quote
+    qu, qt = quote(u, safe=""), quote(t, safe="")
+    share = (f'<div class="share" aria-label="{l["share"]}">'
+      f'<a href="https://wa.me/?text={qt}%20{qu}" rel="noopener" target="_blank">WhatsApp</a>'
+      f'<a href="https://twitter.com/intent/tweet?text={qt}&url={qu}" rel="noopener" target="_blank">X</a>'
+      f'<a href="https://www.facebook.com/sharer/sharer.php?u={qu}" rel="noopener" target="_blank">Facebook</a>'
+      f'<button type="button" onclick="navigator.clipboard&&navigator.clipboard.writeText(\'{u}\').then(()=>this.textContent=\'{l["copied"]}\')">{l["copy"]}</button></div>')
+    sub = f'<p class="vid"><a class="btn sub" href="https://www.youtube.com/@YRwatches?sub_confirmation=1" rel="noopener" target="_blank">{l["sub"]}</a></p>'
+    return f'{share}{sub}<section class="related"><h2 class="sec">{l["related"]}</h2><div class="relgrid">{cards}</div></section>'
 stories = []
 for f in sorted(glob.glob(f"{sd}/*.json")):
     stories.append(json.load(open(f, encoding="utf-8")))
@@ -130,6 +153,7 @@ for s in stories:
 {facts}
 <h2 class="sec">{l["sec_src"]}</h2><ul class="src">{src}</ul>
 <p class="disc">{l["disc"]}</p>
+{related_html(s, lang)}
 <a class="back" href="{l["hubp"]}">{l["back"]}</a>
 </article>'''
         ld = {"@context":"https://schema.org","@type":"NewsArticle","headline":t["title"],"datePublished":s["date"],"author":{"@type":"Organization","name":"YR Watches","url":"https://yrwatches.com/"},"publisher":{"@type":"Organization","name":"YR Watches"},"mainEntityOfPage":url(lang, s["slug"]),"inLanguage":lang}
@@ -137,8 +161,27 @@ for s in stories:
         open(f"{out}{'/ar' if lang=='ar' else ''}/news/{s['slug']}.html", "w", encoding="utf-8").write(pg)
 for lang in ("en", "ar"):
     l = L[lang]
-    items = "".join(f'<a class="nitem" href="{("/ar" if lang=="ar" else "")}/news/{s["slug"]}.html"><small>{E(s["brand"][lang])} &middot; {E(s["cat"][lang])}</small><h3>{E(s[lang]["title"])}</h3><p>{E(s[lang]["dek"])}</p><span class="d">{dates(s["date"], lang)}</span></a>' for s in stories)
-    body = f'<section class="article"><div class="eyebrow">{l["eyebrow"]}</div><h1>{l["idx_h"]}</h1><p class="lede" style="text-align:center">{l["idx_p"]}</p>{items}<a class="back" href="{l["home"]}">{"&larr; Home" if lang=="en" else "&rarr; الرئيسية"}</a></section>'
+    def grp(c):
+        c = c.lower()
+        if "video" in c: return "Video"
+        if "edition" in c or "model" in c or "dial" in c: return "New editions"
+        if "launch" in c or "listing" in c or "rollout" in c or "pre-order" in c: return "Launches"
+        if "history" in c or "icon" in c or "one-of" in c: return "Stories"
+        if "industry" in c: return "Industry"
+        return "New releases"
+    G = {"en": {"Video":"Video","New editions":"New editions","Launches":"Launches","Stories":"Stories","Industry":"Industry","New releases":"New releases"},
+         "ar": {"Video":"فيديو","New editions":"إصدارات جديدة","Launches":"إطلاقات","Stories":"قصص","Industry":"الصناعة","New releases":"إصدارات"}}
+    groups = []
+    for s in stories:
+        g = grp(s["cat"]["en"])
+        if g not in groups: groups.append(g)
+    brands = sorted({s["brand"]["en"] for s in stories})
+    chips = f'<button type="button" class="chip on" data-g="">{l["all"]}</button>' + "".join(f'<button type="button" class="chip" data-g="{E(g)}">{E(G[lang][g])}</button>' for g in groups)
+    opts = f'<option value="">{l["all"]}</option>' + "".join(f'<option value="{E(b)}">{E(b)}</option>' for b in brands)
+    items = "".join(f'<a class="nitem" data-g="{E(grp(s["cat"]["en"]))}" data-b="{E(s["brand"]["en"])}" data-s="{E((s["en"]["title"]+" "+s["ar"]["title"]+" "+s["brand"]["en"]+" "+s["brand"]["ar"]+" "+s["cat"]["en"]+" "+s["cat"]["ar"]).lower())}" href="{("/ar" if lang=="ar" else "")}/news/{s["slug"]}.html"><small>{E(s["brand"][lang])} &middot; {E(s["cat"][lang])}</small><h3>{E(s[lang]["title"])}</h3><p>{E(s[lang]["dek"])}</p><span class="d">{dates(s["date"], lang)}</span></a>' for s in stories)
+    fjs = """<script>(function(){var q=document.getElementById('nq'),b=document.getElementById('nb'),chips=document.querySelectorAll('.chip'),items=document.querySelectorAll('.nitem[data-s]'),no=document.getElementById('nores'),cnt=document.getElementById('ncount'),g='';function run(){var v=q.value.trim().toLowerCase(),n=0;items.forEach(function(it){var ok=(!v||it.dataset.s.indexOf(v)>-1)&&(!g||it.dataset.g===g)&&(!b.value||it.dataset.b===b.value);it.classList.toggle('hide',!ok);if(ok)n++});no.hidden=n>0;cnt.textContent=n}q.addEventListener('input',run);b.addEventListener('change',run);chips.forEach(function(c){c.addEventListener('click',function(){chips.forEach(function(x){x.classList.remove('on')});c.classList.add('on');g=c.dataset.g;run()})});run()})();</script>"""
+    filt = f'<div class="filterbar"><input id="nq" type="search" placeholder="{l["search_ph"]}" aria-label="{l["search_ph"]}"><select id="nb" aria-label="Brand">{opts}</select><div class="chips">{chips}</div><span class="fcount"><span id="ncount"></span></span></div>'
+    body = f'<section class="article"><div class="eyebrow">{l["eyebrow"]}</div><h1>{l["idx_h"]}</h1><p class="lede" style="text-align:center">{l["idx_p"]}</p>{filt}{items}<p class="nores" id="nores" hidden>{l["nores"]}</p><a class="back" href="{l["home"]}">{"&larr; Home" if lang=="en" else "&rarr; الرئيسية"}</a></section>' + fjs
     pg = page(lang, l["idx_title"], l["idx_desc"], url(lang), url("en"), url("ar"), body)
     pg = pg.replace('<meta property="og:type" content="article">', '<meta property="og:type" content="website">')
     open(f"{out}{'/ar' if lang=='ar' else ''}/news/index.html", "w", encoding="utf-8").write(pg)
@@ -153,5 +196,28 @@ for lang in ("en", "ar"):
 sm = "".join(f'<url><loc>{url("en", s["slug"])}</loc><xhtml:link rel="alternate" hreflang="en" href="{url("en", s["slug"])}"/><xhtml:link rel="alternate" hreflang="ar" href="{url("ar", s["slug"])}"/></url>\n<url><loc>{url("ar", s["slug"])}</loc><xhtml:link rel="alternate" hreflang="en" href="{url("en", s["slug"])}"/><xhtml:link rel="alternate" hreflang="ar" href="{url("ar", s["slug"])}"/></url>\n' for s in stories)
 sm = f'<url><loc>{url("en")}</loc><xhtml:link rel="alternate" hreflang="en" href="{url("en")}"/><xhtml:link rel="alternate" hreflang="ar" href="{url("ar")}"/></url>\n<url><loc>{url("ar")}</loc><xhtml:link rel="alternate" hreflang="en" href="{url("en")}"/><xhtml:link rel="alternate" hreflang="ar" href="{url("ar")}"/></url>\n' + sm
 open(f"{out}/sitemap_news.txt", "w", encoding="utf-8").write(sm)
+# Reviews hub: buying guides / lists / video companions / design stories.
+# Method: the static top-5 guide plus stories whose cat marks them as
+# video companion, design history or icon (no explicit review category exists yet).
+REV_CATS = ("Video companion", "Video", "Design history", "Icon")
+os.makedirs(f"{out}/reviews", exist_ok=True); os.makedirs(f"{out}/ar/reviews", exist_ok=True)
+for lang in ("en", "ar"):
+    l = L[lang]
+    rev = [s for s in stories if s["cat"]["en"] in REV_CATS]
+    guide = (f'<a class="nitem" href="{"/ar" if lang=="ar" else ""}/top-5-watches-under-100.html"><small>YR Watches &middot; {"Buying guide" if lang=="en" else "دليل شراء"}</small>'
+             f'<h3>{"5 Watches With a Luxury Look Under $100" if lang=="en" else "أفخم 5 ساعات بأقل من 100 دولار"}</h3>'
+             f'<p>{"Five affordable watches that look far more expensive, with prices and specs." if lang=="en" else "خمس ساعات اقتصادية تبدو أغلى بكثير من سعرها، مع الأسعار والمواصفات."}</p></a>')
+    items = guide + "".join(f'<a class="nitem" href="{("/ar" if lang=="ar" else "")}/news/{s["slug"]}.html"><small>{E(s["brand"][lang])} &middot; {E(s["cat"][lang])}</small><h3>{E(s[lang]["title"])}</h3><p>{E(s[lang]["dek"])}</p><span class="d">{dates(s["date"], lang)}</span></a>' for s in rev)
+    body = (f'<section class="article"><div class="eyebrow">{"Reviews · Guides" if lang=="en" else "مراجعات · أدلة"}</div>'
+            f'<h1>{"Reviews & Guides" if lang=="en" else "المراجعات والأدلة"}</h1>'
+            f'<p class="lede" style="text-align:center">{"Buying guides, lists and the stories behind the watches we film." if lang=="en" else "أدلة شراء وقوائم وقصص الساعات التي نصوّرها على القناة."}</p>'
+            f'{items}<p class="vid"><a class="btn sub" href="https://www.youtube.com/@YRwatches?sub_confirmation=1" rel="noopener" target="_blank">{l["sub"]}</a></p>'
+            f'<a class="back" href="{l["home"]}">{"&larr; Home" if lang=="en" else "&rarr; الرئيسية"}</a></section>')
+    canon = "https://yrwatches.com" + l["revp"]
+    pg = page(lang, ("Reviews & Guides | Your Reference" if lang=="en" else "المراجعات والأدلة | يور ريفرنس"),
+              ("Watch buying guides, lists and reviews in English and Arabic." if lang=="en" else "أدلة شراء وقوائم ومراجعات ساعات بالعربية والإنجليزية."),
+              canon, "https://yrwatches.com/reviews/", "https://yrwatches.com/ar/reviews/", body)
+    pg = pg.replace('<meta property="og:type" content="article">', '<meta property="og:type" content="website">')
+    open(f"{out}{'/ar' if lang=='ar' else ''}/reviews/index.html", "w", encoding="utf-8").write(pg)
 print("built", len(stories))
 
