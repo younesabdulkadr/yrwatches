@@ -80,6 +80,25 @@ html{scrollbar-width:none;-ms-overflow-style:none}html::-webkit-scrollbar,body::
 .consent button{padding:10px 22px;font-size:12px;letter-spacing:.15em;text-transform:uppercase;cursor:pointer;border:1px solid var(--gold);background:transparent;color:var(--gold2);font-family:inherit}
 .consent button.yes{background:var(--gold);color:#0a0a0a}
 html[dir=rtl] .consent button{letter-spacing:0}
+.hero img.hero-watch{position:absolute!important;inset:0;width:100%;height:100%;object-fit:cover;object-position:78% center;opacity:.5}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#0a0a0a 18%,rgba(10,10,10,.55) 55%,rgba(10,10,10,.15));pointer-events:none}
+html[dir=rtl] .hero::after{background:linear-gradient(-90deg,#0a0a0a 18%,rgba(10,10,10,.55) 55%,rgba(10,10,10,.15))}
+.btn.sub{background:#c4302b;border-color:#c4302b;color:#fff}
+.btn.sub:hover{background:#e62117;border-color:#e62117;color:#fff}
+.latest-video{text-align:center}
+.ytfacade{display:block;position:relative;max-width:860px;margin:0 auto 26px;border:1px solid #2a2418}
+.ytfacade img{width:100%;height:auto;display:block}
+.ytfacade .play{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:76px;height:54px;border-radius:14px;background:rgba(196,48,43,.94);color:#fff;font-size:26px;line-height:54px;text-align:center}
+.ytfacade:hover .play{background:#e62117}
+.latest-video h3{font-family:'Cormorant Garamond',Georgia,serif;font-size:28px;color:var(--ink);margin-bottom:22px}
+html[dir=rtl] .latest-video h3{font-family:Cairo,serif}
+.shorts-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:22px;max-width:760px;margin:auto}
+.short-card{border:1px solid #2a2418;background:#0f0e0b;transition:.3s}
+.short-card:hover{border-color:var(--gold);transform:translateY(-4px)}
+.short-card img{width:100%;aspect-ratio:9/16;object-fit:cover;display:block}
+.short-card span{display:block;padding:16px 14px;font-size:15px;color:var(--ink)}
+.card img{width:calc(100% + 56px);max-width:none;margin:-34px -28px 20px;aspect-ratio:16/9;object-fit:cover;display:block}
+.newsletter{border-top:1px solid #1d1a14;background:#0d0c09;text-align:center;padding:70px 6vw}.newsletter h2{margin-bottom:12px}.newsletter p{color:var(--mut);max-width:560px;margin:0 auto 28px}.btn.sub{background:#c4302b;border-color:#c4302b;color:#fff}
 </style>
 <style>
 .article h2.sec{font-family:Cairo,serif;font-size:24px;color:var(--gold2);text-align:start;margin:40px 0 14px;letter-spacing:0}.article h2.sec::after{display:none}.article ul,.article ol{padding-inline-start:22px;margin-bottom:18px;color:#c9c2b2;font-size:15px}.article li{margin-bottom:8px}.article p{color:#c9c2b2;margin-bottom:14px}.article a{text-decoration:underline}.article ul.src{font-size:13px}.article p.lede{margin-bottom:30px}
@@ -105,8 +124,8 @@ html[dir=rtl] .ncard .b,html[dir=rtl] .ncard .c{font-family:Cairo,serif;letter-s
 .related{margin-top:44px}.relgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px}.relgrid .nitem{margin:0}
 </style>
 </head><body>
-<div class="banner" id="banner"><span data-k="banner_ar">جديدنا: 5 ساعات بشكل فخم بأقل من 100 دولار.</span><a href="https://youtu.be/M6c4agG7Ee4" data-k="banner_cta_ar">اقرأ وشاهد</a><button aria-label="Close" onclick="document.getElementById('banner').remove()">&times;</button></div>
-<header><a class="mark markimg" href="/ar/" aria-label="YR Watches"><img src="/assets/13-logo-mark.png" alt="YR" width="529" height="512"></a><nav><a class="h" href="/ar/news/">الأخبار</a><a class="h" href="/ar/reviews/">مراجعات</a><a class="h" href="/ar/#about">عنّا</a><a class="h" href="https://www.youtube.com/@YRwatches">يوتيوب</a><a class="lang" href="https://yrwatches.com/news/formex-essence-41-space-rock.html" hreflang="en">English</a></nav></header>
+<div class="banner" id="banner"><span data-k="banner_ar">جديدنا: 5 ساعات بشكل فخم بأقل من 100 دولار.</span><a href="/ar/top-5-watches-under-100.html" data-k="banner_cta_ar">اقرأ وشاهد</a><button aria-label="Close" onclick="document.getElementById('banner').remove()">&times;</button></div>
+<header><a class="mark markimg" href="/ar/" aria-label="YR Watches"><img src="/assets/13-logo-mark.png" alt="YR" width="529" height="512"></a><nav><a class="h" href="/ar/news/">الأخبار</a><a class="h" href="/ar/reviews/">مراجعات</a><a class="h" href="/ar/about/">عنّا</a><a class="h" href="https://www.youtube.com/@YRwatches">يوتيوب</a><a class="lang" href="https://yrwatches.com/news/formex-essence-41-space-rock.html" hreflang="en">English</a></nav></header>
 <main><article class="article">
 <div class="eyebrow">أخبار · ساعات</div>
 <h1>فورمكس تعيد ميناء سبيس روك في نسختين من الفولاذ والكربون</h1>
@@ -121,14 +140,15 @@ html[dir=rtl] .ncard .b,html[dir=rtl] .ncard .c{font-family:Cairo,serif;letter-s
 <div class="share" aria-label="شارك"><a href="https://wa.me/?text=%D9%81%D9%88%D8%B1%D9%85%D9%83%D8%B3%20%D8%AA%D8%B9%D9%8A%D8%AF%20%D9%85%D9%8A%D9%86%D8%A7%D8%A1%20%D8%B3%D8%A8%D9%8A%D8%B3%20%D8%B1%D9%88%D9%83%20%D9%81%D9%8A%20%D9%86%D8%B3%D8%AE%D8%AA%D9%8A%D9%86%20%D9%85%D9%86%20%D8%A7%D9%84%D9%81%D9%88%D9%84%D8%A7%D8%B0%20%D9%88%D8%A7%D9%84%D9%83%D8%B1%D8%A8%D9%88%D9%86%20https%3A%2F%2Fyrwatches.com%2Far%2Fnews%2Fformex-essence-41-space-rock.html" rel="noopener" target="_blank">WhatsApp</a><a href="https://twitter.com/intent/tweet?text=%D9%81%D9%88%D8%B1%D9%85%D9%83%D8%B3%20%D8%AA%D8%B9%D9%8A%D8%AF%20%D9%85%D9%8A%D9%86%D8%A7%D8%A1%20%D8%B3%D8%A8%D9%8A%D8%B3%20%D8%B1%D9%88%D9%83%20%D9%81%D9%8A%20%D9%86%D8%B3%D8%AE%D8%AA%D9%8A%D9%86%20%D9%85%D9%86%20%D8%A7%D9%84%D9%81%D9%88%D9%84%D8%A7%D8%B0%20%D9%88%D8%A7%D9%84%D9%83%D8%B1%D8%A8%D9%88%D9%86&url=https%3A%2F%2Fyrwatches.com%2Far%2Fnews%2Fformex-essence-41-space-rock.html" rel="noopener" target="_blank">X</a><a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fyrwatches.com%2Far%2Fnews%2Fformex-essence-41-space-rock.html" rel="noopener" target="_blank">Facebook</a><button type="button" onclick="navigator.clipboard&&navigator.clipboard.writeText('https://yrwatches.com/ar/news/formex-essence-41-space-rock.html').then(()=>this.textContent='تم النسخ!')">نسخ الرابط</button></div><p class="vid"><a class="btn sub" href="https://www.youtube.com/@YRwatches?sub_confirmation=1" rel="noopener" target="_blank">اشترك على يوتيوب</a></p><section class="related"><h2 class="sec">مقالات ذات صلة</h2><div class="relgrid"><a class="nitem" href="/ar/news/blancpain-villeret-chinese-calendar-fire-goat.html"><small>بلانبان &middot; إصدارات جديدة</small><h3>بلانبان تحتفل بسنة الماعز الناري بساعة تقويم صيني محدودة بخمسين قطعة</h3><span class="d">23 ديسمبر 2026</span></a><a class="nitem" href="/ar/news/laurent-ferrier-square-auto-jubile.html"><small>لوران فيرييه &middot; إصدارات جديدة</small><h3>لوران فيرييه تضيف أول نافذة تاريخ إلى مجموعة سكوير</h3><span class="d">22 ديسمبر 2026</span></a><a class="nitem" href="/ar/news/seiko-one-piece-heroines.html"><small>سيكو &middot; إصدارات جديدة</small><h3>فتح الطلب المسبق لساعة سيكو «ون بيس هيروينز» في اليابان</h3><span class="d">21 ديسمبر 2026</span></a></div></section>
 <a class="back" href="/ar/news/">&rarr; كل الأخبار</a>
 </article></main>
-<footer><span>&copy; 2026 YR WATCHES</span><a href="/ar/privacy.html" data-k="privacy_link_ar">الخصوصية</a><span>YRWATCHES.COM</span></footer>
+<footer><span>&copy; 2026 YR WATCHES</span><a href="/ar/privacy.html">الخصوصية</a><span>YRWATCHES.COM</span></footer>
 <script>
-var S='';
+var S='_ar';
 fetch('/content/site.json',{cache:'no-store'}).then(r=>r.json()).then(d=>{
  document.querySelectorAll('[data-k]').forEach(e=>{if(d[e.dataset.k])e.textContent=d[e.dataset.k]});
  if(d.banner_enabled===false){var b=document.getElementById('banner');if(b)b.remove()}
  if(d.youtube)document.querySelectorAll('#yt,nav a[href="https://www.youtube.com/@YRwatches"]').forEach(a=>a.href=d.youtube);
 }).catch(()=>{});
+fetch('/content/news.json',{cache:'no-store'}).then(r=>r.json()).then(n=>{var g=document.getElementById('news-grid');if(!g||!n.length)return;var L=document.documentElement.lang,p=L==='ar'?'/ar':'';g.innerHTML='';n.slice(0,6).forEach(x=>{var a=document.createElement('a');a.className='card';a.href=p+'/news/'+x.slug+'.html';if(x.image){var im=document.createElement('img');im.src=x.image;im.alt=x.title[L]||'';im.loading='lazy';im.width=800;im.height=450;a.appendChild(im)}[['small',x.brand[L]],['h3',x.title[L]],['p',x.dek[L]]].forEach(([t,v])=>{var e=document.createElement(t);e.textContent=v||'';a.appendChild(e)});g.appendChild(a)})}).catch(()=>{});
 </script><div class="consent" id="consent" hidden><p>نستخدم Google Analytics لفهم كيفية استخدام هذا الموقع، وفقط بإذنك. <a href="/ar/privacy.html">إشعار الخصوصية</a></p><div class="btns"><button class="yes" id="cYes">موافق</button><button id="cNo">لا شكرًا</button></div></div>
 <script>
 var _c=localStorage.getItem('yr_consent'),_e=document.getElementById('consent');

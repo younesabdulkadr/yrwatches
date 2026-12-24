@@ -63,7 +63,7 @@ def page(lang, title, desc, canon, alt_en, alt_ar, body, ld=None):
     l, p = L[lang], P[lang]
     hdr = p["header"]
     hdr = re.sub(r'<a class="h" href="[^"]*#watches">[^<]*</a>', f'<a class="h" href="{l["hubp"]}">{l["hub"]}</a>', hdr)
-    hdr = re.sub(r'<a class="h" href="[^"]*#about">', f'<a class="h" href="{l["home"]}#about">', hdr)
+    hdr = re.sub(r'<a class="h" href="[^"]*#about">', f'<a class="h" href="{'/ar/about/' if lang=='ar' else '/about/'}">', hdr)
     if l["revp"] not in hdr:
         hdr = re.sub(r'(<a class="h" href="' + re.escape(l["hubp"]) + r'">[^<]*</a>)', r'\1' + f'<a class="h" href="{l["revp"]}">{l["rev"]}</a>', hdr, count=1)
     oth = L[l["other"]]
