@@ -36,6 +36,8 @@ html[dir=rtl] .nitem small{letter-spacing:0}html[dir=rtl] .nitem h3{font-family:
 html[dir=rtl] .ncard .b,html[dir=rtl] .ncard .c{font-family:Cairo,serif;letter-spacing:0;text-transform:none}
 .facts{width:100%;border-collapse:collapse;margin:8px 0 22px;font-size:14px}.facts td{border-bottom:1px solid #1d1a14;padding:9px 6px;color:#c9c2b2;vertical-align:top}.facts td:first-child{color:var(--gold2);white-space:nowrap;width:34%}
 .vid{text-align:center;margin:18px 0 26px}.disc{color:var(--mut);font-size:12px;margin-top:30px;padding-top:18px;border-top:1px solid #1d1a14}
+.ytfacade{display:block;position:relative;margin:18px 0 14px;border:1px solid #2a2418}.ytfacade img{width:100%;height:auto;display:block}.ytfacade .play{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:76px;height:54px;border-radius:14px;background:rgba(196,48,43,.94);color:#fff;font-size:26px;line-height:54px;text-align:center}.btn.sub{background:#c4302b;border-color:#c4302b;color:#fff}.shorts-links{display:flex;gap:12px;flex-wrap:wrap;justify-content:center;margin:0 0 26px}.shorts-links a{border:1px solid #2a2418;padding:10px 16px;font-size:14px;text-decoration:none}.shorts-links a:hover{border-color:var(--gold);color:var(--gold2)}
+.card img{width:calc(100% + 56px);max-width:none;margin:-34px -28px 20px;aspect-ratio:16/9;object-fit:cover;display:block}
 </style>"""
 L = {
  "en": dict(lang="en", dir="ltr", dc="Latest news", eyebrow="News · Watches", sec_facts="Key facts", watch="Watch the YR video on YouTube", sec_src="Sources",
@@ -101,7 +103,22 @@ for s in stories:
         facts = f'<h2 class="sec">{l["sec_facts"]}</h2><table class="facts">{facts}</table>' if facts else ""
         paras = "".join(f"<p>{E(x)}</p>" if not x.startswith("##") else f'<h2 class="sec">{E(x[2:].strip())}</h2>' for x in t["body"])
         src = "".join(f'<li><a href="{E(u)}" rel="noopener" target="_blank">{E(n)}</a></li>' for n, u in s["sources"])
-        vid = (f'<p class="vid"><a class="btn" href="{E(s["video"])}" rel="noopener" target="_blank">{l["watch"]}</a></p>' if s.get("video") else "")
+        vurl = s.get("video") or s.get("youtube")
+        if vurl and s.get("image"):
+            vid = (f'<a class="ytfacade article-short" href="{E(vurl)}" rel="noopener" target="_blank">'
+                   f'<img src="{E(s["image"])}" alt="{E(t["title"])}" width="960" height="540" loading="lazy">'
+                   f'<span class="play" aria-hidden="true">&#9654;</span></a>'
+                   f'<p class="vid"><a class="btn sub article-short" href="https://www.youtube.com/@YRwatches?sub_confirmation=1" rel="noopener" target="_blank">'
+                   f'{"Subscribe on YouTube" if lang == "en" else "اشترك على يوتيوب"}</a></p>')
+        elif vurl:
+            vid = f'<p class="vid"><a class="btn article-short" href="{E(vurl)}" rel="noopener" target="_blank">{l["watch"]}</a></p>'
+        else:
+            vid = ""
+        if s.get("shorts"):
+            links = "".join(
+                f'<a class="article-short" href="{E(u)}" rel="noopener" target="_blank">Short: {E(name_en if lang == "en" else name_ar)}</a>'
+                for name_en, name_ar, u in s["shorts"])
+            vid += f'<div class="shorts-links">{links}</div>'
         body = f'''<article class="article">
 <div class="eyebrow">{l["eyebrow"]}</div>
 <h1>{E(t["title"])}</h1>
@@ -125,12 +142,12 @@ for lang in ("en", "ar"):
     pg = page(lang, l["idx_title"], l["idx_desc"], url(lang), url("en"), url("ar"), body)
     pg = pg.replace('<meta property="og:type" content="article">', '<meta property="og:type" content="website">')
     open(f"{out}{'/ar' if lang=='ar' else ''}/news/index.html", "w", encoding="utf-8").write(pg)
-nj = [{"slug": s["slug"], "date": s["date"], "brand": s["brand"], "cat": s["cat"], "title": {k: s[k]["title"] for k in ("en","ar")}, "dek": {k: s[k]["dek"] for k in ("en","ar")}} for s in stories]
+nj = [{"slug": s["slug"], "date": s["date"], "brand": s["brand"], "cat": s["cat"], "title": {k: s[k]["title"] for k in ("en","ar")}, "dek": {k: s[k]["dek"] for k in ("en","ar")}, **({"image": s["image"]} if s.get("image") else {})} for s in stories]
 json.dump(nj, open(f"{out}/content/news.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 # home snippets
 for lang in ("en", "ar"):
     l = L[lang]
-    cards = "".join(f'<a class="card" href="{("/ar" if lang=="ar" else "")}/news/{s["slug"]}.html"><small>{E(s["brand"][lang])}</small><h3>{E(s[lang]["title"])}</h3><p>{E(s[lang]["dek"])}</p></a>' for s in stories[:6])
+    cards = "".join(f'<a class="card" href="{("/ar" if lang=="ar" else "")}/news/{s["slug"]}.html">' + (f'<img src="{E(s["image"])}" alt="{E(s[lang]["title"])}" width="800" height="450" loading="lazy">' if s.get("image") else "") + f'<small>{E(s["brand"][lang])}</small><h3>{E(s[lang]["title"])}</h3><p>{E(s[lang]["dek"])}</p></a>' for s in stories[:6])
     sec = f'<!--news-start--><section id="news"><h2>{l["dc"]}</h2><div class="grid" id="news-grid">{cards}</div><p style="text-align:center;margin-top:34px"><a class="btn" href="{l["hubp"]}">{"All news" if lang=="en" else "كل الأخبار"}</a></p></section><!--news-end-->'
     open(f"{out}/home_news_{lang}.html", "w", encoding="utf-8").write(sec)
 sm = "".join(f'<url><loc>{url("en", s["slug"])}</loc><xhtml:link rel="alternate" hreflang="en" href="{url("en", s["slug"])}"/><xhtml:link rel="alternate" hreflang="ar" href="{url("ar", s["slug"])}"/></url>\n<url><loc>{url("ar", s["slug"])}</loc><xhtml:link rel="alternate" hreflang="en" href="{url("en", s["slug"])}"/><xhtml:link rel="alternate" hreflang="ar" href="{url("ar", s["slug"])}"/></url>\n' for s in stories)
