@@ -3,6 +3,7 @@
 STORIESDIR holds *.json story specs. Writes news/<slug>.html, ar/news/<slug>.html,
 news/index.html, ar/news/index.html, content/news.json, sitemap additions list."""
 import json, re, sys, glob, os, html
+from urllib.parse import urlsplit, parse_qs
 tpl, sd, out = sys.argv[1:4]
 E = html.escape
 AR_M = ["يناير","فبراير","مارس","أبريل","مايو","يونيو","يوليو","أغسطس","سبتمبر","أكتوبر","نوفمبر","ديسمبر"]
@@ -233,10 +234,28 @@ L = {
    disc="هذا ملخص بصياغتنا لما ورد في المصادر المذكورة. محتوى معلوماتي وليس نصيحة استثمار. لا نستخدم صور الشركات أو المواقع. راجع المصادر للتفاصيل الكاملة والصور.",
    home="/ar/", hubp="/ar/news/", revp="/ar/reviews/", rev="مراجعات", related="مقالات ذات صلة", share="شارك", copy="نسخ الرابط", copied="تم النسخ!", sub="اشترك على يوتيوب", search_ph="ابحث بالعنوان أو الماركة…", all="الكل", nores="لا توجد مقالات مطابقة لبحثك.", other="en", site="يور ريفرنس | YR Watches", nav_other="English"),
 }
+AFFILIATE_CSS = '<style id="yr-commerce-style">\n.yr-commerce{margin:24px 0 34px;padding:18px 20px 16px;background:#171208;border:1px solid #5a4828;border-radius:4px;color:#eee6d6}\n.article .yr-commerce .yr-commerce-title{font:600 22px/1.35 Cairo,sans-serif;color:#f0d394;letter-spacing:0;text-align:start;margin:0 0 8px}\n.article .yr-commerce .yr-commerce-title::after{display:none}\n.article .yr-commerce .yr-commerce-disclosure{font-size:16px;line-height:1.55;margin:0 0 10px;color:#eee6d6}\n.article .yr-commerce ul{margin:0;padding-inline-start:20px}.article .yr-commerce li{margin-bottom:7px}.article .yr-commerce-link{color:#f0d394;font-size:15px;line-height:1.45;text-decoration:underline;text-underline-offset:3px;display:inline-block;padding-block:4px}\n@media(max-width:560px){.yr-commerce{padding:15px 14px}.article .yr-commerce .yr-commerce-title{font-size:19px}}\n</style>\n'
+
+def affiliate_html(story, lang):
+    affiliate = story.get("affiliate")
+    if not affiliate:
+        return ""
+    box = affiliate[lang]
+    items = []
+    if not box["disclosure"].strip() or not box["links"]:
+        raise ValueError(f"Missing affiliate disclosure or links: {story['slug']} ({lang})")
+    for link in box["links"]:
+        u = urlsplit(link["url"])
+        if u.scheme != "https" or u.netloc != "www.ebay.nl" or not parse_qs(u.query).get("campid"):
+            raise ValueError(f"Invalid eBay affiliate link: {story['slug']} ({lang})")
+        items.append(f'<li><a class="yr-commerce-link" data-affiliate-ref="{E(link["ref"])}" href="{E(link["url"])}" rel="sponsored nofollow">{E(link["label"])}</a></li>')
+    return (f'<aside class="yr-commerce" aria-labelledby="yr-commerce-title"><h2 id="yr-commerce-title" class="yr-commerce-title">{E(box["title"])}</h2>'
+            f'<p class="yr-commerce-disclosure">{E(box["disclosure"])}</p><ul>{"".join(items)}</ul></aside>\n')
+
 def url(lang, slug=None):
     base = "https://yrwatches.com" + ("/ar" if lang == "ar" else "") + "/news/"
     return base + (slug + ".html" if slug else "")
-def page(lang, title, desc, canon, alt_en, alt_ar, body, ld=None):
+def page(lang, title, desc, canon, alt_en, alt_ar, body, ld=None, affiliate_css=""):
     l, p = L[lang], P[lang]
     hdr = p["header"]
     hdr = re.sub(r'<a class="h" href="[^"]*#watches">[^<]*</a>', f'<a class="h" href="{l["hubp"]}">{l["hub"]}</a>', hdr)
@@ -270,7 +289,7 @@ def page(lang, title, desc, canon, alt_en, alt_ar, body, ld=None):
 {ldj}
 {p["styles"]}
 {EXTRA_CSS}
-</head><body>
+{affiliate_css}</head><body>
 {hdr}
 <main>{body}</main>
 {p["footer"]}{p["tail"]}'''
@@ -308,6 +327,7 @@ for s in stories:
         facts = f'<h2 class="sec">{l["sec_facts"]}</h2><table class="facts">{facts}</table>' if facts else ""
         paras = "".join(f"<p>{E(x)}</p>" if not x.startswith("##") else f'<h2 class="sec">{E(x[2:].strip())}</h2>' for x in t["body"])
         src = "".join(f'<li><a href="{E(u)}" rel="noopener" target="_blank">{E(n)}</a></li>' for n, u in s["sources"])
+        affiliate = affiliate_html(s, lang)
         vurl = s.get("video") or s.get("youtube")
         if vurl and s.get("image"):
             vid = (f'<a class="ytfacade article-short" href="{E(vurl)}" rel="noopener" target="_blank">'
@@ -333,13 +353,13 @@ for s in stories:
 {vid}
 {paras}
 {facts}
-<h2 class="sec">{l["sec_src"]}</h2><ul class="src">{src}</ul>
+{affiliate}<h2 class="sec">{l["sec_src"]}</h2><ul class="src">{src}</ul>
 <p class="disc">{l["disc"]}</p>
 {related_html(s, lang)}
 <a class="back" href="{l["hubp"]}">{l["back"]}</a>
 </article>'''
         ld = {"@context":"https://schema.org","@type":"NewsArticle","headline":t["title"],"datePublished":s["date"],"author":{"@type":"Organization","name":"YR Watches","url":"https://yrwatches.com/"},"publisher":{"@type":"Organization","name":"YR Watches"},"mainEntityOfPage":url(lang, s["slug"]),"inLanguage":lang}
-        pg = page(lang, t["title"] + " | " + ("يور ريفرنس" if lang=="ar" else "Your Reference"), t["dek"], url(lang, s["slug"]), url("en", s["slug"]), url("ar", s["slug"]), body, ld)
+        pg = page(lang, t["title"] + " | " + ("يور ريفرنس" if lang=="ar" else "Your Reference"), t["dek"], url(lang, s["slug"]), url("en", s["slug"]), url("ar", s["slug"]), body, ld, AFFILIATE_CSS if affiliate else "")
         open(f"{out}{'/ar' if lang=='ar' else ''}/news/{s['slug']}.html", "w", encoding="utf-8").write(pg)
 for lang in ("en", "ar"):
     l = L[lang]
@@ -402,4 +422,3 @@ for lang in ("en", "ar"):
     pg = pg.replace('<meta property="og:type" content="article">', '<meta property="og:type" content="website">')
     open(f"{out}{'/ar' if lang=='ar' else ''}/reviews/index.html", "w", encoding="utf-8").write(pg)
 print("built", len(stories))
-
