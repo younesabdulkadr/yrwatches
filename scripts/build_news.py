@@ -13,6 +13,7 @@ def dates(d, lang):
 def parts(path):
     s = open(path, encoding="utf-8").read()
     styles = "\n".join(x for x in re.findall(r"<style>.*?</style>", s, re.S) if ".article h2.sec" not in x and "yr-polish" not in x and "yr-mobile" not in x)
+    styles = styles.replace(';filter:brightness(.74) saturate(1.5) contrast(1.14) hue-rotate(-7deg)', "")
     header = re.search(r"<header>.*?</header>", s, re.S).group(0)
     footer = re.search(r"<footer>.*?</footer>", s, re.S).group(0)
     tail = s[s.index("</footer>") + 9:].replace("querySelectorAll('#yt,a[href*=\"youtube.com\"]')", "querySelectorAll('#yt,nav a[href=\"https://www.youtube.com/@YRwatches\"]')")
@@ -52,6 +53,7 @@ html[dir=rtl] .ncard .b,html[dir=rtl] .ncard .c{font-family:Cairo,serif;letter-s
 .card,.nitem{display:flex;flex-direction:column;height:100%;padding:0 0 22px;overflow:hidden;text-align:start}
 .card::before{display:none}
 .card img,.nitem img{width:100%;max-width:none;margin:0 0 18px;aspect-ratio:16/9;object-fit:cover;display:block}
+.ngrid .nitem img{height:auto}
 .nph{display:flex;align-items:center;justify-content:center;aspect-ratio:16/9;margin-bottom:18px;background:radial-gradient(circle at 50% 40%,#241b0a 0,#0f0e0b 72%);color:var(--gold);font-family:'Cormorant Garamond',Georgia,serif;font-size:44px;letter-spacing:.18em;border-bottom:1px solid #2a2418}
 .card small,.card h3,.card p,.nitem small,.nitem h3,.nitem p,.nitem .d{padding-inline:24px}
 .card small,.nitem small{margin-top:2px}
@@ -178,6 +180,7 @@ html[dir=rtl] .short-card span{font-size:13.5px;line-height:1.7}
 .chip{flex:none;min-height:44px;padding-inline:18px;white-space:nowrap}
 .fcount{display:block;text-align:center}
 .article{max-width:100%}
+article.article{padding-inline:18px}
 .article h1{font-size:31px}
 html[dir=rtl] .article h1{font-size:28px;line-height:1.6}
 .article p{font-size:16.5px;line-height:1.85;overflow-wrap:break-word}
