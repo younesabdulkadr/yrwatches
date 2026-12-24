@@ -1,0 +1,75 @@
+{
+ "slug": "maurice-lacroix-dksh-saat-sale",
+ "date": "2026-12-24",
+ "order": 2,
+ "brand": {
+  "en": "Maurice Lacroix",
+  "ar": "موريس لاكروا"
+ },
+ "cat": {
+  "en": "Industry",
+  "ar": "الصناعة"
+ },
+ "sources": [
+  [
+   "DKSH: December 23 announcement",
+   "https://www.dksh.com/global-en/home/media/news/dksh-sharpens-focus-on-core-business-with-the-sale-of-maurice-lacroix-to-saat-saat"
+  ],
+  [
+   "SWI swissinfo.ch: deal value and timetable",
+   "https://www.swissinfo.ch/eng/swiss-industry/the-maurice-lacroix-watch-brand-is-being-taken-over-by-turkish-owners/92587248"
+  ],
+  [
+   "WatchPro: industry coverage",
+   "https://www.watchpro.com/maurice-lacroix-sold-for-chf-17-million-as-swiss-watchmakings-squeezed-middle-looks-for-momentum/"
+  ]
+ ],
+ "en": {
+  "title": "DKSH agrees to sell Maurice Lacroix to Saat&Saat",
+  "dek": "The CHF 17 million deal includes the Swiss watchmaker’s factory in Saignelégier. Closing is expected around the end of March 2027.",
+  "body": [
+   "DKSH announced on December 23 that it had signed an agreement to sell its entire Maurice Lacroix watch business to Saat&Saat, an Istanbul-based watch distributor and retailer. Swissinfo and WatchPro reported a CHF 17 million deal. The agreement has been signed, but the sale has not yet closed.",
+   "## What is included",
+   "The deal covers the whole watchmaking business, including the factory in Saignelégier, in Switzerland’s Jura canton. DKSH cited the AIKON line as a driver of the brand’s position and put Maurice Lacroix’s 2025 net sales at about CHF 33 million.",
+   "With Maurice Lacroix, Saat&Saat would add ownership of a Swiss watchmaker to its retail and distribution business. The announcement did not detail changes to the watch lineup."
+  ],
+  "facts": [
+   [
+    "Buyer",
+    "Saat&Saat"
+   ],
+   [
+    "Deal value",
+    "CHF 17 million, as reported"
+   ],
+   [
+    "Expected closing",
+    "Around the end of March 2027"
+   ]
+  ]
+ },
+ "ar": {
+  "title": "دي كيه إس إتش تتفق على بيع موريس لاكروا إلى Saat&Saat",
+  "dek": "الصفقة بقيمة 17 مليون فرنك سويسري تشمل مصنع العلامة في سينيليجييه. ومن المتوقع إتمامها قرب نهاية مارس 2027.",
+  "body": [
+   "أعلنت مجموعة دي كيه إس إتش (DKSH) في 23 ديسمبر توقيع اتفاق لبيع كامل نشاط موريس لاكروا للساعات إلى شركة Saat&Saat، التي تتخذ من إسطنبول مقراً وتعمل في توزيع الساعات وبيعها بالتجزئة. وأورد موقعا سويس إنفو وWatchPro أن قيمة الصفقة تبلغ 17 مليون فرنك سويسري. وُقّع الاتفاق، لكن البيع لم يكتمل بعد.",
+   "## ما الذي تشمله الصفقة؟",
+   "تشمل الصفقة نشاط صناعة الساعات بكامله، بما فيه المصنع في سينيليجييه بكانتون جورا السويسري. وأشارت دي كيه إس إتش إلى دور مجموعة AIKON في بناء مكانة العلامة، وقالت إن صافي مبيعات موريس لاكروا في 2025 بلغ نحو 33 مليون فرنك سويسري.",
+   "مع موريس لاكروا، ستضيف Saat&Saat ملكية علامة ساعات سويسرية إلى نشاطها في التوزيع والتجزئة. ولم يذكر الإعلان تغييرات في تشكيلة الساعات."
+  ],
+  "facts": [
+   [
+    "المشتري",
+    "Saat&Saat"
+   ],
+   [
+    "قيمة الصفقة",
+    "17 مليون فرنك سويسري بحسب التغطية"
+   ],
+   [
+    "الإتمام المتوقع",
+    "قرب نهاية مارس 2027"
+   ]
+  ]
+ }
+}
