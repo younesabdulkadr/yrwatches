@@ -1,0 +1,81 @@
+{
+ "slug": "isotope-snooty-hydrium-dead-money",
+ "date": "2026-12-24",
+ "order": 1,
+ "brand": {
+  "en": "Isotope",
+  "ar": "آيزوتوب"
+ },
+ "cat": {
+  "en": "New editions",
+  "ar": "إصدارات جديدة"
+ },
+ "sources": [
+  [
+   "Instituto Português de Relojoaria: specifications and edition",
+   "https://www.institutoportuguesderelojoaria.pt/en/post/isotope-snooty-dead-money-hydrium-200-watches"
+  ],
+  [
+   "It’s About Time: December 24 coverage",
+   "https://www.itsabouttime.email/isotope-and-snooty-give-time-money-and-good-manners-the-finger-with-the-hydrium-dead-money/"
+  ]
+ ],
+ "en": {
+  "title": "Isotope and Snooty give the Hydrium five currency-themed dials",
+  "dek": "The new Dead Money edition pairs a skull dial with a 300-metre automatic dive-watch case. There are 40 pieces of each design.",
+  "body": [
+   "Isotope has returned to its Hydrium dive watch for a second collaboration with artist Lord Fauntleroy Snooty. The Dead Money edition was reported on December 23 and 24. It is a new design on the existing Hydrium platform, not a new watch family.",
+   "## Five currencies, one skull",
+   "The skull’s eye sockets carry one of five symbols: the euro, yen, rupee, pound or bitcoin. A skeletal seconds hand moves over the dial. There are 200 numbered watches, split evenly between the five designs.",
+   "## The dive-watch hardware",
+   "A 40 mm steel case houses the automatic La Joux-Perret G101 Soigné, with a reported 68-hour power reserve. The watch has a unidirectional bezel and is rated to 300 metres. Both outlets report a standard price of £1,240 before any applicable VAT."
+  ],
+  "facts": [
+   [
+    "Case",
+    "40 mm steel"
+   ],
+   [
+    "Movement",
+    "Automatic La Joux-Perret G101 Soigné; 68 hours"
+   ],
+   [
+    "Water resistance",
+    "300 metres"
+   ],
+   [
+    "Edition size",
+    "200 numbered pieces; 40 per design"
+   ]
+  ]
+ },
+ "ar": {
+  "title": "آيزوتوب وسنوتي تقدّمان خمسة تصاميم لميناء Hydrium برموز عملات",
+  "dek": "إصدار Dead Money يجمع بين ميناء على شكل جمجمة وعلبة ساعة غوص أوتوماتيكية مقاومة للماء حتى 300 متر. لكل تصميم 40 قطعة.",
+  "body": [
+   "عادت آيزوتوب إلى ساعة الغوص Hydrium في تعاونها الثاني مع الفنان لورد فونتلروي سنوتي. وظهر إصدار Dead Money في تغطيات 23 و24 ديسمبر. وهو تصميم جديد ضمن مجموعة Hydrium القائمة، وليس مجموعة ساعات جديدة.",
+   "## خمسة رموز على ميناء واحد",
+   "يحمل تجويفا عيني الجمجمة رمزاً من خمسة رموز: اليورو أو الين أو الروبية الهندية أو الجنيه الإسترليني أو البيتكوين. ويدور فوق الرسم عقرب ثوانٍ على شكل يد عظمية. ويضم الإصدار 200 قطعة مرقّمة موزعة بالتساوي على التصاميم الخمسة.",
+   "## مواصفات ساعة الغوص",
+   "تضم العلبة الفولاذية بقطر 40 ملم حركة La Joux-Perret G101 Soigné الأوتوماتيكية باحتياطي طاقة معلن قدره 68 ساعة. وتأتي الساعة بحلقة دوارة في اتجاه واحد، مع مقاومة للماء حتى 300 متر. ويذكر المصدران أن سعر النسخة العادية 1,240 جنيهاً إسترلينياً قبل ضريبة القيمة المضافة عند انطباقها."
+  ],
+  "facts": [
+   [
+    "العلبة",
+    "فولاذ؛ 40 ملم"
+   ],
+   [
+    "الحركة",
+    "La Joux-Perret G101 Soigné أوتوماتيكية؛ 68 ساعة"
+   ],
+   [
+    "مقاومة الماء",
+    "300 متر"
+   ],
+   [
+    "حجم الإصدار",
+    "200 قطعة مرقّمة؛ 40 لكل تصميم"
+   ]
+  ]
+ }
+}
