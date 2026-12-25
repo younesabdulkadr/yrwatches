@@ -1,5 +1,45 @@
 [
  {
+  "slug": "seiko-5-sports-mountain-bike-gmt",
+  "date": "2026-12-25",
+  "brand": {
+   "en": "Seiko",
+   "ar": "سيكو"
+  },
+  "cat": {
+   "en": "New editions",
+   "ar": "إصدارات جديدة"
+  },
+  "title": {
+   "en": "Seiko’s mountain-bike GMT is limited to five Asian markets",
+   "ar": "سيكو تخصّ خمسة أسواق آسيوية بإصدار 5 Sports GMT للدراجات الجبلية"
+  },
+  "dek": {
+   "en": "The HDB020K1 puts a textured brown dial and a black-and-brown 24-hour bezel on the existing 5 Sports SKX GMT. The 1,500-piece run is due in January.",
+   "ar": "يأتي المرجع HDB020K1 بميناء بني محبّب وحلقة 24 ساعة بالأسود والبني ضمن مجموعة 5 Sports SKX GMT القائمة. ومن المتوقع طرح 1,500 قطعة في يناير."
+  }
+ },
+ {
+  "slug": "kentex-code-geass-20th-anniversary",
+  "date": "2026-12-25",
+  "brand": {
+   "en": "Kentex",
+   "ar": "كينتكس"
+  },
+  "cat": {
+   "en": "Pre-orders",
+   "ar": "طلبات مسبقة"
+  },
+  "title": {
+   "en": "Kentex opens Japanese preorders for two Code Geass watches",
+   "ar": "كينتكس تفتح الطلب المسبق في اليابان على ساعتين من كود غياس"
+  },
+  "dek": {
+   "en": "The 20th-anniversary collaboration offers two 36 mm quartz designs, Zero and Emperor, with 300 numbered pieces of each.",
+   "ar": "نسختا «زيرو» و«الإمبراطور» بقطر 36 ملم وحركة كوارتز، بواقع 300 قطعة مرقّمة لكل تصميم في الذكرى العشرين للعمل."
+  }
+ },
+ {
   "slug": "laarvee-poggy-steak-ke-reversible",
   "date": "2026-12-24",
   "brand": {
