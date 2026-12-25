@@ -1,0 +1,85 @@
+{
+ "slug": "seiko-5-sports-mountain-bike-gmt",
+ "date": "2026-12-25",
+ "order": 2,
+ "brand": {
+  "en": "Seiko",
+  "ar": "سيكو"
+ },
+ "cat": {
+  "en": "New editions",
+  "ar": "إصدارات جديدة"
+ },
+ "sources": [
+  [
+   "Oriental Daily Malaysia: December 23 report",
+   "https://www.orientaldaily.com.my/news/ufood-fashion/2026/12/23/872389"
+  ],
+  [
+   "Notebookcheck: regional release coverage",
+   "https://www.notebookcheck.net/Seiko-unveils-new-limited-edition-5-Sports-automatic-inspired-by-mountain-trails.1486901.0.html"
+  ],
+  [
+   "Budiey: specifications and Malaysian price",
+   "https://www.budiey.com/seiko-lancar-exclusive-limited-edition-5-sports-mountain-bike-hanya-1500-unit/"
+  ]
+ ],
+ "en": {
+  "title": "Seiko’s mountain-bike GMT is limited to five Asian markets",
+  "dek": "The HDB020K1 puts a textured brown dial and a black-and-brown 24-hour bezel on the existing 5 Sports SKX GMT. The 1,500-piece run is due in January.",
+  "body": [
+   "Seiko’s 5 Sports Mountain Bike Limited Edition is a regional version of its existing SKX GMT, not a new movement or watch family. It was reported on December 23 and 24 as an exclusive for the Thong Sia Group. The January 2027 rollout covers Hong Kong, Macau, Malaysia, Brunei and Singapore.",
+   "## Colours from the trail",
+   "The brown dial has a textured surface and sits inside a two-tone 24-hour bezel. An extra nylon strap comes with the steel bracelet. Seiko is making 1,500 individually numbered watches under reference HDB020K1.",
+   "## Movement and regional price",
+   "Local coverage confirms the automatic 4R34, with an independently adjustable 24-hour hand and about 41 hours of power reserve. Oriental Daily and Budiey report a recommended Malaysian price of about RM2,300. That is a price for Malaysia, not a global listing."
+  ],
+  "facts": [
+   [
+    "Reference",
+    "HDB020K1"
+   ],
+   [
+    "Movement",
+    "Automatic Seiko 4R34 GMT; about 41 hours"
+   ],
+   [
+    "Edition",
+    "1,500 pieces across five markets"
+   ],
+   [
+    "Rollout",
+    "January 2027"
+   ]
+  ]
+ },
+ "ar": {
+  "title": "سيكو تخصّ خمسة أسواق آسيوية بإصدار 5 Sports GMT للدراجات الجبلية",
+  "dek": "يأتي المرجع HDB020K1 بميناء بني محبّب وحلقة 24 ساعة بالأسود والبني ضمن مجموعة 5 Sports SKX GMT القائمة. ومن المتوقع طرح 1,500 قطعة في يناير.",
+  "body": [
+   "إصدار سيكو 5 Sports Mountain Bike نسخة إقليمية من ساعة SKX GMT القائمة، وليس مجموعة جديدة أو حركة جديدة. وظهر في تغطيات 23 و24 ديسمبر بوصفه إصداراً حصرياً لمجموعة ثونغ سيا. ويشمل طرح يناير 2027 هونغ كونغ وماكاو وماليزيا وبروناي وسنغافورة.",
+   "## ألوان مستوحاة من المسارات الجبلية",
+   "للميناء البني سطح محبّب، وتحيط به حلقة 24 ساعة بلونين. وتأتي الساعة مع سوار فولاذي وحزام نايلون إضافي. وتنتج سيكو 1,500 قطعة مرقّمة من المرجع HDB020K1.",
+   "## الحركة والسعر في ماليزيا",
+   "تؤكد التغطية المحلية استخدام الحركة الأوتوماتيكية 4R34، مع عقرب 24 ساعة يمكن ضبطه بشكل مستقل واحتياطي طاقة يقارب 41 ساعة. ويذكر Oriental Daily وBudiey أن السعر الموصى به في ماليزيا نحو 2,300 رينغيت، وليس سعراً عالمياً."
+  ],
+  "facts": [
+   [
+    "المرجع",
+    "HDB020K1"
+   ],
+   [
+    "الحركة",
+    "سيكو 4R34 أوتوماتيكية مع GMT؛ نحو 41 ساعة"
+   ],
+   [
+    "حجم الإصدار",
+    "1,500 قطعة في خمسة أسواق"
+   ],
+   [
+    "الطرح",
+    "يناير 2027"
+   ]
+  ]
+ }
+}
