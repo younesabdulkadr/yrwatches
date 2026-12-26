@@ -1,5 +1,45 @@
 [
  {
+  "slug": "naval-watch-barkoutsiders-howl003",
+  "date": "2026-12-26",
+  "brand": {
+   "en": "Naval Watch",
+   "ar": "نافال واتش"
+  },
+  "cat": {
+   "en": "Pre-orders",
+   "ar": "طلبات مسبقة"
+  },
+  "title": {
+   "en": "Naval Watch and Barkoutsiders open online preorders for the 36 mm HOWL003",
+   "ar": "نافال واتش وبارك آوتسايدرز تفتحان الطلب عبر الإنترنت على HOWL003 بقطر 36 ملم"
+  },
+  "dek": {
+   "en": "The Japanese collaboration pairs a compact steel case with an NH35 automatic and a ceramic bezel. Only 100 are planned.",
+   "ar": "ساعة التعاون الياباني تجمع علبة فولاذية صغيرة وحركة NH35 أوتوماتيكية وحلقة سيراميك. ويقتصر الإنتاج على 100 قطعة."
+  }
+ },
+ {
+  "slug": "the-clock-house-peanuts-snoopy-woodstock",
+  "date": "2026-12-26",
+  "brand": {
+   "en": "The Clock House",
+   "ar": "ذا كلوك هاوس"
+  },
+  "cat": {
+   "en": "Pre-orders",
+   "ar": "طلبات مسبقة"
+  },
+  "title": {
+   "en": "The Clock House opens Japanese preorders for three Peanuts solar watches",
+   "ar": "ذا كلوك هاوس تفتح الطلب المسبق في اليابان على ثلاث ساعات «بينَتس» بالطاقة الشمسية"
+  },
+  "dek": {
+   "en": "Snoopy appears on all three, and one uses the date display to show Woodstock on the tenth of each month.",
+   "ar": "يظهر سنوبي في التصاميم الثلاثة، وتُظهر إحدى الساعات وودستوك في نافذة التاريخ يوم العاشر من كل شهر."
+  }
+ },
+ {
   "slug": "seiko-5-sports-mountain-bike-gmt",
   "date": "2026-12-25",
   "brand": {
