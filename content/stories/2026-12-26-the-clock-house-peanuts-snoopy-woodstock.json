@@ -1,0 +1,77 @@
+{
+ "slug": "the-clock-house-peanuts-snoopy-woodstock",
+ "date": "2026-12-26",
+ "order": 1,
+ "brand": {
+  "en": "The Clock House",
+  "ar": "ذا كلوك هاوس"
+ },
+ "cat": {
+  "en": "Pre-orders",
+  "ar": "طلبات مسبقة"
+ },
+ "sources": [
+  [
+   "The Clock House: December 25 announcement",
+   "https://www.theclockhouse.jp/clock-h-blogs/news/c1927"
+  ],
+  [
+   "Tremont Japan: release and model details",
+   "https://prtimes.com/main/html/rd/p/000000013.000143921.html"
+  ],
+  [
+   "Anime! Anime!: independent coverage via NTT Docomo",
+   "https://topics.smt.docomo.ne.jp/article/animeanime/entertainment/animeanime-105971"
+  ]
+ ],
+ "en": {
+  "title": "The Clock House opens Japanese preorders for three Peanuts solar watches",
+  "dek": "Snoopy appears on all three, and one uses the date display to show Woodstock on the tenth of each month.",
+  "body": [
+   "The Clock House and Tremont Japan announced three Peanuts watches on December 25, when Japanese preorders also opened. The scheduled release is January 8, 2027. All three have analog displays and solar-powered movements.",
+   "## Woodstock appears on the tenth",
+   "One of the designs prints Woodstock in place of the number ten on the date wheel, bringing him into view once a month. The designs also include Snoopy as the Flying Ace and Snoopy holding a heart.",
+   "## Sizes and prices",
+   "Two references measure 42.5 mm and cost ¥26,400 each. The smaller 27 mm version costs ¥22,000. Those are Japanese prices including tax. The announced runs are 250, 150 and 100 pieces, respectively."
+  ],
+  "facts": [
+   [
+    "Movement",
+    "Solar-powered"
+   ],
+   [
+    "Case diameters",
+    "42.5 mm for two versions; 27 mm for the third"
+   ],
+   [
+    "Release",
+    "January 8, 2027 in Japan"
+   ]
+  ]
+ },
+ "ar": {
+  "title": "ذا كلوك هاوس تفتح الطلب المسبق في اليابان على ثلاث ساعات «بينَتس» بالطاقة الشمسية",
+  "dek": "يظهر سنوبي في التصاميم الثلاثة، وتُظهر إحدى الساعات وودستوك في نافذة التاريخ يوم العاشر من كل شهر.",
+  "body": [
+   "أعلنت ذا كلوك هاوس وتريمونت اليابان عن ثلاث ساعات مستوحاة من القصص المصوّرة «بينَتس» في 25 ديسمبر، وهو يوم فتح الطلب المسبق في اليابان. ومن المقرر طرحها في 8 يناير 2027. والساعات الثلاث عقربية وتعمل بالطاقة الشمسية.",
+   "## وودستوك يظهر يوم العاشر",
+   "يحلّ رسم وودستوك محل الرقم 10 على قرص التاريخ في أحد التصاميم، فيظهر مرة كل شهر. وتشمل التصاميم أيضاً سنوبي في هيئة الطيّار وسنوبي وهو يحمل قلباً.",
+   "## المقاسات والأسعار",
+   "يبلغ قطر اثنتين من الساعات 42.5 ملم، وسعر الواحدة 26,400 ين. أما النسخة الأصغر فبقطر 27 ملم وسعرها 22,000 ين. وهذه الأسعار في اليابان شاملة الضريبة. وتبلغ الكميات المعلنة 250 و150 و100 قطعة على التوالي."
+  ],
+  "facts": [
+   [
+    "الحركة",
+    "تعمل بالطاقة الشمسية"
+   ],
+   [
+    "أقطار العلب",
+    "42.5 ملم لنسختين، و27 ملم للثالثة"
+   ],
+   [
+    "الطرح",
+    "8 يناير 2027 في اليابان"
+   ]
+  ]
+ }
+}
