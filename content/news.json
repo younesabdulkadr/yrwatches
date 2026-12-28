@@ -1,5 +1,25 @@
 [
  {
+  "slug": "seiko-astron-starry-sky-2027-limited",
+  "date": "2026-12-28",
+  "brand": {
+   "en": "Seiko",
+   "ar": "سيكو"
+  },
+  "cat": {
+   "en": "New editions",
+   "ar": "إصدارات جديدة"
+  },
+  "title": {
+   "en": "Seiko’s Starry Sky Astrons follow a star from birth to first light",
+   "ar": "نماذج سيكو أسترون «ستاري سكاي» تتبّع نجماً من ولادته إلى أول ضوء"
+  },
+  "dek": {
+   "en": "Four limited Astron models share one dial idea: a dark brown disc with a glitter finish and a stamped ring, standing in for a protostar gathering light inside a nebula.",
+   "ar": "أربعة نماذج محدودة من أسترون تشترك في فكرة ميناء واحدة: قرص بني داكن بلمعة لامعة ونقشة دائرية، يمثّل نجماً أوّلياً يجمع الضوء داخل سديم."
+  }
+ },
+ {
   "slug": "king-seiko-vanac-cosmic-tokyo-dial",
   "date": "2026-12-27",
   "brand": {
