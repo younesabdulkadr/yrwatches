@@ -1,5 +1,45 @@
 [
  {
+  "slug": "leica-zm-11-green-spirit",
+  "date": "2026-12-30",
+  "brand": {
+   "en": "Leica",
+   "ar": "ليكا"
+  },
+  "cat": {
+   "en": "New editions",
+   "ar": "إصدارات جديدة"
+  },
+  "title": {
+   "en": "Leica’s ZM 11 Green Spirit shifts from green to grey as you turn it",
+   "ar": "ليكا ZM 11 «غرين سبيريت»: ميناء أخضر يتحوّل إلى الرمادي مع زاوية النظر"
+  },
+  "dek": {
+   "en": "A dual-layered dial in the camera maker’s steel sports watch, on the same Chronode-developed calibre the line has used since 2023.",
+   "ar": "ميناء بطبقتين في ساعة الشركة المصنّعة للكاميرات الرياضية الفولاذية، على الحركة نفسها التي تطوّرت مع كرونود منذ 2023."
+  }
+ },
+ {
+  "slug": "citizen-terra-force-ca4787-51l",
+  "date": "2026-12-30",
+  "brand": {
+   "en": "Citizen",
+   "ar": "سيتيزن"
+  },
+  "cat": {
+   "en": "New release",
+   "ar": "إصدار جديد"
+  },
+  "title": {
+   "en": "Citizen’s Terra Force chronograph puts sapphire and Eco-Drive under $600",
+   "ar": "سيتيزن تيرا فورس: زجاج ياقوتي وحركة إيكو درايف بأقل من 600 دولار"
+  },
+  "dek": {
+   "en": "The 42 mm CA4787-51L is a US-market chronograph with a blue dial, a tachymeter bezel and Citizen’s light-powered B620 movement.",
+   "ar": "المرجع CA4787-51L كرونوغراف بقطر 42 ملم للسوق الأميركية، بميناء أزرق وحلقة تاكيميتر وحركة B620 التي تعمل بالضوء."
+  }
+ },
+ {
   "slug": "omega-bronze-gold-bracelets-seamaster-300-chronoscope",
   "date": "2026-12-29",
   "brand": {
