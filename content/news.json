@@ -1,5 +1,45 @@
 [
  {
+  "slug": "casio-ltp-cb666d-china-exam",
+  "date": "2026-12-31",
+  "brand": {
+   "en": "Casio",
+   "ar": "كاسيو"
+  },
+  "cat": {
+   "en": "China listing",
+   "ar": "إدراج في الصين"
+  },
+  "title": {
+   "en": "Casio lists five small watches for China’s exam season, with 666 on the box",
+   "ar": "كاسيو تدرج خمس ساعات صغيرة لموسم الامتحانات في الصين، والرقم 666 على العلبة"
+  },
+  "dek": {
+   "en": "The LTP-CB666D series costs CNY 350 a watch, comes in five dial colours and pairs a quiet Japanese quartz movement with a gift box built around the number 666.",
+   "ar": "سلسلة LTP-CB666D بسعر 350 يواناً للساعة، بخمسة ألوان للميناء وحركة كوارتز يابانية صامتة، مع علبة هدايا مبنية على الرقم 666."
+  }
+ },
+ {
+  "slug": "citizen-endeavor-chrono-ca4792-01p",
+  "date": "2026-12-31",
+  "brand": {
+   "en": "Citizen",
+   "ar": "سيتيزن"
+  },
+  "cat": {
+   "en": "US launch",
+   "ar": "إطلاق أمريكي"
+  },
+  "title": {
+   "en": "Citizen lists a $650 Endeavor chronograph with a champagne wave dial",
+   "ar": "سيتيزن تدرج كرونوغراف إنديفور بسعر 650 دولاراً وميناء شمبانيا مموّج"
+  },
+  "dek": {
+   "en": "The 44 mm CA4792-01P pairs a sandblasted rotating bezel and a sapphire crystal with Citizen’s light-powered B620 movement on a black polyurethane strap.",
+   "ar": "المرجع CA4792-01P بقطر 44 ملم يجمع إطاراً دوّاراً مصنفراً وزجاجاً ياقوتياً مع حركة B620 التي تعمل بالضوء، على سوار بولي يوريثان أسود."
+  }
+ },
+ {
   "slug": "leica-zm-11-green-spirit",
   "date": "2026-12-30",
   "brand": {
