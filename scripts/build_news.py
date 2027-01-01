@@ -333,7 +333,9 @@ for s in stories:
             vid = (f'<a class="ytfacade article-short" href="{E(vurl)}" rel="noopener" target="_blank">'
                    f'<img src="{E(s["image"])}" alt="{E(t["title"])}" width="960" height="540" loading="lazy">'
                    f'<span class="play" aria-hidden="true">&#9654;</span></a>'
-                   f'<p class="vid"><a class="btn sub article-short" href="https://www.youtube.com/@YRwatches?sub_confirmation=1" rel="noopener" target="_blank">'
+                   f'<p class="vid"><a class="btn article-short" style="margin-inline-end:10px" href="{E(vurl)}" rel="noopener" target="_blank">'
+                   f'{"Watch the video" if lang == "en" else "شاهد الفيديو"}</a>'
+                   f'<a class="btn sub article-short" href="https://www.youtube.com/@YRwatches?sub_confirmation=1" rel="noopener" target="_blank">'
                    f'{"Subscribe on YouTube" if lang == "en" else "اشترك على يوتيوب"}</a></p>')
         elif vurl:
             vid = f'<p class="vid"><a class="btn article-short" href="{E(vurl)}" rel="noopener" target="_blank">{l["watch"]}</a></p>'
