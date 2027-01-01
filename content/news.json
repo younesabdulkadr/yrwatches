@@ -1,5 +1,45 @@
 [
  {
+  "slug": "citizen-bright-of-new-spring-2027",
+  "date": "2027-01-01",
+  "brand": {
+   "en": "Citizen",
+   "ar": "سيتيزن"
+  },
+  "cat": {
+   "en": "Limited editions",
+   "ar": "إصدارات محدودة"
+  },
+  "title": {
+   "en": "Citizen’s Bright of New Spring puts four pink-dial limited editions on sale January 2",
+   "ar": "سيتيزن تطرح «برايت أوف نيو سبرينغ»: أربع إصدارات محدودة بمواني وردية في 2 يناير"
+  },
+  "dek": {
+   "en": "Exceed, Attesa, xC and Citizen Collection each get a spring-themed limited model, from ¥74,800 to ¥275,000, in runs of between 450 and 1,700 pieces.",
+   "ar": "إكسيد وأتيسا وإكس سي ومجموعة سيتيزن، لكل منها إصدار محدود بروح الربيع، من 74,800 إلى 275,000 ين، بكميات بين 450 و1,700 قطعة."
+  }
+ },
+ {
+  "slug": "rolex-2027-price-rise-steel-daytona",
+  "date": "2027-01-01",
+  "brand": {
+   "en": "Rolex",
+   "ar": "رولكس"
+  },
+  "cat": {
+   "en": "Prices",
+   "ar": "الأسعار"
+  },
+  "title": {
+   "en": "Rolex’s 2027 price rise is live: the steel Daytona is up 13% in the US",
+   "ar": "زيادة أسعار رولكس 2027 تدخل حيّز التنفيذ: دايتونا الفولاذية أغلى بنسبة 13% في أميركا"
+  },
+  "dek": {
+   "en": "Rolex raised published prices on January 1. The steel Daytona is now $19,100, the GMT-Master II on a Jubilee bracelet $13,400 and the no-date Submariner $11,150, while the precious metal references in the same basket did not move.",
+   "ar": "رفعت رولكس أسعارها المعلنة في الأول من يناير. دايتونا الفولاذية الآن 19,100 دولار، وGMT-Master II بسوار جوبيلي 13,400 دولار، وسابمارينر بلا تاريخ 11,150 دولاراً، بينما لم تتغيّر مراجع الذهب في السلة نفسها."
+  }
+ },
+ {
   "slug": "casio-ltp-cb666d-china-exam",
   "date": "2026-12-31",
   "brand": {
