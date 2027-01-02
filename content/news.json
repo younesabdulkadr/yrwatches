@@ -1,5 +1,65 @@
 [
  {
+  "slug": "casio-g-shock-gorpcore-ga-010cg-gd-010cg",
+  "date": "2027-01-02",
+  "brand": {
+   "en": "Casio",
+   "ar": "كاسيو"
+  },
+  "cat": {
+   "en": "Japan line-up",
+   "ar": "إصدارات اليابان"
+  },
+  "title": {
+   "en": "Casio’s gorpcore G-Shocks add navy and grey, with a ten-year battery",
+   "ar": "جي شوك «غوربكور» من كاسيو: كحلي ورمادي وبطارية لعشر سنوات"
+  },
+  "dek": {
+   "en": "The GA-010CG and GD-010CG come in two colours each in Japan from ¥17,050, with Carbon Core Guard, bio-based resin and 200 m water resistance.",
+   "ar": "المرجعان GA-010CG وGD-010CG بأربعة نماذج في اليابان تبدأ من 17,050 ين، مع بنية كربون كور غارد وراتنج حيوي ومقاومة ماء 200 متر."
+  }
+ },
+ {
+  "slug": "seiko-5-sports-snxs-city-pop-turquoise",
+  "date": "2027-01-02",
+  "brand": {
+   "en": "Seiko",
+   "ar": "سيكو"
+  },
+  "cat": {
+   "en": "New models",
+   "ar": "إصدارات جديدة"
+  },
+  "title": {
+   "en": "Seiko’s SNXS City Pop brings a turquoise dial to the 37.4 mm 5 Sports",
+   "ar": "سيكو 5 سبورتس SNXS سيتي بوب: ميناء تركوازي في علبة 37.4 ملم"
+  },
+  "dek": {
+   "en": "The HDB014K1 takes its colour from 1980s sportswear, keeps the small SNXS case and uses the 4R36 movement, at £360 in the UK.",
+   "ar": "المرجع HDB014K1 يستعير لونه من أزياء الثمانينيات الرياضية، ويحافظ على علبة SNXS الصغيرة وحركة 4R36، بسعر 360 جنيهاً في بريطانيا."
+  }
+ },
+ {
+  "slug": "seiko-presage-enamel-urushi-craftsmanship",
+  "date": "2027-01-02",
+  "brand": {
+   "en": "Seiko",
+   "ar": "سيكو"
+  },
+  "cat": {
+   "en": "New models",
+   "ar": "إصدارات جديدة"
+  },
+  "title": {
+   "en": "Seiko gives the Presage Classic a white enamel dial and a lacquered one",
+   "ar": "سيكو تمنح بريساج كلاسيك ميناء مينا أبيض وآخر مطليّ باللك"
+  },
+  "dek": {
+   "en": "Two core-shop Presage models share a 39.6 mm case and the 6R5H movement, but one wears fired enamel at ¥179,300 and the other hand-lacquered urushi at ¥209,000.",
+   "ar": "ساعتان من بريساج تشتركان في علبة 39.6 ملم وحركة 6R5H، لكن إحداهما بميناء مينا محروق بـ179,300 ين والأخرى بورنيش أوروشي يدوي بـ209,000 ين."
+  }
+ },
+ {
   "slug": "citizen-bright-of-new-spring-2027",
   "date": "2027-01-01",
   "brand": {
