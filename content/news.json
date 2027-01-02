@@ -1,5 +1,25 @@
 [
  {
+  "slug": "mezei-prismatic-discovery-dial",
+  "date": "2027-01-02",
+  "brand": {
+   "en": "Mezei Watch Company",
+   "ar": "ميزاي ووتش كومباني"
+  },
+  "cat": {
+   "en": "New releases",
+   "ar": "إصدارات جديدة"
+  },
+  "title": {
+   "en": "Mezei Prismatic: a dial that changes colour, with no paint on it",
+   "ar": "Mezei Prismatic: ميناء بيتغيّر لونه… وما في ولا نقطة دهان"
+  },
+  "dek": {
+   "en": "A laser-engraved steel base under sapphire crystal makes the dial shift colour as the light and the angle change. £595, a Miyota 9015 inside, and the first 100 orders are due to ship at the end of January.",
+   "ar": "ستيل محفور بالليزر تحت كريستال السفير هو اللي بيعمل تغيّر اللون مع الضوء والزاوية. السعر 595 باوند، والحركة Miyota 9015، وأول 100 طلب بتوصل آخر كانون الثاني."
+  }
+ },
+ {
   "slug": "casio-g-shock-gorpcore-ga-010cg-gd-010cg",
   "date": "2027-01-02",
   "brand": {
